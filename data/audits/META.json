@@ -1,0 +1,937 @@
+{
+  "ticker": "META",
+  "company": "Meta Platforms, Inc.",
+  "cik": "0001326801",
+  "prompt_cache_key": "storydrift-v1-meta-1326801-f1f7f60436e85e23de08",
+  "focus_lens": "Server/network useful-life depreciation extensions in footnotes, Reality Labs commitment framing, AI capex obligations",
+  "filings_packed": [
+    {
+      "form": "8-K",
+      "filing_date": "2018-01-18",
+      "accession": "0001326801-18-000003",
+      "tok_offset": 39,
+      "chars": 6707
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2018-01-31",
+      "accession": "0001326801-18-000006",
+      "tok_offset": 1740,
+      "chars": 21012
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2018-04-25",
+      "accession": "0001326801-18-000026",
+      "tok_offset": 7018,
+      "chars": 18879
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2018-05-01",
+      "accession": "0001193125-18-145181",
+      "tok_offset": 11765,
+      "chars": 2779
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2018-05-08",
+      "accession": "0001326801-18-000037",
+      "tok_offset": 12484,
+      "chars": 7542
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2018-06-05",
+      "accession": "0001326801-18-000049",
+      "tok_offset": 14396,
+      "chars": 6964
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2018-07-25",
+      "accession": "0001326801-18-000053",
+      "tok_offset": 16161,
+      "chars": 18797
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2018-10-24",
+      "accession": "0001326801-18-000060",
+      "tok_offset": 20886,
+      "chars": 8361
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2018-10-30",
+      "accession": "0001326801-18-000063",
+      "tok_offset": 23002,
+      "chars": 19685
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2018-12-07",
+      "accession": "0001326801-18-000069",
+      "tok_offset": 27948,
+      "chars": 3056
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2019-01-30",
+      "accession": "0001326801-19-000003",
+      "tok_offset": 28737,
+      "chars": 20523
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2019-03-14",
+      "accession": "0001326801-19-000016",
+      "tok_offset": 33893,
+      "chars": 2501
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2019-04-15",
+      "accession": "0001326801-19-000029",
+      "tok_offset": 34542,
+      "chars": 222948
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2019-04-24",
+      "accession": "0001326801-19-000035",
+      "tok_offset": 90306,
+      "chars": 19877
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2019-06-03",
+      "accession": "0001326801-19-000043",
+      "tok_offset": 95301,
+      "chars": 9444
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2019-07-24",
+      "accession": "0001326801-19-000053",
+      "tok_offset": 97686,
+      "chars": 22407
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2019-10-30",
+      "accession": "0001326801-19-000066",
+      "tok_offset": 103313,
+      "chars": 24075
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-01-29",
+      "accession": "0001326801-20-000010",
+      "tok_offset": 109360,
+      "chars": 21629
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-02-03",
+      "accession": "0001326801-20-000018",
+      "tok_offset": 114795,
+      "chars": 5786
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-03-09",
+      "accession": "0001326801-20-000023",
+      "tok_offset": 116267,
+      "chars": 8093
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-03-13",
+      "accession": "0001326801-20-000028",
+      "tok_offset": 118316,
+      "chars": 3110
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-03-26",
+      "accession": "0001326801-20-000031",
+      "tok_offset": 119119,
+      "chars": 8677
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-04-29",
+      "accession": "0001326801-20-000046",
+      "tok_offset": 121314,
+      "chars": 23719
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-05-29",
+      "accession": "0001326801-20-000058",
+      "tok_offset": 127270,
+      "chars": 8355
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-07-30",
+      "accession": "0001326801-20-000073",
+      "tok_offset": 129384,
+      "chars": 23520
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-10-29",
+      "accession": "0001326801-20-000081",
+      "tok_offset": 135290,
+      "chars": 23217
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-01-27",
+      "accession": "0001326801-21-000011",
+      "tok_offset": 141120,
+      "chars": 24478
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-04-28",
+      "accession": "0001326801-21-000031",
+      "tok_offset": 147266,
+      "chars": 21029
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-05-27",
+      "accession": "0001326801-21-000040",
+      "tok_offset": 152549,
+      "chars": 7707
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-07-28",
+      "accession": "0001326801-21-000047",
+      "tok_offset": 154502,
+      "chars": 22744
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-09-22",
+      "accession": "0001326801-21-000053",
+      "tok_offset": 160214,
+      "chars": 3314
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-10-25",
+      "accession": "0001326801-21-000062",
+      "tok_offset": 161068,
+      "chars": 25671
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-10-28",
+      "accession": "0001326801-21-000071",
+      "tok_offset": 167513,
+      "chars": 135770
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-01-11",
+      "accession": "0001326801-22-000006",
+      "tok_offset": 201482,
+      "chars": 6207
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-02-02",
+      "accession": "0001326801-22-000015",
+      "tok_offset": 203060,
+      "chars": 26487
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2022-02-03",
+      "accession": "0001326801-22-000018",
+      "tok_offset": 209707,
+      "chars": 429445
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-02-10",
+      "accession": "0001326801-22-000030",
+      "tok_offset": 317090,
+      "chars": 3045
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-04-27",
+      "accession": "0001326801-22-000054",
+      "tok_offset": 317876,
+      "chars": 21999
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-05-27",
+      "accession": "0001326801-22-000066",
+      "tok_offset": 323401,
+      "chars": 10164
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-05-31",
+      "accession": "0001326801-22-000070",
+      "tok_offset": 325968,
+      "chars": 4330
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-06-01",
+      "accession": "0001326801-22-000073",
+      "tok_offset": 327076,
+      "chars": 3747
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-07-27",
+      "accession": "0001326801-22-000079",
+      "tok_offset": 328037,
+      "chars": 24242
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-07-28",
+      "accession": "0001326801-22-000085",
+      "tok_offset": 334124,
+      "chars": 3829
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-08-04",
+      "accession": "0000950103-22-013666",
+      "tok_offset": 335105,
+      "chars": 3637
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-08-09",
+      "accession": "0000950103-22-013830",
+      "tok_offset": 336039,
+      "chars": 394814
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-09-30",
+      "accession": "0001326801-22-000094",
+      "tok_offset": 434768,
+      "chars": 4127
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-10-26",
+      "accession": "0001326801-22-000105",
+      "tok_offset": 435825,
+      "chars": 26793
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-11-09",
+      "accession": "0001326801-22-000116",
+      "tok_offset": 442549,
+      "chars": 16056
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-02-01",
+      "accession": "0001326801-23-000008",
+      "tok_offset": 446588,
+      "chars": 28502
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2023-02-02",
+      "accession": "0001326801-23-000013",
+      "tok_offset": 453741,
+      "chars": 467940
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-02-02",
+      "accession": "0001326801-23-000015",
+      "tok_offset": 570747,
+      "chars": 2934
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-02-13",
+      "accession": "0001326801-23-000019",
+      "tok_offset": 571505,
+      "chars": 2947
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-02-15",
+      "accession": "0001326801-23-000023",
+      "tok_offset": 572267,
+      "chars": 4756
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-03-14",
+      "accession": "0001326801-23-000035",
+      "tok_offset": 573480,
+      "chars": 20418
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-04-10",
+      "accession": "0001326801-23-000038",
+      "tok_offset": 578610,
+      "chars": 4804
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-04-26",
+      "accession": "0001326801-23-000063",
+      "tok_offset": 579836,
+      "chars": 25025
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-05-03",
+      "accession": "0001193125-23-134410",
+      "tok_offset": 586118,
+      "chars": 198441
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-06-02",
+      "accession": "0001326801-23-000083",
+      "tok_offset": 635754,
+      "chars": 9977
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-07-26",
+      "accession": "0001326801-23-000089",
+      "tok_offset": 638274,
+      "chars": 27731
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-10-25",
+      "accession": "0001326801-23-000100",
+      "tok_offset": 645232,
+      "chars": 27144
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-01-18",
+      "accession": "0001326801-24-000003",
+      "tok_offset": 652044,
+      "chars": 2888
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-02-01",
+      "accession": "0001326801-24-000010",
+      "tok_offset": 652791,
+      "chars": 29688
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2024-02-02",
+      "accession": "0001326801-24-000012",
+      "tok_offset": 660240,
+      "chars": 493089
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-02-14",
+      "accession": "0001326801-24-000019",
+      "tok_offset": 783533,
+      "chars": 8398
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-04-24",
+      "accession": "0001326801-24-000044",
+      "tok_offset": 785659,
+      "chars": 21606
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-05-31",
+      "accession": "0001326801-24-000057",
+      "tok_offset": 791086,
+      "chars": 10618
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-07-31",
+      "accession": "0001326801-24-000065",
+      "tok_offset": 793766,
+      "chars": 23440
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-08-09",
+      "accession": "0001193125-24-197873",
+      "tok_offset": 799652,
+      "chars": 198738
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-09-10",
+      "accession": "0001326801-24-000072",
+      "tok_offset": 849362,
+      "chars": 90835
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-10-30",
+      "accession": "0001326801-24-000077",
+      "tok_offset": 872097,
+      "chars": 23346
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-01-06",
+      "accession": "0001326801-25-000005",
+      "tok_offset": 877959,
+      "chars": 10041
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-01-29",
+      "accession": "0001326801-25-000014",
+      "tok_offset": 880495,
+      "chars": 25613
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2025-01-30",
+      "accession": "0001326801-25-000017",
+      "tok_offset": 886924,
+      "chars": 505415
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-02-20",
+      "accession": "0001326801-25-000021",
+      "tok_offset": 1013299,
+      "chars": 4366
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-04-11",
+      "accession": "0001326801-25-000027",
+      "tok_offset": 1014415,
+      "chars": 8269
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-04-30",
+      "accession": "0001326801-25-000050",
+      "tok_offset": 1016509,
+      "chars": 21548
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-05-01",
+      "accession": "0001326801-25-000054",
+      "tok_offset": 1021922,
+      "chars": 360198
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-05-30",
+      "accession": "0001326801-25-000090",
+      "tok_offset": 1111993,
+      "chars": 11321
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-07-30",
+      "accession": "0001628280-25-036719",
+      "tok_offset": 1114849,
+      "chars": 24661
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-07-31",
+      "accession": "0001628280-25-036791",
+      "tok_offset": 1121040,
+      "chars": 374288
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-10-29",
+      "accession": "0001628280-25-047114",
+      "tok_offset": 1214634,
+      "chars": 26682
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-10-30",
+      "accession": "0001628280-25-047240",
+      "tok_offset": 1221331,
+      "chars": 389335
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-11-03",
+      "accession": "0001193125-25-262593",
+      "tok_offset": 1318686,
+      "chars": 217137
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-12-12",
+      "accession": "0001628280-25-056768",
+      "tok_offset": 1372996,
+      "chars": 147242
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-12-19",
+      "accession": "0001628280-25-058337",
+      "tok_offset": 1409833,
+      "chars": 2744
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-01-16",
+      "accession": "0001628280-26-002429",
+      "tok_offset": 1410544,
+      "chars": 5742
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-01-28",
+      "accession": "0001628280-26-003832",
+      "tok_offset": 1412004,
+      "chars": 25219
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2026-01-29",
+      "accession": "0001628280-26-003942",
+      "tok_offset": 1418335,
+      "chars": 521411
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-04-14",
+      "accession": "0001628280-26-025108",
+      "tok_offset": 1548709,
+      "chars": 2903
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-04-29",
+      "accession": "0001628280-26-028364",
+      "tok_offset": 1549460,
+      "chars": 22261
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-04-30",
+      "accession": "0001628280-26-028526",
+      "tok_offset": 1555051,
+      "chars": 389624
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-05-04",
+      "accession": "0001193125-26-204128",
+      "tok_offset": 1652479,
+      "chars": 217052
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-05-29",
+      "accession": "0001628280-26-039193",
+      "tok_offset": 1706768,
+      "chars": 9543
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-07-29",
+      "accession": "0001628280-26-050596",
+      "tok_offset": 1709178,
+      "chars": 23668
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-07-30",
+      "accession": "0001628280-26-050705",
+      "tok_offset": 1715121,
+      "chars": 402728
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-10-21",
+      "accession": "0001628280-26-066700",
+      "tok_offset": 1815825,
+      "chars": 111487
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-10-22",
+      "accession": "0001628280-26-066773",
+      "tok_offset": 1843725,
+      "chars": 421544
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-10-29",
+      "accession": "0001193125-26-438017",
+      "tok_offset": 1949133,
+      "chars": 723439
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-11-05",
+      "accession": "0001193125-26-450074",
+      "tok_offset": 2130021,
+      "chars": 373242
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-11-12",
+      "accession": "0001193125-26-458525",
+      "tok_offset": 2223358,
+      "chars": 268597
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-11-23",
+      "accession": "0001628280-26-075541",
+      "tok_offset": 2290533,
+      "chars": 6730
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-12-08",
+      "accession": "0001628280-26-077948",
+      "tok_offset": 2292240,
+      "chars": 3730
+    }
+  ],
+  "telemetry_cold": {
+    "prompt_tokens": 1935618,
+    "cached_tokens": 0,
+    "uncached_tokens": 1935618,
+    "completion_tokens": 13256,
+    "reasoning_tokens": 11110,
+    "cache_hit_pct": 0.0,
+    "ttft_ms": 135065,
+    "total_ms": 151175,
+    "subq_cost_usd": 0.20019,
+    "dense_frontier_cost_usd": 3.871236
+  },
+  "telemetry_warm": {
+    "prompt_tokens": 1932724,
+    "cached_tokens": 1932416,
+    "uncached_tokens": 308,
+    "completion_tokens": 16384,
+    "reasoning_tokens": 15645,
+    "cache_hit_pct": 99.98,
+    "ttft_ms": 148981,
+    "total_ms": 155256,
+    "subq_cost_usd": 0.027547,
+    "dense_frontier_cost_usd": 3.865448
+  },
+  "snap_probabilities": {
+    "silent_disclosure_deletion": 0.9989,
+    "accounting_policy_or_revenue_shift": 0.7982,
+    "internal_control_or_auditor_distress": 0.19,
+    "footnote_contradiction": 0.9991,
+    "material_forensic_drift_overall": 0.9998,
+    "useful_life_depreciation_extension_risk": 0.9997,
+    "reality_labs_commitment_framing_drift": 0.9993,
+    "ai_capex_off_balance_sheet_obligation_surge": 0.9995
+  },
+  "verified_drifts": [
+    {
+      "id": "DRIFT-1",
+      "headline": "Uncommenced data-center lease obligations jumped from ~$9.96B at FY2021 to $355.73B by Q3 2026, plus $454.52B of contractual commitments",
+      "drift_type": "risk_escalation",
+      "severity": "critical",
+      "token_distance_bridged": 1552461,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-03)",
+        "section": "Note 8. Leases",
+        "tok_offset": 304398,
+        "verbatim_quote": "we have additional operating and finance leases, that have not yet commenced, with lease obligations of approximately $8.34 billion and $1.62 billion, respectively, mostly for offices, data centers, and network infrastructure.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-Q (2026-10-22)",
+        "section": "Note 10. Commitments and Contingencies (Leases and Contractual Commitments)",
+        "tok_offset": 1856859,
+        "verbatim_quote": "These lease obligations were approximately $355.73 billion, consisting of data centers, energy-related infrastructure, colocations, and certain network infrastructure, which will commence during the remainder of 2026 through 2036",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "Off-balance-sheet uncommenced lease exposure grew roughly 35x in under five years, to $355.73B, while non-cancelable contractual commitments reached $454.52B by September 30, 2026. These obligations are disclosed in the footnotes rather than headline MD&A liquidity framing, and connecting the 2022 and 2026 notes requires cross-corpus retrieval far beyond a single 128k context window."
+    },
+    {
+      "id": "DRIFT-2",
+      "headline": "Server/network useful lives ratcheted from 4 to 5.5 years, cutting FY2025 depreciation by $2.92B and lifting net income by $2.59B ($1.00 EPS)",
+      "drift_type": "accounting_policy_shift",
+      "severity": "critical",
+      "token_distance_bridged": 1237386,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-03)",
+        "section": "Note 1. Summary of Significant Accounting Policies (Use of Estimates)",
+        "tok_offset": 276900,
+        "verbatim_quote": "The effect of the 2021 change was a reduction in depreciation expense of $620 million and an increase in net income of $516 million, or $0.18 per diluted share.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-01-29)",
+        "section": "Note 1. Summary of Significant Accounting Policies (Use of Estimates)",
+        "tok_offset": 1514286,
+        "verbatim_quote": "the financial impact of this change in estimate included a reduction in depreciation expense of $2.92 billion and an increase in net income of $2.59 billion, or $1.00 per diluted share, for the year ended December 31, 2025.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "Depreciation life extensions escalated from a $620M FY2021 benefit to $2.92B in FY2025, with the 2026 filing changing the server/network life to 5.5 years even as AI compute obsolescence accelerated. The cumulative benefit inflates operating income and EPS across multiple years, and each 10-K only discloses the current-year impact, so a 128k-chunked RAG system sees one extension at a time and cannot reconstruct the ratchet."
+    },
+    {
+      "id": "DRIFT-3",
+      "headline": "Liquidity assurance now relies on 'financing activities' while Q3 2026 free cash flow turned negative $2.12B",
+      "drift_type": "footnote_contradiction",
+      "severity": "high",
+      "token_distance_bridged": 1599954,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-03)",
+        "section": "Item 7. Liquidity and Capital Resources",
+        "tok_offset": 282910,
+        "verbatim_quote": "We currently anticipate that our available funds and cash flow from operations will be sufficient to meet our operational cash needs and fund our share repurchase program",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-Q (2026-10-22)",
+        "section": "Item 2. Liquidity and Capital Resources",
+        "tok_offset": 1882864,
+        "verbatim_quote": "We currently anticipate that our available funds and cash flow from operations and financing activities will be sufficient to meet our operational cash needs and fund our cash commitments for investing and financing activities",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The liquidity statement was quietly widened from 'operations' to 'operations and financing activities,' while the Q3 2026 earnings release reported free cash flow of negative $2.12B after $34.91B of capex. The insertion of financing activities signals rising dependence on external capital (including $25.0B of May 2026 notes) and contradicts the earlier self-funding representation, a connection only visible when distant MD&A passages are juxtaposed."
+    },
+    {
+      "id": "DRIFT-4",
+      "headline": "Reality Labs losses rose from ~$10B in 2021 to $19.19B in 2025 while the narrative pivoted from metaverse to 70% wearables spend",
+      "drift_type": "risk_escalation",
+      "severity": "high",
+      "token_distance_bridged": 1188258,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-03)",
+        "section": "Item 1A. Risk Factors (Risks Related to Our Business Operations and Financial Results)",
+        "tok_offset": 236299,
+        "verbatim_quote": "our investments in Reality Labs reduced our 2021 overall operating profit by approximately $10 billion, and we expect our investments to increase in future periods.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-01-29)",
+        "section": "Item 1. Business (Reality Labs Products)",
+        "tok_offset": 1424557,
+        "verbatim_quote": "In 2026, we expect to spend approximately 70% of our Reality Labs operating expenses on our wearables initiatives, and the remaining 30% on our VR and Horizon initiatives.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "Reality Labs operating losses nearly doubled from ~$10B in 2021 to $19.19B in 2025, yet the 2026 10-K frames RL primarily around wearables (70% of RL operating expenses) versus the 2025 10-K's 50/50 wearables-metaverse split. The loss trajectory and the framing pivot are spread across multiple annual filings, so chunked retrieval cannot detect that the 'long-term metaverse' rationale was materially recharacterized as AI glasses."
+    },
+    {
+      "id": "DRIFT-5",
+      "headline": "DAU/MAU/ARPU/MAP metrics were retired from periodic reports after FY2023, removing the multi-year user-growth baselines that had anchored engagement disclosure",
+      "drift_type": "silent_deletion",
+      "severity": "high",
+      "token_distance_bridged": 390389,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-03)",
+        "section": "Item 7. Trends in Our Facebook User Metrics",
+        "tok_offset": 272381,
+        "verbatim_quote": "Worldwide DAUs increased 5% to 1.93 billion on average during December 2021 from 1.84 billion during December 2020.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2024-02-02)",
+        "section": "Limitations of Key Metrics and Other Data",
+        "tok_offset": 662770,
+        "verbatim_quote": "we will no longer report DAUs, MAUs, ARPU, and MAP in our periodic reports filed with the Securities and Exchange Commission, but will continue reporting DAP and ARPP",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "After FY2023 the company stopped reporting Facebook DAUs, MAUs, ARPU, and MAP, substituting estimates-based DAP/ARPP that are explicitly subject to a ~3% error margin and exclude WhatsApp visibility. Removing the directly measured Facebook metrics eliminates the multi-year comparability that investors used to assess engagement, while the retirement is buried in the limitations section rather than the primary metrics discussion."
+    },
+    {
+      "id": "DRIFT-6",
+      "headline": "Dividend policy reversed from 'do not expect to pay cash dividends in the foreseeable future' to a declared $0.50 quarterly dividend",
+      "drift_type": "footnote_contradiction",
+      "severity": "high",
+      "token_distance_bridged": 386991,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-03)",
+        "section": "Item 5. Dividend Policy",
+        "tok_offset": 266879,
+        "verbatim_quote": "We intend to retain any future earnings to finance the operation and expansion of our business and fund our share repurchase program, and we do not expect to pay cash dividends in the foreseeable future.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "8-K (2024-02-01)",
+        "section": "Item 8.01 Other Events (dividend declaration)",
+        "tok_offset": 653870,
+        "verbatim_quote": "Meta's board of directors declared a cash dividend of $0.50 per share of its outstanding Class A common stock and Class B common stock",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The FY2021 10-K stated no cash dividend was expected in the foreseeable future, yet by February 2024 the board declared a $0.50 quarterly dividend, later raised to $0.525 and paid alongside $51.28B of remaining buyback authorization. This is a direct contradiction of a capital-allocation representation across a multi-year gap, invisible to a chunked retriever that only surfaces the most recent dividend language."
+    }
+  ],
+  "warm_interrogation": {
+    "question": "Cross-interrogate Meta Platforms' server and network equipment useful-life extensions across the 2022-2026 10-K/10-Q footnotes against its uncommenced data-center lease obligations, non-cancelable AI capex purchase commitments, and October/November 2026 financing/JV 8-Ks, plus cumulative Reality Labs segment operating losses: 1) Summarize exact useful-life extensions and reported dollar depreciation reductions / operating income boosts with verbatim quotes; 2) Quantify the surge in uncommenced data-center leases & purchase commitments through 2026 with verbatim quotes; 3) Summarize how Reality Labs commitment framing and loss guidance shifted.",
+    "answer": "## 1) Useful-life extensions and the reported dollar effects\n\nThe disclosures show a stepwise life-extension pattern (3→4→4.5→5→5.5 years), each time with a smaller depreciation burden than would otherwise have been recorded.\n\n| Filing | Verbatim quote | Amount |\n|---|---|---|\n| [FILING 10-K \\| date=2022-02-03 \\| tok_offset=209707] (FY2021, Note 1 \"Use of Estimates\") | \"we extended the estimated average useful lives of selected cohorts of servers and network assets from three years to four years in prior years as well as in 2021 as a result of longer refresh cycles in our data centers\" and \"The effect of the 2021 change was a reduction in depreciation expense of $620 million and an increase in net income of $516 million, or $0.18 per diluted share.\" | $620M depreciation; $516M net income |\n| [FILING 10-K \\| date=2023-02-02 \\| tok_offset=453741] (FY2022, Note 1) | \"we extended the estimated average useful lives of a majority of the servers and network assets from four years to 4.5 years, effective the second quarter of 2022, and further extended the useful lives to five years effective the fourth quarter of 2022\" | two extensions in one year |\n| same filing | \"The financial impact of the changes was a reduction in depreciation expense of $860 million and an increase in net income of $693 million, or $0.26 per diluted share for the year ended December 31, 2022.\" | $860M depreciation; $693M net income |\n| [FILING 10-K \\| date=2024-02-02 \\| tok_offset=660240] (FY2023) | Useful-life table still reads \"Servers and network assets Four to Five years\"; no new extension is disclosed. | none disclosed |\n| [FILING 8-K \\| date=2025-01-29 \\| tok_offset=880495] (Q4 2024 results, footnote) | \"In January 2025, we completed an assessment of the useful lives of certain servers and network assets, which resulted in an increase in their estimated useful life to 5.5 years, effective beginning fiscal year 2025. Based on the servers and network assets placed in service as of December 31, 2024, we expect this change in accounting estimate will reduce our full year 2025 depreciation expense by approximately $2.9 billion.\" | ~$2.9B expected 2025 |\n| [FILING 10-K \\| date=2025-01-30 \\| tok_offset=886924] (FY2024, Note 1) | \"In January 2025, we completed an assessment of the useful lives of certain servers and network assets, and determined we should extend the estimated useful lives to 5.5 years. This change in accounting estimate will be effective beginning fiscal year 2025.\" | policy change |\n| [FILING 10-Q \\| date=2025-05-01 \\| tok_offset=1021922] (Q1 2025) | \"the financial impact of this change in estimate included a reduction in depreciation expense of $826 million and an increase in net income of $695 million, or $0.27 per diluted share, for the three months ended March 31, 2025\" | $",
+    "verified_citations": [
+      {
+        "quote": "we extended the estimated average useful lives of selected cohorts of servers and network assets from three years to four years in prior years as well as in 2021 as a result of longer refresh cycles in our data centers",
+        "tok_offset": 292568,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "The effect of the 2021 change was a reduction in depreciation expense of $620 million and an increase in net income of $516 million, or $0.18 per diluted share.",
+        "tok_offset": 276900,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "we extended the estimated average useful lives of a majority of the servers and network assets from four years to 4.5 years, effective the second quarter of 2022, and further extended the useful lives to five years effective the fourth quarter of 2022",
+        "tok_offset": 542371,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "The financial impact of the changes was a reduction in depreciation expense of $860 million and an increase in net income of $693 million, or $0.26 per diluted share for the year ended December 31, 2022.",
+        "tok_offset": 542460,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Servers and network assets Four to Five years",
+        "tok_offset": 546781,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "In January 2025, we completed an assessment of the useful lives of certain servers and network assets, which resulted in an increase in their estimated useful life to 5.5 years, effective beginning fiscal year 2025. Based on the servers and network assets placed in service as of December 31, 2024, we expect this change in accounting estimate will reduce our full year 2025 depreciation expense by approximately $2.9 billion.",
+        "tok_offset": 882807,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "In January 2025, we completed an assessment of the useful lives of certain servers and network assets, and determined we should extend the estimated useful lives to 5.5 years. This change in accounting estimate will be effective beginning fiscal year 2025.",
+        "tok_offset": 983076,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "the financial impact of this change in estimate included a reduction in depreciation expense of $826 million and an increase in net income of $695 million, or $0.27 per diluted share, for the three months ended March 31, 2025",
+        "tok_offset": 1028944,
+        "verified_in_raw": true
+      }
+    ]
+  }
+}

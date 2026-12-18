@@ -1,0 +1,27 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments & secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# OS / editor artifacts
+.DS_Store
+*.swp
+*~
+
+# Local external SEC EDGAR cache (if symlinked or placed locally)
+_edgar_cache/

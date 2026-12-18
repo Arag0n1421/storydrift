@@ -1,0 +1,768 @@
+{
+  "ticker": "BA",
+  "company": "BOEING CO",
+  "cik": "0000012927",
+  "prompt_cache_key": "storydrift-v1-ba-12927-c5a94716dbf010016c84",
+  "filings_packed": [
+    {
+      "form": "8-K",
+      "filing_date": "2020-01-10",
+      "accession": "0000012927-20-000003",
+      "tok_offset": 35,
+      "chars": 8591
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-01-21",
+      "accession": "0000012927-20-000006",
+      "tok_offset": 2208,
+      "chars": 2778
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2020-01-31",
+      "accession": "0000012927-20-000014",
+      "tok_offset": 2928,
+      "chars": 393078
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-02-07",
+      "accession": "0001193125-20-028175",
+      "tok_offset": 101218,
+      "chars": 5832
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-02-24",
+      "accession": "0001193125-20-046678",
+      "tok_offset": 102703,
+      "chars": 6435
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2020-03-13",
+      "accession": "0001193125-20-072864",
+      "tok_offset": 104340,
+      "chars": 330715
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-03-23",
+      "accession": "0000012927-20-000030",
+      "tok_offset": 187041,
+      "chars": 3048
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-03-23",
+      "accession": "0000012927-20-000033",
+      "tok_offset": 187829,
+      "chars": 2785
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-04-06",
+      "accession": "0000012927-20-000037",
+      "tok_offset": 188551,
+      "chars": 3079
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2020-04-29",
+      "accession": "0000012927-20-000045",
+      "tok_offset": 189346,
+      "chars": 158771
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-05-04",
+      "accession": "0001193125-20-132533",
+      "tok_offset": 229061,
+      "chars": 7851
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2020-07-29",
+      "accession": "0000012927-20-000065",
+      "tok_offset": 231050,
+      "chars": 184776
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-10-26",
+      "accession": "0000012927-20-000071",
+      "tok_offset": 277266,
+      "chars": 6236
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2020-10-28",
+      "accession": "0000012927-20-000076",
+      "tok_offset": 278852,
+      "chars": 194460
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-11-02",
+      "accession": "0001193125-20-284086",
+      "tok_offset": 327488,
+      "chars": 7194
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-11-10",
+      "accession": "0000012927-20-000078",
+      "tok_offset": 329314,
+      "chars": 2741
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-01-07",
+      "accession": "0000012927-21-000003",
+      "tok_offset": 330024,
+      "chars": 4731
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2021-02-01",
+      "accession": "0000012927-21-000011",
+      "tok_offset": 331233,
+      "chars": 465478
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-02-04",
+      "accession": "0001193125-21-028946",
+      "tok_offset": 447624,
+      "chars": 6882
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-02-17",
+      "accession": "0000012927-21-000020",
+      "tok_offset": 449372,
+      "chars": 3019
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2021-03-05",
+      "accession": "0001193125-21-071321",
+      "tok_offset": 450152,
+      "chars": 294308
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-03-22",
+      "accession": "0001193125-21-089532",
+      "tok_offset": 523752,
+      "chars": 5729
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-04-20",
+      "accession": "0000012927-21-000029",
+      "tok_offset": 525211,
+      "chars": 5763
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2021-04-28",
+      "accession": "0000012927-21-000040",
+      "tok_offset": 526681,
+      "chars": 167083
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-07-13",
+      "accession": "0000012927-21-000059",
+      "tok_offset": 568473,
+      "chars": 2706
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2021-07-28",
+      "accession": "0000012927-21-000073",
+      "tok_offset": 569176,
+      "chars": 187250
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-10-27",
+      "accession": "0000012927-21-000090",
+      "tok_offset": 616010,
+      "chars": 6254
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2021-10-27",
+      "accession": "0000012927-21-000094",
+      "tok_offset": 617600,
+      "chars": 196271
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2022-01-31",
+      "accession": "0000012927-22-000010",
+      "tok_offset": 666689,
+      "chars": 437642
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2022-03-11",
+      "accession": "0001193125-22-073265",
+      "tok_offset": 776121,
+      "chars": 377268
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-04-27",
+      "accession": "0000012927-22-000022",
+      "tok_offset": 870461,
+      "chars": 149298
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-07-27",
+      "accession": "0000012927-22-000058",
+      "tok_offset": 907807,
+      "chars": 160069
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-08-29",
+      "accession": "0001193125-22-232897",
+      "tok_offset": 947845,
+      "chars": 10807
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-10-26",
+      "accession": "0000012927-22-000073",
+      "tok_offset": 950574,
+      "chars": 168132
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-12-12",
+      "accession": "0000012927-22-000080",
+      "tok_offset": 992629,
+      "chars": 3501
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2023-01-27",
+      "accession": "0000012927-23-000007",
+      "tok_offset": 993528,
+      "chars": 393347
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2023-03-03",
+      "accession": "0001193125-23-059893",
+      "tok_offset": 1091887,
+      "chars": 445063
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-04-26",
+      "accession": "0000012927-23-000029",
+      "tok_offset": 1203175,
+      "chars": 130582
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-07-26",
+      "accession": "0000012927-23-000048",
+      "tok_offset": 1235842,
+      "chars": 144526
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-08-24",
+      "accession": "0000012927-23-000051",
+      "tok_offset": 1271995,
+      "chars": 8539
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-10-25",
+      "accession": "0000012927-23-000062",
+      "tok_offset": 1274157,
+      "chars": 150376
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2024-01-31",
+      "accession": "0000012927-24-000010",
+      "tok_offset": 1311773,
+      "chars": 386314
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2024-04-05",
+      "accession": "0001193125-24-088568",
+      "tok_offset": 1408373,
+      "chars": 403598
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-04-24",
+      "accession": "0000012927-24-000025",
+      "tok_offset": 1509295,
+      "chars": 127268
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-05-03",
+      "accession": "0001193125-24-130860",
+      "tok_offset": 1541134,
+      "chars": 8433
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-05-17",
+      "accession": "0000012927-24-000037",
+      "tok_offset": 1543271,
+      "chars": 6551
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-07-01",
+      "accession": "0001193125-24-172676",
+      "tok_offset": 1544936,
+      "chars": 22574
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-07-31",
+      "accession": "0000012927-24-000055",
+      "tok_offset": 1550607,
+      "chars": 157025
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-09-13",
+      "accession": "0001193125-24-218951",
+      "tok_offset": 1589885,
+      "chars": 2554
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-10-15",
+      "accession": "0000012927-24-000068",
+      "tok_offset": 1590548,
+      "chars": 6873
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-10-23",
+      "accession": "0000012927-24-000082",
+      "tok_offset": 1592293,
+      "chars": 178283
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-10-30",
+      "accession": "0001193125-24-247611",
+      "tok_offset": 1636886,
+      "chars": 6101
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-10-31",
+      "accession": "0001193125-24-248743",
+      "tok_offset": 1638440,
+      "chars": 10690
+    },
+    {
+      "form": "S-4/A",
+      "filing_date": "2024-11-27",
+      "accession": "0001193125-24-267224",
+      "tok_offset": 1641141,
+      "chars": 1181504
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2025-02-03",
+      "accession": "0000012927-25-000015",
+      "tok_offset": 1936539,
+      "chars": 420587
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2025-03-07",
+      "accession": "0001193125-25-049921",
+      "tok_offset": 2041707,
+      "chars": 385366
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-04-23",
+      "accession": "0000012927-25-000031",
+      "tok_offset": 2138071,
+      "chars": 146628
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-04-24",
+      "accession": "0001193125-25-093515",
+      "tok_offset": 2174750,
+      "chars": 10343
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-06-04",
+      "accession": "0000012927-25-000041",
+      "tok_offset": 2177363,
+      "chars": 4943
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-07-29",
+      "accession": "0000012927-25-000062",
+      "tok_offset": 2178625,
+      "chars": 161371
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-08-28",
+      "accession": "0000012927-25-000064",
+      "tok_offset": 2218989,
+      "chars": 6825
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-10-29",
+      "accession": "0001628280-25-047023",
+      "tok_offset": 2220723,
+      "chars": 166924
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2026-01-30",
+      "accession": "0001628280-26-004357",
+      "tok_offset": 2262475,
+      "chars": 425286
+    }
+  ],
+  "telemetry_cold": {
+    "prompt_tokens": 2052531,
+    "cached_tokens": 0,
+    "uncached_tokens": 2052531,
+    "completion_tokens": 11384,
+    "reasoning_tokens": 9220,
+    "cache_hit_pct": 0.0,
+    "ttft_ms": 119392,
+    "total_ms": 137483,
+    "subq_cost_usd": 0.210945,
+    "dense_frontier_cost_usd": 4.105062
+  },
+  "telemetry_warm": {
+    "prompt_tokens": 2051185,
+    "cached_tokens": 2050944,
+    "uncached_tokens": 241,
+    "completion_tokens": 6233,
+    "reasoning_tokens": 4543,
+    "cache_hit_pct": 99.99,
+    "ttft_ms": 37662,
+    "total_ms": 48729,
+    "subq_cost_usd": 0.02365,
+    "dense_frontier_cost_usd": 4.10237
+  },
+  "snap_probabilities": {
+    "silent_disclosure_deletion": 0.2418,
+    "accounting_policy_or_revenue_shift": 0.345,
+    "internal_control_or_auditor_distress": 0.63,
+    "footnote_contradiction": 0.6551,
+    "material_forensic_drift_overall": 0.8408,
+    "spirit_aerosystems_supplier_mutation": 0.9988,
+    "program_accounting_abnormal_cost_and_forward_loss_shift": 0.8161,
+    "quality_control_and_doj_dpa_escalation": 0.998
+  },
+  "verified_drifts": [
+    {
+      "id": "DRIFT-1",
+      "headline": "777X 'first delivery targeted for 2021' becomes a $4.9B reach-forward loss with deliveries re-baselined to 2027",
+      "drift_type": "accounting_policy_shift",
+      "severity": "critical",
+      "token_distance_bridged": 2302726,
+      "earlier_anchor": {
+        "filing": "FY2019 10-K (2020-01-31)",
+        "section": "Item 7 MD&A - Commercial Airplanes, 777 Program",
+        "tok_offset": 28312,
+        "verbatim_quote": "We have experienced issues in engine design and development on the 777X. The first flight of the 777X was completed on January 25, 2020, and first delivery is targeted for 2021.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "FY2025 10-K (2026-01-30)",
+        "section": "Note 9 Inventories - Commercial Aircraft Programs",
+        "tok_offset": 2331038,
+        "verbatim_quote": "During the years ended December 31, 2025 and 2024, we determined that estimated costs to complete the 777X program plus the costs already included in 777X inventory exceed estimated revenues from the program.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "In FY2019 the 777X was presented as a development program with a near-term delivery target and only engine-development friction. By FY2025 the program had crossed into a reach-forward loss position, requiring immediate recognition of a $4.9B charge in 2025 on top of $3.5B in 2024, with certification and change-incorporation costs exceeding estimated revenues. The two statements sit roughly 2.26 million tokens apart and are never adjacent; a chunked system would return the optimistic 2021 target without the later loss recognition, obscuring the full reversal of program economics."
+    },
+    {
+      "id": "DRIFT-2",
+      "headline": "737 MAX 'deliveries resume mid-2020' assumption mutates into FAA-mandated production cap requiring regulator concurrence",
+      "drift_type": "risk_escalation",
+      "severity": "critical",
+      "token_distance_bridged": 2257415,
+      "earlier_anchor": {
+        "filing": "FY2019 10-K (2020-01-31)",
+        "section": "Item 1A Risk Factors - 737 MAX",
+        "tok_offset": 9454,
+        "verbatim_quote": "We have assumed that regulatory approval will enable 737 MAX deliveries to resume during mid-2020.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "FY2025 10-K (2026-01-30)",
+        "section": "Item 1 Business - Regulatory Matters",
+        "tok_offset": 2266869,
+        "verbatim_quote": "The 737 program may only increase production rates and/or implement new production lines with the concurrence of the FAA.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "In FY2019 management framed return-to-service as a timing assumption ('we have assumed' deliveries resume mid-2020). By FY2024 the FAA had not merely cleared the fleet but had become a rate-governor over the 737 production system, following the January 2024 737-9 door plug accident and its quality-control investigation. The mutation from an internal assumption to an externally imposed production constraint is only visible by linking filings roughly 1.9 million tokens apart; any 128k chunked retrieval would surface one sentence without the other and miss that management's assumption was superseded by regulator control."
+    },
+    {
+      "id": "DRIFT-3",
+      "headline": "DOJ DPA 'conspiracy to defraud' compliance framework collapses into an NPA with a $487.2M monetary penalty after a determined DPA breach",
+      "drift_type": "risk_escalation",
+      "severity": "critical",
+      "token_distance_bridged": 1847369,
+      "earlier_anchor": {
+        "filing": "8-K (2021-01-07)",
+        "section": "Item 1.01 Entry Into a Material Definitive Agreement",
+        "tok_offset": 330673,
+        "verbatim_quote": "Under the DPA, the Company has agreed to the filing of a criminal information charging the Company with one count of conspiracy to defraud the United States",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "8-K (2025-06-04)",
+        "section": "Item 1.01 Entry into a Material Definitive Agreement",
+        "tok_offset": 2178042,
+        "verbatim_quote": "Pursuant to the NPA, the Company is subject to a $487.2 million overall criminal monetary penalty, $243.6 million of which was paid in 2021 pursuant to the DPA",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The January 2021 DPA was presented as a three-year deferred-prosecution resolution with dismissal expected on compliance. The 2025 NPA records that DOJ determined Boeing did not fulfill those obligations, converting the matter into a monetary and compliance-consultant resolution with a fixed $487.2M penalty and $455M of mandated compliance/quality/safety investment. Connecting the original DPA terms to the final NPA requires spanning roughly 1.85 million tokens; chunked retrieval would not preserve the progression from 'will be dismissed provided compliance' to 'determined we did not fulfill our obligations'."
+    },
+    {
+      "id": "DRIFT-4",
+      "headline": "Standing 'indefinitely reinvested' foreign earnings tax position is reversed, exposing previously unrecorded deferred taxes",
+      "drift_type": "footnote_contradiction",
+      "severity": "high",
+      "token_distance_bridged": 2265025,
+      "earlier_anchor": {
+        "filing": "FY2019 10-K (2020-01-31)",
+        "section": "Note 5 Income Taxes",
+        "tok_offset": 64378,
+        "verbatim_quote": "We have not provided for foreign withholding tax on the undistributed earnings from our non-U.S. subsidiaries because such earnings are considered to be indefinitely reinvested.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "FY2025 10-K (2026-01-30)",
+        "section": "Note 6 Income Taxes",
+        "tok_offset": 2329403,
+        "verbatim_quote": "Beginning in 2024, we determined that earnings from our non-U.S. subsidiaries are no longer considered to be indefinitely reinvested.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "For years Boeing asserted an indefinite-reinvestment position, meaning no withholding or related deferred taxes were recorded on undistributed foreign earnings. The later filing reverses that assertion, a change that alters the deferred tax liability analysis and the valuation-allowance assessment. The reversal is buried in a tax footnote roughly 2.26 million tokens from the original policy language; a chunked RAG system would return the old assertion from early filings and miss that the assumption is no longer valid."
+    },
+    {
+      "id": "DRIFT-5",
+      "headline": "787 'near breakeven' margin assurance is followed by multi-year abnormal production costs expensed as incurred",
+      "drift_type": "footnote_contradiction",
+      "severity": "high",
+      "token_distance_bridged": 2015356,
+      "earlier_anchor": {
+        "filing": "10-Q (2020-10-28)",
+        "section": "Item 2 MD&A - Commercial Airplanes, 787 Program",
+        "tok_offset": 316119,
+        "verbatim_quote": "The 787 program has near breakeven gross margins due to the reductions in the production rates and the reduction in the program accounting quantity.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "FY2025 10-K (2026-01-30)",
+        "section": "Note 9 Inventories - Commercial Aircraft Programs",
+        "tok_offset": 2331475,
+        "verbatim_quote": "We expensed abnormal production costs of $30, $256, and $1,014 during the years ended December 31, 2025, 2024 and 2023.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The Q3 2020 10-Q filing characterized 787 margins as near breakeven, i.e., a narrow but positive program estimate. The later filing discloses that production costs below normal levels and inspection/rework costs have been classified as abnormal and charged to earnings rather than inventoried, cumulatively in the billions. That is a shift in where costs land (period expense versus program inventory), which a reader can only detect by pairing the earlier margin characterization with the later abnormal-cost footnote across roughly 1.6 million tokens."
+    },
+    {
+      "id": "DRIFT-6",
+      "headline": "Generic Tier-1 supplier dependence disclosure is later quantified as Spirit being Boeing's largest dependency, culminating in an all-stock re-acquisition",
+      "drift_type": "risk_escalation",
+      "severity": "high",
+      "token_distance_bridged": 1645897,
+      "earlier_anchor": {
+        "filing": "FY2019 10-K (2020-01-31)",
+        "section": "Item 1A Risk Factors - subcontractors and suppliers",
+        "tok_offset": 14129,
+        "verbatim_quote": "Our ability to deliver products and services that satisfy customer requirements is heavily dependent on the performance and financial stability of our subcontractors and suppliers",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "S-4/A (2024-11-27)",
+        "section": "Summary - Parties to the Merger / Spirit AeroSystems Holdings, Inc.",
+        "tok_offset": 1660026,
+        "verbatim_quote": "Boeing is the largest customer of Spirit. For the 12 months ended December 31, 2023, approximately 64% of Spirit\u2019s net revenues were generated from sales to Boeing.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The FY2019 filing describes supplier risk in generic, aggregated terms, giving no sense that a single Tier-1 supplier carried such concentration. The 2024 S-4/A quantifies that Spirit derived roughly 64% of its revenue from Boeing, which is the economic rationale behind the all-stock merger (with Boeing also funding Spirit liquidity advances and the Airbus payment). Linking the boilerplate risk language to the actual concentration and subsequent acquisition requires spanning roughly 1.6 million tokens; chunked retrieval would treat the generic supplier clause as stable and never connect it to the merger."
+    }
+  ],
+  "warm_interrogation": {
+    "question": "Forensic Cross-Filing Interrogation for BOEING CO (BA): Synthesize in 4 concise bullet points the exact quantitative mutations from the FY2019 10-K (2020-01-31) through the FY2024 10-K (2025-02-03) and July 1, 2024 8-K across: (1) 737, 787, and 777X program accounting quantities, abnormal production cost charges, and reach-forward losses in Note 1 and Note 7; (2) Spirit AeroSystems advance funding, fuselage quality non-conformances, and re-acquisition merger valuation; and (3) FAA 38/month production cap and DOJ 2021 Deferred Prosecution Agreement breach disclosures. Cite exact `[FILING ...]` dates, note numbers, and character-for-character verbatim quotes in double quotes.",
+    "answer": "**Forensic corpus notes:** all [FILING ...] markers and their tok_offsets were indexed without truncation; the Spirit merger background also required the S-4/A (2024-11-27), which is in the corpus. All quotes below are copied character-for-character from the filing text.\n\n---\n\n**1. Program accounting quantities (10-K 2020-01-31 \u2192 10-K 2025-02-03, Commercial Airplanes \"Accounting Quantity\" tables)**\n\n- FY2019 baseline [FILING 10-K | 2020-01-31]: \"Program accounting quantities | 10,400 | 1,574 | 1,195 | 1,690 | ** | 1,600\" (737 / 747 / 767 / 777 / 777X / 787), with 777X unquantified: \"** The accounting quantity for the 777X will be determined in the year of first airplane delivery.\"\n- FY2024 [FILING 10-K | 2025-02-03]: \"Program accounting quantities | 12,400 | 1,263 | 1,828 | 650 | 1,900\" \u2192 737 +2,000 units, 787 +300, and 777X first quantified at 350 in Q4 2020 then raised: \"The initial accounting quantity of 350 airplanes established in the fourth quarter of 2020 consists of 777X passenger airplanes\" [FILING 10-K | 2022-01-31], then \"We increased the accounting quantity for the 777X program by 100 units in the third quarter of 2025 and 50 units in the fourth quarter of 2025\" (350 \u2192 500 \u2192 650). 737 also cut 400 units in Q1 2020: \"we reduced the number of aircraft included in the accounting quantity by 400 units\" [FILING 10-K | 2021-02-01].\n\n**2. Abnormal production cost charges and reach-forward losses (Note 1 / Note 7 or Note 9 of each 10-K)**\n\n- First 737-MAX abnormal cost estimate [FILING 10-K | 2021-02-01]: \"the suspension of 737 MAX production and lower production rates is expected to result in approximately $4.0 billion of abnormal production costs in 2020 and 2021 that will be expensed as incurred.\" Restated upward [FILING 10-K | 2023-01-27]: \"we expect to incur approximately $5 billion of abnormal production costs that are being expensed as incurred.\"\n- 787 abnormal costs expensed: \"We expensed abnormal production costs of $30, $256, and $1,014 during the years ended December 31, 2025, 2024 and 2023\" [FILING 10-K | 2025-02-03]; 777X: \"there were no abnormal production costs during the years ended December 31, 2025 and 2024\" after $513 million in 2023.\n- Reach-forward sequences: 777X Q4 2020 \"$6,493\" (\"The resulting reach-forward loss of $6,493 was recorded as a reduction to deferred production costs.\" [FILING 10-K | 2021-02-01]); 787 2021 \"$3,460\" (\"The resulting reach-forward loss of $3,460 was recorded as a reduction to deferred production costs.\" [FILING 10-K | 2022-01-31]); 777X again 2024 \"$3,499\"; 767 2024 \"$398 million during the third quarter of 2024\" plus \"an additional reach-forward loss of $182 million\"; 777X 2025 \"The resulting reach-forward loss of $4,899 in 2025 was recorded as a reduction of deferred production costs, unamortized tooling and other non-recurring costs.\" Aggregate BCA charge in the latest filing: \"reach-forward losses of $5,283 million on the 777X and 767 programs in 2025\" [FILING 10-K | 2026-01-30].\n\n**3. Spirit AeroSystems funding, fuselage non-conformances and re-acquisition valuation**\n\n- Advance funding crept up: \"During 2023 and 2024, Boeing reached agreements to provide Spirit up to $1,067 to support its liquidity, rate readiness, and 787 tooling and capital expenditures, of which $166 has yet to be drawn.\" [FILING 10-K | 2025-02-03] \u2192 \"Since 2023, Boeing reached agreements to provide Spirit up to $1,199 ... of which $16 has yet to be drawn.\" [FILING 10-Q | 2025-07-29]. No Spirit funding disclosure exists in the FY2019 10-K (2020-01-31).\n- Quality non-conformances: \"During the third quarter of 2023, we discovered non-conforming holes in the aft pressure dome of certain 737-7, 737-8 and 737 military derivative aircraft.\" [FILING 10-Q | 2023-10-25]; post-accident regulator findings: \"The FAA found multiple instances where the companies failed to comply with manufacturing quality control requirements\" [FILING 10-K | 2025-02-03].\n- Valuation drift: at announcement [FILING 8-K | 2024-07-01]: \"an equity value of approximately $4,700, or $37.25 per share of Spirit Class A Common Stock\" with \"The transaction will include the assumption of Spirit's net debt at closing.\" After closing [FILING 10-K | 2026-01-30]: \"Total consideration for the Spirit Acquisition was $8,371\" (goodwill \"$9,997\"), with \"an exchange ratio of 0.1955\". The S-4 background [FILING S-4/A | 2024-11-27] shows the price path: \"$33.00 per share cash merger consideration\" \u2192 \"$39.15 per share in cash\" \u2192 \"$40.00 per share in cash\" \u2192 \"$35.50 per share in cash\" \u2192 final $37.25 payable in Boeing shares.\n\n**4. FAA 38/month production cap and DOJ Deferred Prosecution Agreement breach**\n\n- Cap: \"On January 24, 2024, the FAA stated that it will not approve production rate increases or additional production lines for the 737 MAX until it is satisfied that Boeing is in full compliance with required quality control procedures.\" [FILING 10-K | 2025-02-03]; lifted ceiling: \"the FAA communicated it will not support production rate increases beyond 38 per month or additional production lines\" and \"In October 2025 ... supported an increase of the 737 production rate to 42 per month.\" [FILING 10-K | 2026-01-30].\n- DPA executed [FILING 8-K | 2021-01-07] with \"$500 million in additional compensation\" and \"the criminal information will be dismissed after three years, provided that the Company fully complies with its obligations under the DPA\". Breach: \"On May 14, 2024, the Department notified us of its determination that we did not fulfill our obligations under the DPA and that the Department would not move to dismiss the case.\" [FILING 10-K | 2025-02-03]; plea rejected: \"On December 5, 2024, the Court rejected the proposed plea agreement, citing the proposed agreement\u2019s provisions governing the monitor\u2019s selection and supervision.\" Resolution [FILING 8-K | 2025-06-04] (NPA): \"a $487.2 million overall criminal monetary penalty\" with \"pay $444.5 million in additional compensation\" and \"invest $455.0 million\". Note the $500 million \u2192 $444.5 million compensation mutation.",
+    "verified_citations": [
+      {
+        "quote": "Program accounting quantities | 10,400 | 1,574 | 1,195 | 1,690 | ** | 1,600",
+        "tok_offset": 27848,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "** The accounting quantity for the 777X will be determined in the year of first airplane delivery.",
+        "tok_offset": 28059,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Program accounting quantities | 12,400 | 1,263 | 1,828 | 650 | 1,900",
+        "tok_offset": 2295240,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "The initial accounting quantity of 350 airplanes established in the fourth quarter of 2020 consists of 777X passenger airplanes",
+        "tok_offset": 700822,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "We increased the accounting quantity for the 777X program by 100 units in the third quarter of 2025 and 50 units in the fourth quarter of 2025",
+        "tok_offset": 2296178,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "we reduced the number of aircraft included in the accounting quantity by 400 units",
+        "tok_offset": 201149,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "the suspension of 737 MAX production and lower production rates is expected to result in approximately $4.0 billion of abnormal production costs in 2020 and 2021 that will be expensed as incurred.",
+        "tok_offset": 42714,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "we expect to incur approximately $5 billion of abnormal production costs that are being expensed as incurred.",
+        "tok_offset": 243671,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "We expensed abnormal production costs of $30, $256, and $1,014 during the years ended December 31, 2025, 2024 and 2023",
+        "tok_offset": 2331475,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "there were no abnormal production costs during the years ended December 31, 2025 and 2024",
+        "tok_offset": 2331016,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "The resulting reach-forward loss of $6,493 was recorded as a reduction to deferred production costs.",
+        "tok_offset": 407630,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "The resulting reach-forward loss of $3,460 was recorded as a reduction to deferred production costs.",
+        "tok_offset": 740595,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "$398 million during the third quarter of 2024",
+        "tok_offset": 1969878,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "an additional reach-forward loss of $182 million",
+        "tok_offset": 1969929,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "The resulting reach-forward loss of $4,899 in 2025 was recorded as a reduction of deferred production costs, unamortized tooling and other non-recurring costs.",
+        "tok_offset": 2331091,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "reach-forward losses of $5,283 million on the 777X and 767 programs in 2025",
+        "tok_offset": 2294067,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "During 2023 and 2024, Boeing reached agreements to provide Spirit up to $1,067 to support its liquidity, rate readiness, and 787 tooling and capital expenditures, of which $166 has yet to be drawn.",
+        "tok_offset": 1999307,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "During the third quarter of 2023, we discovered non-conforming holes in the aft pressure dome of certain 737-7, 737-8 and 737 military derivative aircraft.",
+        "tok_offset": 1302257,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "The FAA found multiple instances where the companies failed to comply with manufacturing quality control requirements",
+        "tok_offset": 1533479,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "an equity value of approximately $4,700, or $37.25 per share of Spirit Class A Common Stock",
+        "tok_offset": 1555894,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "The transaction will include the assumption of Spirit's net debt at closing.",
+        "tok_offset": 1555917,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Total consideration for the Spirit Acquisition was $8,371",
+        "tok_offset": 2324607,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "On January 24, 2024, the FAA stated that it will not approve production rate increases or additional production lines for the 737 MAX until it is satisfied that Boeing is in full compliance with required quality control procedures.",
+        "tok_offset": 1341717,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "$500 million in additional compensation",
+        "tok_offset": 330768,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "the criminal information will be dismissed after three years, provided that the Company fully complies with its obligations under the DPA",
+        "tok_offset": 330922,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "On May 14, 2024, the Department notified us of its determination that we did not fulfill our obligations under the DPA and that the Department would not move to dismiss the case.",
+        "tok_offset": 2025947,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "On December 5, 2024, the Court rejected the proposed plea agreement, citing the proposed agreement\u2019s provisions governing the monitor\u2019s selection and supervision.",
+        "tok_offset": 2026128,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "a $487.2 million overall criminal monetary penalty",
+        "tok_offset": 2178054,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "pay $444.5 million in additional compensation",
+        "tok_offset": 2178164,
+        "verified_in_raw": true
+      }
+    ]
+  }
+}

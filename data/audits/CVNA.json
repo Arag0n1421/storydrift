@@ -1,0 +1,393 @@
+{
+  "ticker": "CVNA",
+  "company": "CARVANA CO.",
+  "cik": "0001690820",
+  "prompt_cache_key": "storydrift-v1-cvna-1690820-bd6c623799544825b842",
+  "filings_packed": [
+    {
+      "form": "10-K",
+      "filing_date": "2021-02-25",
+      "accession": "0001690820-21-000069",
+      "tok_offset": 36,
+      "chars": 539194
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2022-02-24",
+      "accession": "0001690820-22-000080",
+      "tok_offset": 134855,
+      "chars": 523019
+    },
+    {
+      "form": "8-K/A",
+      "filing_date": "2022-02-25",
+      "accession": "0001193125-22-054492",
+      "tok_offset": 265632,
+      "chars": 399837
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-03-22",
+      "accession": "0001690820-22-000105",
+      "tok_offset": 365618,
+      "chars": 23603
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-04-26",
+      "accession": "0001193125-22-120197",
+      "tok_offset": 371545,
+      "chars": 206965
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-05-10",
+      "accession": "0001193125-22-146314",
+      "tok_offset": 423313,
+      "chars": 564275
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-09-22",
+      "accession": "0001690820-22-000275",
+      "tok_offset": 564411,
+      "chars": 160430
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-01-17",
+      "accession": "0001193125-23-008978",
+      "tok_offset": 604545,
+      "chars": 219026
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-01-17",
+      "accession": "0001690820-23-000019",
+      "tok_offset": 659331,
+      "chars": 30344
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-01-20",
+      "accession": "0001690820-23-000021",
+      "tok_offset": 666942,
+      "chars": 12044
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2023-02-23",
+      "accession": "0001690820-23-000052",
+      "tok_offset": 669979,
+      "chars": 545095
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-07-19",
+      "accession": "0001193125-23-189188",
+      "tok_offset": 806274,
+      "chars": 1545392
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-08-02",
+      "accession": "0001690820-23-000243",
+      "tok_offset": 1192649,
+      "chars": 53129
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-08-21",
+      "accession": "0001690820-23-000267",
+      "tok_offset": 1205960,
+      "chars": 56215
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-09-01",
+      "accession": "0001690820-23-000273",
+      "tok_offset": 1220042,
+      "chars": 1879419
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-01-16",
+      "accession": "0001690820-24-000020",
+      "tok_offset": 1689927,
+      "chars": 45780
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2024-02-22",
+      "accession": "0001690820-24-000093",
+      "tok_offset": 1701398,
+      "chars": 546372
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-06-06",
+      "accession": "0001690820-24-000232",
+      "tok_offset": 1838013,
+      "chars": 12146
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-01-06",
+      "accession": "0001690820-25-000019",
+      "tok_offset": 1841078,
+      "chars": 16415
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2025-02-19",
+      "accession": "0001690820-25-000074",
+      "tok_offset": 1845207,
+      "chars": 459867
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-04-29",
+      "accession": "0001690820-25-000134",
+      "tok_offset": 1960196,
+      "chars": 115854
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2026-02-18",
+      "accession": "0001690820-26-000009",
+      "tok_offset": 1989185,
+      "chars": 462624
+    }
+  ],
+  "telemetry_cold": {
+    "prompt_tokens": 1755189,
+    "cached_tokens": 0,
+    "uncached_tokens": 1755189,
+    "completion_tokens": 16384,
+    "reasoning_tokens": 16384,
+    "cache_hit_pct": 0.0,
+    "ttft_ms": 185613,
+    "total_ms": 185614,
+    "subq_cost_usd": 0.183711,
+    "dense_frontier_cost_usd": 3.510378
+  },
+  "telemetry_warm": {
+    "prompt_tokens": 1753894,
+    "cached_tokens": 1753728,
+    "uncached_tokens": 166,
+    "completion_tokens": 5077,
+    "reasoning_tokens": 4101,
+    "cache_hit_pct": 99.99,
+    "ttft_ms": 35486,
+    "total_ms": 41420,
+    "subq_cost_usd": 0.020092,
+    "dense_frontier_cost_usd": 3.507788
+  },
+  "snap_probabilities": {
+    "silent_disclosure_deletion": 0.1473,
+    "accounting_policy_or_revenue_shift": 0.7518,
+    "internal_control_or_auditor_distress": 0.4208,
+    "footnote_contradiction": 0.855,
+    "material_forensic_drift_overall": 0.9997,
+    "related_party_drivetime_servicing_dependency": 0.9983,
+    "securitization_gain_on_loan_sale_vulnerability": 0.9988
+  },
+  "verified_drifts": [
+    {
+      "id": "DRIFT-1",
+      "headline": "Gain-on-loan-sale dependence grew from $217.6M to $1.2B",
+      "drift_type": "risk_escalation",
+      "severity": "critical",
+      "token_distance_bridged": 1969260,
+      "earlier_anchor": {
+        "filing": "10-K (2021-02-25)",
+        "section": "Note 7 - Finance Receivable Sale Agreements",
+        "tok_offset": 103773,
+        "verbatim_quote": "gain related to finance receivables sold to financing partners and pursuant to securitization transactions was approximately $217.6 million",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-02-18)",
+        "section": "Note 7 - Finance Receivable Sale Agreements",
+        "tok_offset": 2073033,
+        "verbatim_quote": "gain related to finance receivables sold to financing partners and pursuant to securitization transactions was $1.2 billion",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "A 5.5x increase in gain-on-sale concentration means gross profit increasingly depends on capital-market execution rather than vehicle margin. Cross-year scaling is invisible in single-filing chunks."
+    },
+    {
+      "id": "DRIFT-2",
+      "headline": "TRA went from unrecorded to a $2.2B expense",
+      "drift_type": "footnote_contradiction",
+      "severity": "critical",
+      "token_distance_bridged": 1943399,
+      "earlier_anchor": {
+        "filing": "10-K (2021-02-25)",
+        "section": "Note 14 - Income Taxes",
+        "tok_offset": 123685,
+        "verbatim_quote": "the Company has concluded, based on applicable accounting standards, that it was more likely than not that its deferred tax assets subject to the TRA would not be realized",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-02-18)",
+        "section": "Note 14 - Income Taxes",
+        "tok_offset": 2067084,
+        "verbatim_quote": "the Company recorded TRA expense of $2.2 billion which was recorded to other expense (income), net",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "Reversing a multi-year no-liability position produced a single charge larger than any annual operating result before 2025, swinging net income. The valuation-allowance release and TRA recognition are linked but separated by millions of tokens."
+    },
+    {
+      "id": "DRIFT-3",
+      "headline": "DriveTime VSC commissions up ~14x to $338M",
+      "drift_type": "risk_escalation",
+      "severity": "high",
+      "token_distance_bridged": 1970064,
+      "earlier_anchor": {
+        "filing": "10-K (2021-02-25)",
+        "section": "Note 6 - Related Party Transactions",
+        "tok_offset": 100250,
+        "verbatim_quote": "approximately $93.6 million, $55.6 million, and $23.7 million, respectively, of commissions earned on VSCs sold to its customers and administered by DriveTime",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-02-18)",
+        "section": "Note 6 - Related Party Transactions",
+        "tok_offset": 2070314,
+        "verbatim_quote": "$338 million, $193 million, and $138 million, respectively, of commissions earned on VSCs sold to its customers and administered by DriveTime",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "A related party administers the product that drives a large share of other sales and revenues, which grew from $23.7M to $338M. The anchors sit far apart, so windowed retrieval sees one number and never the multiple."
+    },
+    {
+      "id": "DRIFT-4",
+      "headline": "Ally forward-flow commitment rose from $4.0B to $6.0B",
+      "drift_type": "risk_escalation",
+      "severity": "high",
+      "token_distance_bridged": 1295605,
+      "earlier_anchor": {
+        "filing": "10-K (2023-02-23)",
+        "section": "Note 7 - Finance Receivable Sale Agreements",
+        "tok_offset": 776775,
+        "verbatim_quote": "the Ally Parties committed to purchase up to a maximum of $4.0 billion of principal balances of finance receivables through March 2022",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-02-18)",
+        "section": "Note 7 - Finance Receivable Sale Agreements",
+        "tok_offset": 2072380,
+        "verbatim_quote": "amended to increase the commitment by Ally to purchase up to $6.0 billion of principal balance of finance receivables",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "Receivable funding capacity with a single counterparty expanded 50% while renewal cycles shortened to annual terms. The intermediate amendments live only in scattered 8-Ks, breaking any linear retrieval chain."
+    },
+    {
+      "id": "DRIFT-5",
+      "headline": "Root warrant valuation switched Monte Carlo to Black-Scholes",
+      "drift_type": "accounting_policy_shift",
+      "severity": "high",
+      "token_distance_bridged": 147022,
+      "earlier_anchor": {
+        "filing": "10-K (2025-02-19)",
+        "section": "Note 18 - Fair Value of Financial Instruments",
+        "tok_offset": 1949643,
+        "verbatim_quote": "The Company used a Monte Carlo simulation to estimate the fair value of these Root Warrants, which are classified as Level 3",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-02-18)",
+        "section": "Note 17 - Fair Value of Financial Instruments",
+        "tok_offset": 2096665,
+        "verbatim_quote": "After September 1, 2025, the Company used a Black-Scholes model to estimate the fair value of these Root Warrants",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "A Level 3 model change tied to tranche expiration alters volatility capture and fair value sensitivity without any restatement. Only a full-corpus read exposes the methodological swap."
+    }
+  ],
+  "warm_interrogation": {
+    "question": "Keep reasoning brief. In 4 concise forensic bullet points for CARVANA CO. (CVNA), trace across 2020\u20132025: (1) related-party DriveTime loan servicing fee expenses and VSC/GAP Master Dealer commission revenues in Note 6 / Note 7 (Related Party Transactions), (2) the disappearance or restructuring of SilverRock / Root related-party warranty & insurance arrangements, and (3) gain-on-loan-sale securitization VIE retained beneficial interests and Ally Master Purchase and Sale Agreement flow purchase commitments across the 10-Ks and 2023\u20132025 Item 1.01 8-Ks. Include exact short verbatim quotes in double quotes with `[FILING ...]` dates.",
+    "answer": "- **DriveTime servicing fees & VSC commissions (Note 6/Note 7) grew then reversed:** servicing fees rose from \"approximately $6.1 million, $4.2 million, and $0.9 million\" [FILING 10-K | date=2021-02-25] to \"$10 million, $6 million, and $6 million\" [FILING 10-K | date=2023-02-23] and \"$13 million\" peak before falling to \"$6 million, $10 million, and $13 million\" [FILING 10-K | date=2026-02-18], while VSC commissions on DriveTime-administered contracts climbed from \"approximately $93.6 million, $55.6 million, and $23.7 million\" [FILING 10-K | date=2021-02-25] to \"$176 million, $186 million, and $94 million\" [FILING 10-K | date=2023-02-23] and \"$338 million, $193 million, and $138 million\" [FILING 10-K | date=2026-02-18] \u2014 related-party revenue scaling far faster than related-party service cost.\n\n- **SilverRock/BlueShore/Root warranty & insurance relationships restructured or retired:** BlueShore GAP insurance was active in FY2020 (\"The Company purchased insurance policies from BlueShore Insurance Company (\"BlueShore\"), an affiliate of DriveTime\" [FILING 10-K | date=2021-02-25]) but discontinued (\"The Company did not purchase any such policies during the year ended December 31, 2021.\" [FILING 10-K | date=2022-02-24]); GAP administration moved away from DriveTime (\"As of February 2020, all of the Company's on-going GAP waiver coverage sales began to be administered by an unrelated party.\" [FILING 10-K | date=2021-02-25]); SilverRock agreements persist in exhibit indexes through the FY2024 10-K but are absent from the FY2025 exhibit index [FILING 10-K | date=2026-02-18]; Root insurance warrants were allowed to lapse (\"Three tranches of Root Warrants, for 2.4 million, 3.2 million, and 1.6 million shares of Root's Class A common stock, respectively, expired on September 1, 2025.\" [FILING 10-K | date=2026-02-18]).\n\n- **Retained securitization VIEs and gain-on-sale volume expanded sharply:** retained beneficial interests in unconsolidated VIEs \"as of December 31, 2020 and 2019 were approximately $131.3 million and $98.8 million\" [FILING 10-K | date=2021-02-25] versus \"as of December 31, 2025 and 2024 were $486 million and $464 million\" [FILING 10-K | date=2026-02-18]; total gain on loan sales grew from \"$217.6 million, $137.3 million, and $51.7 million\" [FILING 10-K | date=2021-02-25] to \"$1.2 billion, $755 million, and $434 million\" [FILING 10-K | date=2026-02-18].\n\n- **Ally flow-purchase commitment was upsized then reset downward, then re-expanded:** \"increase the Ally Parties' commitment to purchase automotive finance receivables to $5.0 billion, an increase of $1.0 billion from the previous commitment.\" [FILING 8-K | date=2022-03-22]; reset to \"\u201cCommitment Amount\u201d means the sum of (i) $4,000,000,000\" [FILING 8-K | date=2023-01-17]; annually renewed (\"reestablish a commitment by the Ally Parties to purchase up to $4.0 billion of automotive finance receivables between January 3, 2025 and January 2, 2026.\" [FILING 8-K | date=2025-01-06]); then upsized again (\"the Ally MPSA was further amended to increase the commitment by Ally to purchase up to $6.0 billion\" [FILING 10-K | date=2026-02-18]). The floor-plan side was likewise restructured (\"renew the line of credit until April 30, 2027 at $1.5 billion.\" [FILING 8-K | date=2025-04-29]).",
+    "verified_citations": [
+      {
+        "quote": "approximately $6.1 million, $4.2 million, and $0.9 million",
+        "tok_offset": 101054,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "$10 million, $6 million, and $6 million",
+        "tok_offset": 775497,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "$6 million, $10 million, and $13 million",
+        "tok_offset": 2070870,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "approximately $93.6 million, $55.6 million, and $23.7 million",
+        "tok_offset": 100250,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "$176 million, $186 million, and $94 million",
+        "tok_offset": 774682,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "$338 million, $193 million, and $138 million",
+        "tok_offset": 2070314,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "The Company purchased insurance policies from BlueShore Insurance Company (",
+        "tok_offset": 100726,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "as of December 31, 2020 and 2019 were approximately $131.3 million and $98.8 million",
+        "tok_offset": 104503,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "as of December 31, 2025 and 2024 were $486 million and $464 million",
+        "tok_offset": 2073787,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "$217.6 million, $137.3 million, and $51.7 million",
+        "tok_offset": 103804,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "$1.2 billion, $755 million, and $434 million",
+        "tok_offset": 2073061,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "increase the Ally Parties' commitment to purchase automotive finance receivables to $5.0 billion, an increase of $1.0 billion from the previous commitment.",
+        "tok_offset": 366253,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "\u201cCommitment Amount\u201d means the sum of (i) $4,000,000,000",
+        "tok_offset": 663695,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "reestablish a commitment by the Ally Parties to purchase up to $4.0 billion of automotive finance receivables between January 3, 2025 and January 2, 2026.",
+        "tok_offset": 1841684,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "the Ally MPSA was further amended to increase the commitment by Ally to purchase up to $6.0 billion",
+        "tok_offset": 2072373,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "renew the line of credit until April 30, 2027 at $1.5 billion.",
+        "tok_offset": 1960828,
+        "verified_in_raw": true
+      }
+    ]
+  }
+}

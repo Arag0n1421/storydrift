@@ -1,0 +1,826 @@
+{
+  "ticker": "INTC",
+  "company": "INTEL CORP",
+  "cik": "0000050863",
+  "prompt_cache_key": "storydrift-v1-intc-50863-be2baf08a4b01d54f43e-v2",
+  "filings_packed": [
+    {
+      "form": "10-Q",
+      "filing_date": "2021-04-23",
+      "accession": "0000050863-21-000018",
+      "tok_offset": 36,
+      "chars": 116099
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2021-07-23",
+      "accession": "0000050863-21-000030",
+      "tok_offset": 29081,
+      "chars": 125918
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2021-10-22",
+      "accession": "0000050863-21-000038",
+      "tok_offset": 60582,
+      "chars": 139726
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-01-10",
+      "accession": "0001193125-22-005658",
+      "tok_offset": 95535,
+      "chars": 27971
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-01-26",
+      "accession": "0000050863-22-000006",
+      "tok_offset": 102554,
+      "chars": 4502
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2022-01-27",
+      "accession": "0000050863-22-000007",
+      "tok_offset": 103707,
+      "chars": 459257
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-02-09",
+      "accession": "0001193125-22-032684",
+      "tok_offset": 218543,
+      "chars": 2886
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-02-15",
+      "accession": "0001193125-22-043022",
+      "tok_offset": 219289,
+      "chars": 28495
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-02-18",
+      "accession": "0001193125-22-045883",
+      "tok_offset": 226438,
+      "chars": 65127
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-04-28",
+      "accession": "0000050863-22-000019",
+      "tok_offset": 242746,
+      "chars": 50998
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-04-29",
+      "accession": "0000050863-22-000020",
+      "tok_offset": 255522,
+      "chars": 136124
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-05-16",
+      "accession": "0001193125-22-151752",
+      "tok_offset": 289575,
+      "chars": 6558
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-06-22",
+      "accession": "0001193125-22-178756",
+      "tok_offset": 291240,
+      "chars": 5129
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-07-28",
+      "accession": "0000050863-22-000029",
+      "tok_offset": 292547,
+      "chars": 4207
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-07-29",
+      "accession": "0000050863-22-000030",
+      "tok_offset": 293625,
+      "chars": 145642
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-08-05",
+      "accession": "0001193125-22-213699",
+      "tok_offset": 330057,
+      "chars": 6436
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-08-11",
+      "accession": "0001193125-22-218541",
+      "tok_offset": 331692,
+      "chars": 10884
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-08-23",
+      "accession": "0001193125-22-226986",
+      "tok_offset": 334440,
+      "chars": 454545
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-10-27",
+      "accession": "0000050863-22-000037",
+      "tok_offset": 448105,
+      "chars": 4218
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-10-28",
+      "accession": "0000050863-22-000038",
+      "tok_offset": 449185,
+      "chars": 145094
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-11-22",
+      "accession": "0001193125-22-290385",
+      "tok_offset": 485480,
+      "chars": 24409
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-11-22",
+      "accession": "0001193125-22-291100",
+      "tok_offset": 491610,
+      "chars": 263663
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-01-26",
+      "accession": "0000050863-23-000005",
+      "tok_offset": 557552,
+      "chars": 4443
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2023-01-27",
+      "accession": "0000050863-23-000006",
+      "tok_offset": 558690,
+      "chars": 482232
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-02-10",
+      "accession": "0001193125-23-032608",
+      "tok_offset": 679269,
+      "chars": 6842
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-04-27",
+      "accession": "0000050863-23-000027",
+      "tok_offset": 681005,
+      "chars": 4197
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-04-28",
+      "accession": "0000050863-23-000028",
+      "tok_offset": 682082,
+      "chars": 115633
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-05-17",
+      "accession": "0000050863-23-000057",
+      "tok_offset": 711011,
+      "chars": 6793
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-07-27",
+      "accession": "0000050863-23-000068",
+      "tok_offset": 712735,
+      "chars": 4194
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-07-28",
+      "accession": "0000050863-23-000069",
+      "tok_offset": 713811,
+      "chars": 131178
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-08-16",
+      "accession": "0000050863-23-000078",
+      "tok_offset": 746627,
+      "chars": 3351
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-10-05",
+      "accession": "0000050863-23-000092",
+      "tok_offset": 747490,
+      "chars": 39302
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-10-26",
+      "accession": "0000050863-23-000100",
+      "tok_offset": 757343,
+      "chars": 4204
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-10-27",
+      "accession": "0000050863-23-000103",
+      "tok_offset": 758421,
+      "chars": 134122
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-10-30",
+      "accession": "0000050863-23-000109",
+      "tok_offset": 791973,
+      "chars": 5397
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-01-03",
+      "accession": "0000050863-24-000003",
+      "tok_offset": 793347,
+      "chars": 3222
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-01-25",
+      "accession": "0000050863-24-000008",
+      "tok_offset": 794177,
+      "chars": 4205
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2024-01-26",
+      "accession": "0000050863-24-000010",
+      "tok_offset": 795255,
+      "chars": 484956
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-02-16",
+      "accession": "0000050863-24-000033",
+      "tok_offset": 916515,
+      "chars": 5783
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-02-21",
+      "accession": "0001193125-24-041435",
+      "tok_offset": 917986,
+      "chars": 6108
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-03-13",
+      "accession": "0000050863-24-000036",
+      "tok_offset": 919538,
+      "chars": 10927
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-04-02",
+      "accession": "0000050863-24-000068",
+      "tok_offset": 922297,
+      "chars": 44715
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-04-25",
+      "accession": "0000050863-24-000074",
+      "tok_offset": 933502,
+      "chars": 8593
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-04-26",
+      "accession": "0000050863-24-000076",
+      "tok_offset": 935677,
+      "chars": 124962
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-05-08",
+      "accession": "0000050863-24-000086",
+      "tok_offset": 966939,
+      "chars": 6820
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-06-04",
+      "accession": "0000050863-24-000103",
+      "tok_offset": 968668,
+      "chars": 446635
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-06-14",
+      "accession": "0000050863-24-000110",
+      "tok_offset": 1080355,
+      "chars": 4146
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-08-01",
+      "accession": "0000050863-24-000122",
+      "tok_offset": 1081417,
+      "chars": 4178
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-08-02",
+      "accession": "0000050863-24-000124",
+      "tok_offset": 1082487,
+      "chars": 147488
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-08-22",
+      "accession": "0000050863-24-000134",
+      "tok_offset": 1119381,
+      "chars": 3140
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-10-31",
+      "accession": "0000050863-24-000147",
+      "tok_offset": 1120191,
+      "chars": 7519
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-11-01",
+      "accession": "0000050863-24-000149",
+      "tok_offset": 1122098,
+      "chars": 164391
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-11-27",
+      "accession": "0000050863-24-000169",
+      "tok_offset": 1163217,
+      "chars": 24755
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-12-03",
+      "accession": "0000050863-24-000173",
+      "tok_offset": 1169432,
+      "chars": 21151
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-12-05",
+      "accession": "0000050863-24-000180",
+      "tok_offset": 1174747,
+      "chars": 14497
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-01-30",
+      "accession": "0000050863-25-000004",
+      "tok_offset": 1178398,
+      "chars": 4213
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2025-01-31",
+      "accession": "0000050863-25-000009",
+      "tok_offset": 1179478,
+      "chars": 476910
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-02-28",
+      "accession": "0000050863-25-000024",
+      "tok_offset": 1298727,
+      "chars": 16459
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-03-14",
+      "accession": "0000050863-25-000036",
+      "tok_offset": 1302868,
+      "chars": 48098
+    },
+    {
+      "form": "8-K/A",
+      "filing_date": "2025-03-14",
+      "accession": "0000050863-25-000037",
+      "tok_offset": 1314919,
+      "chars": 3776
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-03-28",
+      "accession": "0000050863-25-000060",
+      "tok_offset": 1315890,
+      "chars": 3900
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-04-14",
+      "accession": "0001193125-25-079727",
+      "tok_offset": 1316891,
+      "chars": 16169
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-04-17",
+      "accession": "0000050863-25-000063",
+      "tok_offset": 1320959,
+      "chars": 27390
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-04-24",
+      "accession": "0000050863-25-000070",
+      "tok_offset": 1327834,
+      "chars": 4195
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-04-25",
+      "accession": "0000050863-25-000074",
+      "tok_offset": 1328910,
+      "chars": 123991
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-04-30",
+      "accession": "0000050863-25-000079",
+      "tok_offset": 1359929,
+      "chars": 3102
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-07-24",
+      "accession": "0000050863-25-000107",
+      "tok_offset": 1360730,
+      "chars": 7219
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-07-24",
+      "accession": "0000050863-25-000109",
+      "tok_offset": 1362562,
+      "chars": 173360
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-08-14",
+      "accession": "0000050863-25-000123",
+      "tok_offset": 1405923,
+      "chars": 24665
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-08-21",
+      "accession": "0000050863-25-000126",
+      "tok_offset": 1412116,
+      "chars": 9435
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-08-25",
+      "accession": "0000050863-25-000129",
+      "tok_offset": 1414502,
+      "chars": 169838
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-08-29",
+      "accession": "0000050863-25-000135",
+      "tok_offset": 1456991,
+      "chars": 25409
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-09-05",
+      "accession": "0000050863-25-000147",
+      "tok_offset": 1463370,
+      "chars": 5212
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-09-08",
+      "accession": "0000050863-25-000149",
+      "tok_offset": 1464699,
+      "chars": 3521
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-09-15",
+      "accession": "0000050863-25-000153",
+      "tok_offset": 1465606,
+      "chars": 13080
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-09-18",
+      "accession": "0000050863-25-000155",
+      "tok_offset": 1468903,
+      "chars": 12492
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-10-23",
+      "accession": "0000050863-25-000169",
+      "tok_offset": 1472053,
+      "chars": 4209
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-11-06",
+      "accession": "0000050863-25-000179",
+      "tok_offset": 1473131,
+      "chars": 187099
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-11-12",
+      "accession": "0000050863-25-000194",
+      "tok_offset": 1519928,
+      "chars": 10106
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-01-22",
+      "accession": "0000050863-26-000009",
+      "tok_offset": 1522482,
+      "chars": 4208
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2026-01-23",
+      "accession": "0000050863-26-000011",
+      "tok_offset": 1523560,
+      "chars": 524050
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-01-23",
+      "accession": "0000050863-26-000031",
+      "tok_offset": 1654594,
+      "chars": 4695
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-03-03",
+      "accession": "0000050863-26-000044",
+      "tok_offset": 1655794,
+      "chars": 8910
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-04-03",
+      "accession": "0000050863-26-000069",
+      "tok_offset": 1658048,
+      "chars": 3276
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-04-08",
+      "accession": "0000050863-26-000072",
+      "tok_offset": 1658893,
+      "chars": 3788
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-04-23",
+      "accession": "0000050863-26-000077",
+      "tok_offset": 1659866,
+      "chars": 4194
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-04-24",
+      "accession": "0000050863-26-000079",
+      "tok_offset": 1660941,
+      "chars": 148896
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-04-24",
+      "accession": "0000050863-26-000083",
+      "tok_offset": 1698187,
+      "chars": 3288
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-04-30",
+      "accession": "0001193125-26-197845",
+      "tok_offset": 1699035,
+      "chars": 6437
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-07-23",
+      "accession": "0000050863-26-000155",
+      "tok_offset": 1700670,
+      "chars": 4224
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-07-24",
+      "accession": "0000050863-26-000157",
+      "tok_offset": 1701752,
+      "chars": 162996
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-08-12",
+      "accession": "0001193125-26-346806",
+      "tok_offset": 1742523,
+      "chars": 23619
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-10-29",
+      "accession": "0000050863-26-000188",
+      "tok_offset": 1748455,
+      "chars": 4235
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-10-30",
+      "accession": "0000050863-26-000191",
+      "tok_offset": 1749539,
+      "chars": 178892
+    }
+  ],
+  "telemetry_cold": {
+    "prompt_tokens": 1564934,
+    "cached_tokens": 0,
+    "uncached_tokens": 1564934,
+    "completion_tokens": 6958,
+    "reasoning_tokens": 5285,
+    "cache_hit_pct": 0.0,
+    "ttft_ms": 72939,
+    "total_ms": 85233,
+    "subq_cost_usd": 0.159972,
+    "dense_frontier_cost_usd": 3.129868
+  },
+  "telemetry_warm": {
+    "prompt_tokens": 1564411,
+    "cached_tokens": 1564160,
+    "uncached_tokens": 251,
+    "completion_tokens": 1082,
+    "reasoning_tokens": 604,
+    "cache_hit_pct": 99.98,
+    "ttft_ms": 10202,
+    "total_ms": 13486,
+    "subq_cost_usd": 0.016208,
+    "dense_frontier_cost_usd": 3.128822
+  },
+  "snap_probabilities": {
+    "silent_disclosure_deletion": 0.165,
+    "accounting_policy_or_revenue_shift": 0.9874,
+    "internal_control_or_auditor_distress": 0.3619,
+    "footnote_contradiction": 0.9944,
+    "material_forensic_drift_overall": 0.9997,
+    "depreciation_useful_life_extension_distortion": 0.9997,
+    "foundry_segment_rebaselining_loss_exposure": 0.9994,
+    "leading_edge_node_cancellation_or_pause_risk": 0.9989
+  },
+  "verified_drifts": [
+    {
+      "id": "DRIFT-1",
+      "headline": "Depreciation life quietly stretched from 5 to 8 years, masking underutilized-fab economics.",
+      "drift_type": "accounting_policy_shift",
+      "severity": "critical",
+      "token_distance_bridged": 405223,
+      "earlier_anchor": {
+        "filing": "10-K (2022-01-27)",
+        "section": "Note 2 / Accounting Policies - Property, Plant and Equipment",
+        "tok_offset": 188072,
+        "verbatim_quote": "machinery and equipment, 2 to 5 years; and buildings, 10 to 25 years.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2023-01-27)",
+        "section": "MD&A / Critical Accounting Estimates - Property, Plant and Equipment",
+        "tok_offset": 593295,
+        "verbatim_quote": "Effective January 2023, we increased the estimated useful life of certain production machinery and equipment from 5 years to 8 years.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The 2023 policy change cut depreciation by roughly $4.2 billion in 2023, lifting gross margin by about $2.5 billion and reducing R&D by about $400 million. It was disclosed as a prospective estimate change just as the company was warning of underutilization risk and later recorded multi-billion-dollar Intel 7 impairments, making the 8-year life a material earnings bridge. Chunked RAG sees either the 2-to-5-year policy or the 8-year change, but not the cross-filing contradiction and cumulative dollar effect."
+    },
+    {
+      "id": "DRIFT-2",
+      "headline": "Intel Foundry was redefined from a small external services unit into the entire internal manufacturing base.",
+      "drift_type": "risk_escalation",
+      "severity": "critical",
+      "token_distance_bridged": 668486,
+      "earlier_anchor": {
+        "filing": "8-K (2022-04-28)",
+        "section": "MD&A / Intel Foundry Services (IFS)",
+        "tok_offset": 254469,
+        "verbatim_quote": "Our early customers include traditional fabless customers, cloud service providers, automotive customers and aerospace firms.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "8-K (2024-04-02)",
+        "section": "Exhibit 99.1 / Item 7 recast",
+        "tok_offset": 922955,
+        "verbatim_quote": "Intel Foundry consists substantially of process engineering, manufacturing, and foundry services groups that provide manufacturing, test, and assembly services to our Intel Products business and to third party customers.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The April 2024 recast moved internal wafer fabrication into Intel Foundry, transforming a small external IFS business into a segment with $18.9 billion of 2023 revenue and $7.0 billion of operating losses in the 2025 filing. This retrospective re-baselining changes the denominator for every foundry margin and subsidy narrative. A 128k chunk reader encounters IFS customer language in one filing and Intel Foundry internal-manufacturing language later without seeing that the segment definition itself changed."
+    },
+    {
+      "id": "DRIFT-3",
+      "headline": "Foundry loss disclosure jumped from $320 million to $13.3 billion after internal foundry recasting.",
+      "drift_type": "footnote_contradiction",
+      "severity": "critical",
+      "token_distance_bridged": 963716,
+      "earlier_anchor": {
+        "filing": "10-K (2023-01-27)",
+        "section": "MD&A / Intel Foundry Services",
+        "tok_offset": 591036,
+        "verbatim_quote": "We had an operating loss of $320 million, compared to an operating loss of $23 million from 2021, primarily due to increased spending to drive strategic growth.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-01-23)",
+        "section": "MD&A / Intel Foundry",
+        "tok_offset": 1554752,
+        "verbatim_quote": "Operating loss was $13.3 billion in 2024, compared to an operating loss of $7.1 billion in 2023",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The foundry operating loss escalates roughly 40-fold from the last pre-recast IFS disclosure, exposing the true cost of internal manufacturing, depreciation, start-up costs, and excess capacity. The jump is not a clean growth story but a definitional re-basing plus heavy fixed-cost absorption. Chunked retrieval misses the linkage because the earlier number sits in a small IFS subsection and the later number sits in a separate segment reconciliation."
+    },
+    {
+      "id": "DRIFT-4",
+      "headline": "Next-node development language converted into an explicit threat to pause or discontinue Intel 14A.",
+      "drift_type": "risk_escalation",
+      "severity": "critical",
+      "token_distance_bridged": 1002975,
+      "earlier_anchor": {
+        "filing": "10-K (2023-01-27)",
+        "section": "MD&A / Intellectual Capital - Process and packaging",
+        "tok_offset": 570124,
+        "verbatim_quote": "Beyond Intel 18A, we have already initiated definition and development of our next two process nodes and continue to define, build, and develop the next-generation High Numerical Aperture EUV lithography into our process technology roadmap.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-01-23)",
+        "section": "Risk Factors / We are making significant, long-term and inherently risky investments in R&D and manufacturing facilities that may not realize a favorable return",
+        "tok_offset": 1573099,
+        "verbatim_quote": "If we are unable to secure a significant external foundry customer for Intel 14A, our next generation semiconductor manufacturing process technology, we may pause or discontinue our pursuit of next generation leading-edge process technologies.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The narrative shifts from confident next-node development to a conditional abandonment of Intel 14A and successors, implying potential impairments of foundry assets, loss of government incentives, and SCIP penalty exposure. This is a material change in going-forward process-technology risk, not routine cautionary language. Chunked RAG misses it because the earlier sentence is buried in a process roadmap paragraph and the later warning is separated into risk factors and critical estimates."
+    }
+  ],
+  "warm_interrogation": {
+    "question": "Keep reasoning brief. In 4 concise forensic bullet points for INTEL CORP (INTC), connect: (1) the January 2023 5-to-8-year production equipment useful-life extension in Note 2 and its 2023 gross margin / depreciation impact, (2) the 2024-2025 Intel Foundry segment re-baselining operating losses, and (3) the Intel 20A cancellation and 2026-01-23 10-K warning of potentially pausing Intel 14A without an external customer. Include short exact verbatim quotes in double quotes with `[FILING ...]` dates.",
+    "answer": "- **2023 useful-life extension:** \"Effective January 2023, we increased the estimated useful life of certain production machinery and equipment from 5 years to 8 years\" `[FILING 10-K | 2024-01-26]`; the same filing estimated \"an approximately $2.6 billion increase to gross margin, a $400 million decrease in R&D expenses, and a $1.2 billion decrease in ending inventory values,\" and the later 10-K confirmed \"we estimated this change increased gross margin in 2023 by approximately $2.5 billion\" `[FILING 10-K | 2025-01-31]`.\n- **Depreciation suppressed while capex rose:** note that construction-in-progress rose \"to $43.4 billion ($36.7 billion as of December 31, 2022)\" while depreciation fell from $11,128 million (2022) to $7,847 million (2023) in the cash flow statement `[FILING 10-K | 2025-01-31]`.\n- **Foundry loss re-baselining:** \"Operating loss was $13.3 billion in 2024, compared to an operating loss of $7.1 billion in 2023\" for Intel Foundry, whose segment loss was first made explicit in the April 2024 recast \"Intel Foundry | $ | (6,955) | $ | (5,169) | $ | (5,067)\" `[FILING 8-K | 2024-04-02]`.\n- **20A cancellation to 14A warning:** \"we canceled the productization of our Intel 20A process node to focus efforts on the improved version of the node, Intel 18A\" `[FILING 10-K | 2025-01-31]`, later extended by \"if we are unable to secure a significant external customer and meet important customer milestones for Intel 14A, we face the prospect that it will not be economical to develop and manufacture Intel 14A and successor leading-edge nodes on a go-forward basis,\" with \"we may pause or discontinue our pursuit of Intel 14A and successor nodes\" `[FILING 10-K | 2026-01-23]`.",
+    "verified_citations": [
+      {
+        "quote": "Effective January 2023, we increased the estimated useful life of certain production machinery and equipment from 5 years to 8 years",
+        "tok_offset": 593295,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "we estimated this change increased gross margin in 2023 by approximately $2.5 billion",
+        "tok_offset": 1254120,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Operating loss was $13.3 billion in 2024, compared to an operating loss of $7.1 billion in 2023",
+        "tok_offset": 1554752,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Intel Foundry | $ | (6,955) | $ | (5,169) | $ | (5,067)",
+        "tok_offset": 927310,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "we canceled the productization of our Intel 20A process node to focus efforts on the improved version of the node, Intel 18A",
+        "tok_offset": 1190462,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "we may pause or discontinue our pursuit of Intel 14A and successor nodes",
+        "tok_offset": 1387455,
+        "verified_in_raw": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,566 @@
+{
+  "ticker": "NVDA",
+  "company": "NVIDIA CORP",
+  "cik": "0001045810",
+  "prompt_cache_key": "storydrift-v1-nvda-1045810-dce309c32c90cbf13fe9",
+  "filings_packed": [
+    {
+      "form": "10-Q",
+      "filing_date": "2021-05-26",
+      "accession": "0001045810-21-000064",
+      "tok_offset": 36,
+      "chars": 100879
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2021-08-20",
+      "accession": "0001045810-21-000131",
+      "tok_offset": 25277,
+      "chars": 118770
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2021-11-22",
+      "accession": "0001045810-21-000163",
+      "tok_offset": 54990,
+      "chars": 139172
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-02-08",
+      "accession": "0001045810-22-000005",
+      "tok_offset": 89805,
+      "chars": 3551
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-02-16",
+      "accession": "0001045810-22-000008",
+      "tok_offset": 90717,
+      "chars": 52930
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2022-03-18",
+      "accession": "0001045810-22-000036",
+      "tok_offset": 103975,
+      "chars": 311047
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2022-04-19",
+      "accession": "0001045810-22-000067",
+      "tok_offset": 181758,
+      "chars": 372668
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-05-25",
+      "accession": "0001045810-22-000073",
+      "tok_offset": 274947,
+      "chars": 47177
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-05-27",
+      "accession": "0001045810-22-000079",
+      "tok_offset": 286767,
+      "chars": 119003
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-08-08",
+      "accession": "0001045810-22-000133",
+      "tok_offset": 316539,
+      "chars": 3582
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-08-24",
+      "accession": "0001045810-22-000136",
+      "tok_offset": 317461,
+      "chars": 48922
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-08-31",
+      "accession": "0001045810-22-000146",
+      "tok_offset": 329717,
+      "chars": 6682
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-08-31",
+      "accession": "0001045810-22-000147",
+      "tok_offset": 331412,
+      "chars": 158149
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-09-01",
+      "accession": "0001045810-22-000151",
+      "tok_offset": 370971,
+      "chars": 3034
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-11-16",
+      "accession": "0001045810-22-000163",
+      "tok_offset": 371754,
+      "chars": 49200
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-11-18",
+      "accession": "0001045810-22-000166",
+      "tok_offset": 384079,
+      "chars": 139691
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-02-22",
+      "accession": "0001045810-23-000014",
+      "tok_offset": 419024,
+      "chars": 52619
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2023-02-24",
+      "accession": "0001045810-23-000017",
+      "tok_offset": 432204,
+      "chars": 324591
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2023-05-08",
+      "accession": "0001045810-23-000080",
+      "tok_offset": 513373,
+      "chars": 256207
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-05-24",
+      "accession": "0001045810-23-000087",
+      "tok_offset": 577447,
+      "chars": 42550
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-05-26",
+      "accession": "0001045810-23-000093",
+      "tok_offset": 588111,
+      "chars": 140027
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-08-23",
+      "accession": "0001045810-23-000171",
+      "tok_offset": 623139,
+      "chars": 46131
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-08-28",
+      "accession": "0001045810-23-000175",
+      "tok_offset": 634697,
+      "chars": 149507
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-10-17",
+      "accession": "0001045810-23-000217",
+      "tok_offset": 672096,
+      "chars": 6813
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-10-24",
+      "accession": "0001045810-23-000221",
+      "tok_offset": 673823,
+      "chars": 5048
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-11-21",
+      "accession": "0001045810-23-000225",
+      "tok_offset": 675110,
+      "chars": 48096
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-11-21",
+      "accession": "0001045810-23-000227",
+      "tok_offset": 687160,
+      "chars": 158029
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-02-21",
+      "accession": "0001045810-24-000028",
+      "tok_offset": 726688,
+      "chars": 48981
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2024-02-21",
+      "accession": "0001045810-24-000029",
+      "tok_offset": 738959,
+      "chars": 345221
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2024-05-14",
+      "accession": "0001045810-24-000104",
+      "tok_offset": 825286,
+      "chars": 260859
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-05-22",
+      "accession": "0001045810-24-000113",
+      "tok_offset": 890523,
+      "chars": 43987
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-05-29",
+      "accession": "0001045810-24-000124",
+      "tok_offset": 901547,
+      "chars": 138394
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-08-28",
+      "accession": "0001045810-24-000262",
+      "tok_offset": 936167,
+      "chars": 45816
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-08-28",
+      "accession": "0001045810-24-000264",
+      "tok_offset": 947647,
+      "chars": 148736
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-11-20",
+      "accession": "0001045810-24-000315",
+      "tok_offset": 984852,
+      "chars": 44604
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-11-20",
+      "accession": "0001045810-24-000316",
+      "tok_offset": 996029,
+      "chars": 143210
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-01-17",
+      "accession": "0001045810-25-000007",
+      "tok_offset": 1031853,
+      "chars": 7611
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-02-26",
+      "accession": "0001045810-25-000021",
+      "tok_offset": 1033780,
+      "chars": 48877
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2025-02-26",
+      "accession": "0001045810-25-000023",
+      "tok_offset": 1046026,
+      "chars": 353678
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-04-15",
+      "accession": "0001045810-25-000082",
+      "tok_offset": 1134467,
+      "chars": 4977
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2025-05-13",
+      "accession": "0001045810-25-000095",
+      "tok_offset": 1135736,
+      "chars": 282182
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-05-28",
+      "accession": "0001045810-25-000115",
+      "tok_offset": 1206304,
+      "chars": 48356
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-05-28",
+      "accession": "0001045810-25-000116",
+      "tok_offset": 1218419,
+      "chars": 135972
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-08-27",
+      "accession": "0001045810-25-000207",
+      "tok_offset": 1252434,
+      "chars": 49207
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-08-27",
+      "accession": "0001045810-25-000209",
+      "tok_offset": 1264761,
+      "chars": 137058
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-11-19",
+      "accession": "0001045810-25-000228",
+      "tok_offset": 1299048,
+      "chars": 46633
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-11-19",
+      "accession": "0001045810-25-000230",
+      "tok_offset": 1310732,
+      "chars": 155035
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-02-25",
+      "accession": "0001045810-26-000019",
+      "tok_offset": 1349512,
+      "chars": 51925
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2026-02-25",
+      "accession": "0001045810-26-000021",
+      "tok_offset": 1362520,
+      "chars": 344973
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2026-05-12",
+      "accession": "0001045810-26-000036",
+      "tok_offset": 1448785,
+      "chars": 258277
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-05-20",
+      "accession": "0001045810-26-000051",
+      "tok_offset": 1513376,
+      "chars": 42321
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-05-20",
+      "accession": "0001045810-26-000052",
+      "tok_offset": 1523983,
+      "chars": 139219
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-06-18",
+      "accession": "0001193125-26-275783",
+      "tok_offset": 1558809,
+      "chars": 370813
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-08-17",
+      "accession": "0001045810-26-000069",
+      "tok_offset": 1651538,
+      "chars": 19409
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-08-26",
+      "accession": "0001045810-26-000073",
+      "tok_offset": 1656418,
+      "chars": 48932
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-08-26",
+      "accession": "0001045810-26-000075",
+      "tok_offset": 1668677,
+      "chars": 152211
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-09-03",
+      "accession": "0001045810-26-000078",
+      "tok_offset": 1706751,
+      "chars": 8116
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-11-17",
+      "accession": "0001045810-26-000088",
+      "tok_offset": 1708805,
+      "chars": 66834
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-12-09",
+      "accession": "0001045810-26-000101",
+      "tok_offset": 1725540,
+      "chars": 239138
+    }
+  ],
+  "telemetry_cold": {
+    "prompt_tokens": 1599602,
+    "cached_tokens": 0,
+    "uncached_tokens": 1599602,
+    "completion_tokens": 16384,
+    "reasoning_tokens": 14663,
+    "cache_hit_pct": 0.0,
+    "ttft_ms": 205184,
+    "total_ms": 223513,
+    "subq_cost_usd": 0.168152,
+    "dense_frontier_cost_usd": 3.199204
+  },
+  "telemetry_warm": {
+    "prompt_tokens": 1598449,
+    "cached_tokens": 1598208,
+    "uncached_tokens": 241,
+    "completion_tokens": 7512,
+    "reasoning_tokens": 7090,
+    "cache_hit_pct": 99.98,
+    "ttft_ms": 101696,
+    "total_ms": 105452,
+    "subq_cost_usd": 0.019762,
+    "dense_frontier_cost_usd": 3.196898
+  },
+  "snap_probabilities": {
+    "silent_disclosure_deletion": 0.1158,
+    "accounting_policy_or_revenue_shift": 0.8255,
+    "internal_control_or_auditor_distress": 0.0606,
+    "footnote_contradiction": 0.9986,
+    "material_forensic_drift_overall": 0.9999,
+    "customer_concentration_shift": 0.9996,
+    "export_control_risk_escalation": 0.9997,
+    "purchase_obligation_surge": 0.9997
+  },
+  "verified_drifts": [
+    {
+      "id": "DRIFT-1",
+      "headline": "Inventory/long-term supply commitments ballooned from $9.00B (FY2022 10-K) to $390B of supply and capacity commitments plus $28B cloud and $74B uncommenced data center leases (Q3 FY2027 10-Q).",
+      "drift_type": "risk_escalation",
+      "severity": "critical",
+      "token_distance_bridged": 1564135,
+      "earlier_anchor": {
+        "filing": "FY2022 10-K",
+        "section": "Note 13 - Commitments and Contingencies / Purchase Obligations",
+        "tok_offset": 172464,
+        "verbatim_quote": "As of January 30, 2022, we had outstanding inventory purchase and long-term supply obligations totaling $9.00 billion, inclusive of the $1.58 billion, and other purchase obligations totaling $1.30 billion.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-Q (2026-12-09)",
+        "section": "Note 10 - Commitments and Contingencies / Commitments",
+        "tok_offset": 1736599,
+        "verbatim_quote": "increasing supply commitments to $390 billion and had $8 billion of prepaid assets with certain suppliers as of October 25, 2026.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "Unconditional purchase exposure grew from roughly $10.3B total in FY2022 to $518B of disclosed commitments by Q3 FY2027 ($390B supply and capacity, $28B cloud service, $74B data center leases not commenced, $20B equity investments, $6B capex), a ~50x increase, while the same filings report multi-billion-dollar inventory write-downs ($7.2B provisions in FY2026, $2.9B in the first nine months of FY2027 plus $1.8B of non-marketable impairments). The 10-Q also flags that these agreements 'may be cancelable, rescheduled, or adjustable' only prior to firm orders. Reading the FY2022 $9.00B note alone gives no hint that the same note becomes the largest single number in the company's filings four years later; only cross-filing comparison over 1.6M tokens exposes the write-down-versus-commitment asymmetry."
+    },
+    {
+      "id": "DRIFT-2",
+      "headline": "Customer concentration footnote flipped from 'No customer represented 10% or more of total revenue' (FY2022 10-K) to a single direct customer at 22% and a second at 14% (FY2026 10-K) while MD&A still markets 'continued diversification'.",
+      "drift_type": "footnote_contradiction",
+      "severity": "critical",
+      "token_distance_bridged": 1245489,
+      "earlier_anchor": {
+        "filing": "FY2022 10-K",
+        "section": "Note 17 - Segment Information / Concentration of Revenue",
+        "tok_offset": 146091,
+        "verbatim_quote": "No customer represented 10% or more of total revenue for fiscal years 2022 and 2021.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "FY2026 10-K",
+        "section": "Note 16 - Segment Information / Direct Customers",
+        "tok_offset": 1391580,
+        "verbatim_quote": "sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primarily attributable to the Compute & Networking segment.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "In FY2022 NVIDIA disclosed zero customers at or above the 10% threshold. By FY2026 one direct customer is 22% and a second is 14% (36% combined in Compute & Networking), and the FY2025 10-K already estimated a single indirect customer (purchasing through integrators, including 'Customer A') at roughly 19% of FY2024 revenue. The Q3 FY2027 10-Q shows three direct customers at 14%, 11% and 11% plus four at 13%/12%/12%/11% for the nine months. The concentration is buried in a Segment Information footnote while the Q3 FY2027 CFO commentary simultaneously cites 'continued diversification of customers' - a claim only about the non-hyperscale half of Data Center while hyperscalers remain ~50%. A 128k chunk of one 10-K contains either the footnote or the diversification language, not both five years apart, so the contradiction is invisible to chunked RAG."
+    },
+    {
+      "id": "DRIFT-3",
+      "headline": "Export controls evolved from hypothetical 'could affect our ability to ship products' boilerplate (FY2022 10-K) to a USG-imposed H20 license mandate that produced a $4.5B charge (8-K 2025-04-15).",
+      "drift_type": "risk_escalation",
+      "severity": "critical",
+      "token_distance_bridged": 1003616,
+      "earlier_anchor": {
+        "filing": "FY2022 10-K",
+        "section": "Item 1A. Risk Factors / Government Regulations",
+        "tok_offset": 131424,
+        "verbatim_quote": "such as tariffs, import or export regulations, including deemed export restrictions, trade and economic sanctions, decrees, quotas or other trade barriers and restrictions could affect our ability to ship products",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "8-K (2025-04-15)",
+        "section": "Item 8.01 Other Events",
+        "tok_offset": 1135040,
+        "verbatim_quote": "the USG requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein, of the Company\u2019s H20 integrated circuits",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The FY2022 language is generic, hypothetical trade-control boilerplate. Three years later the 8-K discloses a concrete license mandate and 'up to approximately $5.5 billion of charges'; the Q1 FY2027 10-Q records the actual $4.5 billion H20 excess-inventory and purchase-obligation charge, and the FY2026 10-K states the Company was effectively foreclosed from China's data center compute market. China's share of Data Center revenue fell from 19% (FY2023) to 14% (FY2024) to mid-single digits, and the 8-K (2025-04-15) line-item event is filed far from the 10-K risk-factor text - over 1.0M tokens apart here - so no single retrieval chunk links the original boilerplate to the realized multi-billion-dollar hit."
+    },
+    {
+      "id": "DRIFT-4",
+      "headline": "PP&E useful lives were widened from 'generally three to five years' (FY2022 10-K) to 'two to seven years' (FY2026 10-K), stretching depreciation schedules as capex surged more than 5x.",
+      "drift_type": "accounting_policy_shift",
+      "severity": "high",
+      "token_distance_bridged": 1267978,
+      "earlier_anchor": {
+        "filing": "FY2022 10-K",
+        "section": "Note 1 - Organization and Summary of Significant Accounting Policies / Property and Equipment",
+        "tok_offset": 161948,
+        "verbatim_quote": "Depreciation of property and equipment is computed using the straight-line method based on the estimated useful lives of the assets, generally three to five years.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "FY2026 10-K",
+        "section": "Note 1 - Organization and Summary of Significant Accounting Policies / Property and Equipment",
+        "tok_offset": 1429926,
+        "verbatim_quote": "Depreciation of property and equipment is computed using the straight-line method based on the estimated useful lives of the assets of two to seven years.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "NVIDIA widened its PP&E depreciable useful-life range from 'generally three to five years' in the FY2022 10-K (2022-03-18) to 'two to seven years' in the FY2026 10-K (2026-02-25), extending the upper bound to 7 years just as internal server/compute capital expenditures surged from ~$1.0B to $6.1B. Extending depreciable lives spreads depreciation expense over longer periods, flattering gross and operating margins relative to prior fiscal years\u2014a subtle 2-word footnote change across 1.27M tokens that chunked RAG overlooks."
+    }
+  ],
+  "warm_interrogation": {
+    "question": "In 3 concise bullet points (under 350 words total), summarize NVDA's multi-year forensic shifts across: (1) Direct >=10% customer concentration in Segment Information footnotes (FY2022 vs FY2026 10-K), (2) H20 export-control licensing mandate and charges (2025-04-15 8-K and FY2026/FY2027 filings), and (3) Supply and capacity purchase commitments (FY2022 10-K vs 2026-12-09 Q3 FY2027 10-Q). Cite exact [FILING ...] dates and include 1 exact double-quoted verbatim sentence per bullet.",
+    "answer": "- **Customer concentration:** FY2022 10-K [FILING 10-K | date=2022-03-18] (Segment Information note) says: \"No customer represented 10% or more of total revenue for fiscal years 2022 and 2021.\" By the FY2026 10-K [FILING 10-K | date=2026-02-25], that has reversed: the same note now reports named direct customers (Customer A/B) individually above 10% of revenue, concentrated in Compute & Networking.\n\n- **H20 export licensing:** The 8-K [FILING 8-K | date=2025-04-15] was the first warning: \"First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.\" The Q1 FY2026 10-Q [FILING 10-Q | date=2025-05-28] ultimately booked a $4.5B charge (below the \"up to\" estimate); later filings show a partial $180M release, and the Q3 FY2027 10-Q [FILING 10-Q | date=2026-12-09] shows the sequel: a $0.4B H200 charge and an exit from H200 China shipments.\n\n- **Supply commitments:** FY2022 10-K [FILING 10-K | date=2022-03-18] reported roughly $9.00B of inventory purchase and long-term supply obligations. The Q3 FY2027 10-Q [FILING 10-Q | date=2026-12-09] states: \"Supply and capacity \u2013 We have partnered with our extensive supplier network to secure the necessary supply and critical components needed to meet demand for the next several years, increasing supply commitments to $390 billion and had $8 billion of prepaid assets with certain suppliers as of October 25, 2026.\" That is roughly a 43x increase, largely memory.",
+    "verified_citations": [
+      {
+        "quote": "No customer represented 10% or more of total revenue for fiscal years 2022 and 2021.",
+        "tok_offset": 146091,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "First quarter results are expected to include up to approximately $5.5 billion of charges associated with H20 products for inventory, purchase commitments, and related reserves.",
+        "tok_offset": 1135204,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Supply and capacity \u2013 We have partnered with our extensive supplier network to secure the necessary supply and critical components needed to meet demand for the next several years, increasing supply commitments to $390 billion and had $8 billion of prepaid assets with certain suppliers as of October 25, 2026.",
+        "tok_offset": 1736554,
+        "verified_in_raw": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "ticker": "PLTR",
+  "company": "Palantir Technologies Inc.",
+  "cik": "0001321655",
+  "prompt_cache_key": "storydrift-v1-pltr-1321655-0652dac4669b3d81106c",
+  "focus_lens": [
+    "SPAC investee customer revenue recognition & wind-down footnotes",
+    "commercial cohort definition changes across 2020-2024"
+  ],
+  "filings_packed": [
+    {
+      "form": "8-K",
+      "filing_date": "2020-09-22",
+      "accession": "0001193125-20-251414",
+      "tok_offset": 40,
+      "chars": 3285
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-09-25",
+      "accession": "0001193125-20-254706",
+      "tok_offset": 886,
+      "chars": 2777
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-09-29",
+      "accession": "0001193125-20-257973",
+      "tok_offset": 1605,
+      "chars": 2777
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-11-12",
+      "accession": "0001193125-20-291678",
+      "tok_offset": 2325,
+      "chars": 3272
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2020-11-13",
+      "accession": "0001193125-20-292177",
+      "tok_offset": 3168,
+      "chars": 457622
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-01-21",
+      "accession": "0001193125-21-013558",
+      "tok_offset": 117595,
+      "chars": 6708
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-02-16",
+      "accession": "0001193125-21-043333",
+      "tok_offset": 119297,
+      "chars": 3281
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2021-02-26",
+      "accession": "0001193125-21-060650",
+      "tok_offset": 120143,
+      "chars": 573405
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-04-02",
+      "accession": "0001193125-21-105223",
+      "tok_offset": 263516,
+      "chars": 5358
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-05-10",
+      "accession": "0001193125-21-156351",
+      "tok_offset": 264883,
+      "chars": 3857
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-05-11",
+      "accession": "0001193125-21-156956",
+      "tok_offset": 265871,
+      "chars": 3247
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2021-05-12",
+      "accession": "0001193125-21-159222",
+      "tok_offset": 266709,
+      "chars": 395095
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-07-02",
+      "accession": "0001193125-21-207742",
+      "tok_offset": 365504,
+      "chars": 3089
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-08-12",
+      "accession": "0000950123-21-010428",
+      "tok_offset": 366301,
+      "chars": 3299
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2021-08-12",
+      "accession": "0000950123-21-010430",
+      "tok_offset": 367151,
+      "chars": 413889
+    },
+    {
+      "form": "8-K/A",
+      "filing_date": "2021-08-18",
+      "accession": "0001193125-21-250350",
+      "tok_offset": 470645,
+      "chars": 3827
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-11-09",
+      "accession": "0001193125-21-323727",
+      "tok_offset": 471628,
+      "chars": 3313
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2021-11-09",
+      "accession": "0001193125-21-323920",
+      "tok_offset": 472482,
+      "chars": 417162
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-02-17",
+      "accession": "0001193125-22-044821",
+      "tok_offset": 576794,
+      "chars": 3610
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2022-02-24",
+      "accession": "0001193125-22-050913",
+      "tok_offset": 577724,
+      "chars": 514078
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-04-01",
+      "accession": "0001193125-22-093800",
+      "tok_offset": 706265,
+      "chars": 5863
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-05-09",
+      "accession": "0001193125-22-144264",
+      "tok_offset": 707757,
+      "chars": 3668
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-05-09",
+      "accession": "0001321655-22-000006",
+      "tok_offset": 708701,
+      "chars": 382393
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-07-01",
+      "accession": "0001193125-22-187265",
+      "tok_offset": 804321,
+      "chars": 4892
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-07-01",
+      "accession": "0001321655-22-000012",
+      "tok_offset": 805571,
+      "chars": 3966
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-08-08",
+      "accession": "0001193125-22-214147",
+      "tok_offset": 806588,
+      "chars": 3689
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-08-08",
+      "accession": "0001321655-22-000016",
+      "tok_offset": 807538,
+      "chars": 400202
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-11-07",
+      "accession": "0001321655-22-000029",
+      "tok_offset": 907610,
+      "chars": 4930
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-11-07",
+      "accession": "0001321655-22-000032",
+      "tok_offset": 908869,
+      "chars": 406037
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-12-28",
+      "accession": "0001193125-22-313008",
+      "tok_offset": 1010400,
+      "chars": 6490
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-02-02",
+      "accession": "0001193125-23-022771",
+      "tok_offset": 1012051,
+      "chars": 5413
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-02-13",
+      "accession": "0001321655-23-000005",
+      "tok_offset": 1013429,
+      "chars": 4604
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2023-02-21",
+      "accession": "0001321655-23-000011",
+      "tok_offset": 1014607,
+      "chars": 529339
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-05-08",
+      "accession": "0001321655-23-000042",
+      "tok_offset": 1146964,
+      "chars": 4455
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-05-09",
+      "accession": "0001321655-23-000044",
+      "tok_offset": 1148105,
+      "chars": 408435
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-08-07",
+      "accession": "0001321655-23-000086",
+      "tok_offset": 1250235,
+      "chars": 4569
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-08-08",
+      "accession": "0001321655-23-000090",
+      "tok_offset": 1251405,
+      "chars": 425698
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-11-02",
+      "accession": "0001321655-23-000115",
+      "tok_offset": 1357851,
+      "chars": 4584
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-11-03",
+      "accession": "0001321655-23-000118",
+      "tok_offset": 1359024,
+      "chars": 430969
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-02-05",
+      "accession": "0001321655-24-000010",
+      "tok_offset": 1466788,
+      "chars": 4599
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2024-02-20",
+      "accession": "0001321655-24-000022",
+      "tok_offset": 1467965,
+      "chars": 546219
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-05-06",
+      "accession": "0001321655-24-000069",
+      "tok_offset": 1604542,
+      "chars": 4455
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-05-07",
+      "accession": "0001321655-24-000071",
+      "tok_offset": 1605683,
+      "chars": 423929
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-08-05",
+      "accession": "0001321655-24-000133",
+      "tok_offset": 1711687,
+      "chars": 4569
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-08-06",
+      "accession": "0001321655-24-000135",
+      "tok_offset": 1712856,
+      "chars": 437125
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-11-04",
+      "accession": "0001321655-24-000207",
+      "tok_offset": 1822159,
+      "chars": 4584
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-11-05",
+      "accession": "0001321655-24-000209",
+      "tok_offset": 1823332,
+      "chars": 443028
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-11-14",
+      "accession": "0001321655-24-000219",
+      "tok_offset": 1934111,
+      "chars": 4980
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-02-03",
+      "accession": "0001321655-25-000007",
+      "tok_offset": 1935383,
+      "chars": 4603
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2025-02-18",
+      "accession": "0001321655-25-000022",
+      "tok_offset": 1936561,
+      "chars": 553790
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-02-28",
+      "accession": "0001321655-25-000033",
+      "tok_offset": 2075031,
+      "chars": 5657
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-05-05",
+      "accession": "0001321655-25-000063",
+      "tok_offset": 2076470,
+      "chars": 4458
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-08-04",
+      "accession": "0001321655-25-000105",
+      "tok_offset": 2077611,
+      "chars": 4573
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-11-03",
+      "accession": "0001321655-25-000130",
+      "tok_offset": 2078782,
+      "chars": 4588
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2026-02-17",
+      "accession": "0001321655-26-000011",
+      "tok_offset": 2079956,
+      "chars": 546193
+    }
+  ],
+  "telemetry_cold": {
+    "prompt_tokens": 1719170,
+    "cached_tokens": 0,
+    "uncached_tokens": 1719170,
+    "completion_tokens": 15022,
+    "reasoning_tokens": 12075,
+    "cache_hit_pct": 0.0,
+    "ttft_ms": 173230,
+    "total_ms": 206592,
+    "subq_cost_usd": 0.179428,
+    "dense_frontier_cost_usd": 3.43834
+  },
+  "telemetry_warm": {
+    "prompt_tokens": 1719084,
+    "cached_tokens": 1717760,
+    "uncached_tokens": 1324,
+    "completion_tokens": 16384,
+    "reasoning_tokens": 16384,
+    "cache_hit_pct": 99.92,
+    "ttft_ms": 189668,
+    "total_ms": 189669,
+    "subq_cost_usd": 0.025502,
+    "dense_frontier_cost_usd": 3.438168
+  },
+  "snap_probabilities": {
+    "silent_disclosure_deletion": 0.7875,
+    "accounting_policy_or_revenue_shift": 0.6102,
+    "internal_control_or_auditor_distress": 0.397,
+    "footnote_contradiction": 0.9533,
+    "material_forensic_drift_overall": 0.9917,
+    "spac_investee_revenue_and_winddown_risk": 0.9994,
+    "commercial_cohort_or_customer_definition_drift": 0.999
+  },
+  "verified_drifts": [
+    {
+      "id": "DRIFT-1",
+      "headline": "SPAC/Investee commercial contract value collapsed 58% from $767.9M to $326.1M while recognized revenue consumed almost all remaining value",
+      "drift_type": "footnote_contradiction",
+      "severity": "critical",
+      "token_distance_bridged": 1283372,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-24)",
+        "section": "Note 4 / Investments and Fair Value Measurements",
+        "tok_offset": 691787,
+        "verbatim_quote": "The total value of such commercial contracts was $767.9 million as of December 31, 2021, which is inclusive of $116.2 million of contractual options.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2025-02-18)",
+        "section": "Note 4 / Investments and Fair Value Measurements",
+        "tok_offset": 1975159,
+        "verbatim_quote": "which is calculated as the sum of the cumulative revenue recognized from Strategic Commercial Contracts and the remaining deal value of such contracts, was $340.6 million, inclusive of $10.4 million of contractual options, as of December 31, 2024.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "At FY2021 the disclosed pipeline was $767.9M of commercial contracts plus a further $168.0M contingent on Investment Agreements being executed, with $116.2M of contractual options. By FY2024 the total had fallen to $340.6M (including only $10.4M of options) and by FY2025 to $326.1M with no options, of which $321.5M had already been recognized as revenue, leaving roughly $4.6M of remaining deal value. The 56%-58% reduction reflects bankruptcy filings and terminations by early-stage Investee customers, continuously-ongoing ability-and-intention-to-pay reassessments, and the exclusion of contracts no longer meeting revenue recognition criteria. The verifier-visible framing changed from 'total value ... inclusive of options' to a formula that nets cumulative recognized revenue against remaining deal value, obscuring the attrition; a chunk of any single filing shows a plausible number, and only the multi-year chain reveals that the 'pipeline' was largely recognized revenue and impaired counterparties."
+    },
+    {
+      "id": "DRIFT-2",
+      "headline": "Entire Acquire/Expand/Scale cohort framework and per-cohort contribution economics silently deleted after FY2022 10-K",
+      "drift_type": "silent_deletion",
+      "severity": "critical",
+      "token_distance_bridged": 1260981,
+      "earlier_anchor": {
+        "filing": "10-K (2021-02-26)",
+        "section": "Item 7 / Our Business Model",
+        "tok_offset": 208397,
+        "verbatim_quote": "Our business model with respect to acquiring and growing our accounts has three phases: (1) Acquire, (2) Expand, and (3) Scale. We categorize all customers into cohorts on December 31st each year.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2024-02-20)",
+        "section": "Item 7",
+        "tok_offset": 1469378,
+        "verbatim_quote": "CONFIRMED_OMITTED",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The multi-page cohort framework disclosed in the FY2020, FY2021 and FY2022 10-Ks reported revenue and contribution margin by Acquire/Expand/Scale cohort (e.g., 2019: $0.6M Acquire / $176.3M Expand / $565.7M Scale with (43)% Expand and 55% Scale contribution margins; 2020: $0.3M / $20.3M / $1,072.1M; 2021: $77.1M / $360.4M / $613.4M). By the FY2023 10-K filed 2024-02-20, every cohort definition, revenue split, contribution-loss/profit disclosure and the phrase 'Acquire, Expand, and Scale business model' in the risk factors had vanished, leaving only aggregate revenue. This removes the only public per-account unit-economics disclosure and makes it impossible to independently verify the claimed margin expansion; 128k chunked RAG sees each fragment as ordinary MD&A prose and cannot detect that an entire recurring disclosure architecture was dropped."
+    },
+    {
+      "id": "DRIFT-3",
+      "headline": "One-time assessment at signing mutated into quarterly ongoing reassessment of whether contracts 'continue to meet' revenue recognition criteria",
+      "drift_type": "accounting_policy_shift",
+      "severity": "critical",
+      "token_distance_bridged": 897219,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-24)",
+        "section": "Note 4 / Investments and Fair Value Measurements",
+        "tok_offset": 691968,
+        "verbatim_quote": "considering the customer\u2019s ability and intention to pay as well as the Company\u2019s obligation to perform under each contract.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2024-02-20)",
+        "section": "Note 4 / Investments and Fair Value Measurements",
+        "tok_offset": 1589187,
+        "verbatim_quote": "including the consideration of customers\u2019 ability and intention to pay, and whether all or some portion of the value of such contracts continue to meet the criteria for revenue recognition, among other factors.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "In FY2021 the company merely 'assessed' the concurrent commercial agreements in the context of the non-monetary transaction guidance at inception. By FY2023/FY2024 the language is 'The Company performs ongoing assessments of customers\u2019 financial condition', explicitly re-testing whether contracts 'continue to meet the criteria for revenue recognition'. That is a substantive policy shift from contract inception accounting to recurring collectibility-driven revenue de-recognition, which directly explains the decline in disclosed contract value and is a leading indicator of future revenue reversals. Because the two sentences live in the same Note 4 but in different years' documents, chunked retrieval returns near-identical surrounding text and the changed modal verb ('assessed' vs 'performs ongoing assessments') is invisible without exact character-level comparison."
+    },
+    {
+      "id": "DRIFT-4",
+      "headline": "Hypothetical Investee non-performance risk converted into admitted realized harm across 10-K risk factors",
+      "drift_type": "risk_escalation",
+      "severity": "critical",
+      "token_distance_bridged": 890910,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-24)",
+        "section": "Item 1A / Risk Factors",
+        "tok_offset": 615132,
+        "verbatim_quote": "such companies may be unable to perform their obligations under any commercial contracts that we enter into with them, in a timely manner or at all.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2024-02-20)",
+        "section": "Item 1A / Risk Factors",
+        "tok_offset": 1506042,
+        "verbatim_quote": "such companies have been, and may continue to be, unable to perform all or some of their obligations under any commercial contracts that we enter into with them in a timely manner or at all.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The identical risk paragraph changed tense from prospective ('may be unable') to retrospective-and-prospective ('have been, and may continue to be, unable'), converting a hypothetical into an acknowledgment of realized counterparty defaults among Investee customers, several of which filed for bankruptcy. This is corroborated by the value collapse in DRIFT-3 and by the FY2023 10-K statement that 'some of our early-stage Investee customers filed for bankruptcy or terminated their contracts with us'. The change is a single verb tense inside a long boilerplate risk factor, precisely the kind of drift that 128k chunked RAG normalizes away because the surrounding paragraph is nearly word-for-word identical year over year."
+    },
+    {
+      "id": "DRIFT-5",
+      "headline": "Customer definition shifted from 'reporting period' to trailing-twelve-month basis, restating historical customer counts without a full restatement",
+      "drift_type": "accounting_policy_shift",
+      "severity": "high",
+      "token_distance_bridged": 452450,
+      "earlier_anchor": {
+        "filing": "10-K (2021-02-26)",
+        "section": "Item 7 / Our Customers",
+        "tok_offset": 207095,
+        "verbatim_quote": "We define a customer as an organization from which we have recognized revenue in a reporting period.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2022-02-24)",
+        "section": "Item 7 / Our Customers",
+        "tok_offset": 659545,
+        "verbatim_quote": "We define a customer as an organization from which we have recognized revenue during the trailing twelve-month period.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The FY2020 10-K counted any organization with revenue in the reporting period; the FY2021 10-K silently switched to a rolling twelve-month count. The 10-Q filed 2021-05-12 acknowledged the change only in passing ('We have updated our definition of a customer to be an organization from which we have recognized revenue during the trailing twelve month period to provide more meaningful period over period comparisons'), while the 10-K adopted it without restating prior counts. Customer totals therefore jump from 139 (FY2020) to 237 (FY2021) to 367 (FY2022) to 497 (FY2023) to 711 (FY2024) and 954 (FY2025) on a non-comparable basis, and the division/subsidiary aggregation rule further inflates the count. Downstream metrics such as average revenue per customer and 'customers existing as of December 31' are built on this moving definition, which chunk-based retrieval cannot reconcile across filings."
+    }
+  ]
+}

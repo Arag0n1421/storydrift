@@ -1,0 +1,964 @@
+{
+  "ticker": "TSLA",
+  "company": "Tesla, Inc.",
+  "cik": "0001318605",
+  "prompt_cache_key": "storydrift-v1-tsla-1318605-ece10cb28f19aaeade20",
+  "focus_lens": [
+    "FSD deferred-revenue recognition shifts",
+    "regulatory credit framing",
+    "warranty/autonomy risk-factor deletions/additions"
+  ],
+  "filings_packed": [
+    {
+      "form": "8-K",
+      "filing_date": "2022-01-03",
+      "accession": "0001564590-22-000009",
+      "tok_offset": 36,
+      "chars": 4450
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-01-26",
+      "accession": "0001564590-22-002476",
+      "tok_offset": 1175,
+      "chars": 22577
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2022-02-07",
+      "accession": "0000950170-22-000796",
+      "tok_offset": 6844,
+      "chars": 457648
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-03-28",
+      "accession": "0001564590-22-011875",
+      "tok_offset": 121277,
+      "chars": 4211
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-04-04",
+      "accession": "0001564590-22-013264",
+      "tok_offset": 122355,
+      "chars": 4930
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-04-20",
+      "accession": "0001564590-22-014917",
+      "tok_offset": 123614,
+      "chars": 21835
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-04-25",
+      "accession": "0000950170-22-006034",
+      "tok_offset": 129099,
+      "chars": 234003
+    },
+    {
+      "form": "10-K/A",
+      "filing_date": "2022-05-02",
+      "accession": "0001564590-22-016871",
+      "tok_offset": 187621,
+      "chars": 151752
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-05-03",
+      "accession": "0001564590-22-017214",
+      "tok_offset": 225581,
+      "chars": 3885
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-07-05",
+      "accession": "0001564590-22-025153",
+      "tok_offset": 226577,
+      "chars": 4995
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-07-20",
+      "accession": "0001564590-22-026048",
+      "tok_offset": 227852,
+      "chars": 21594
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-07-25",
+      "accession": "0000950170-22-012936",
+      "tok_offset": 233277,
+      "chars": 247994
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-08-05",
+      "accession": "0001564590-22-028207",
+      "tok_offset": 295297,
+      "chars": 8279
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-09-28",
+      "accession": "0001564590-22-032575",
+      "tok_offset": 297393,
+      "chars": 5283
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-10-03",
+      "accession": "0001564590-22-033053",
+      "tok_offset": 298740,
+      "chars": 5815
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-10-19",
+      "accession": "0001564590-22-034639",
+      "tok_offset": 300221,
+      "chars": 14716
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-10-24",
+      "accession": "0000950170-22-019867",
+      "tok_offset": 303925,
+      "chars": 256883
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-01-03",
+      "accession": "0001564590-23-000002",
+      "tok_offset": 368168,
+      "chars": 6893
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-01-25",
+      "accession": "0001564590-23-000799",
+      "tok_offset": 369918,
+      "chars": 20258
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2023-01-31",
+      "accession": "0000950170-23-001409",
+      "tok_offset": 375012,
+      "chars": 416209
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-04-03",
+      "accession": "0001564590-23-005126",
+      "tok_offset": 479086,
+      "chars": 4938
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-04-05",
+      "accession": "0001564590-23-005462",
+      "tok_offset": 480346,
+      "chars": 4215
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-04-19",
+      "accession": "0001564590-23-005959",
+      "tok_offset": 481425,
+      "chars": 15385
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-04-24",
+      "accession": "0000950170-23-013890",
+      "tok_offset": 485297,
+      "chars": 102274
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-05-22",
+      "accession": "0001564590-23-007379",
+      "tok_offset": 510887,
+      "chars": 4523
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-07-03",
+      "accession": "0000950170-23-031241",
+      "tok_offset": 512043,
+      "chars": 4796
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-07-19",
+      "accession": "0000950170-23-033544",
+      "tok_offset": 513267,
+      "chars": 34797
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-07-20",
+      "accession": "0000950170-23-033695",
+      "tok_offset": 521992,
+      "chars": 41551
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-07-24",
+      "accession": "0000950170-23-033872",
+      "tok_offset": 532406,
+      "chars": 112940
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-08-07",
+      "accession": "0000950170-23-038779",
+      "tok_offset": 560662,
+      "chars": 3390
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-10-02",
+      "accession": "0000950170-23-050938",
+      "tok_offset": 561534,
+      "chars": 5023
+    },
+    {
+      "form": "8-K/A",
+      "filing_date": "2023-10-10",
+      "accession": "0000950170-23-052618",
+      "tok_offset": 562816,
+      "chars": 3585
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-10-18",
+      "accession": "0001628280-23-034588",
+      "tok_offset": 563737,
+      "chars": 36173
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-10-23",
+      "accession": "0001628280-23-034847",
+      "tok_offset": 572806,
+      "chars": 121638
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-01-02",
+      "accession": "0000950170-24-000282",
+      "tok_offset": 603237,
+      "chars": 5226
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-01-24",
+      "accession": "0000950170-24-007073",
+      "tok_offset": 604569,
+      "chars": 38595
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2024-01-29",
+      "accession": "0001628280-24-002390",
+      "tok_offset": 614244,
+      "chars": 404621
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-04-02",
+      "accession": "0000950170-24-040274",
+      "tok_offset": 715421,
+      "chars": 5259
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-04-16",
+      "accession": "0000950170-24-044588",
+      "tok_offset": 716761,
+      "chars": 3432
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-04-23",
+      "accession": "0000950170-24-046895",
+      "tok_offset": 717645,
+      "chars": 36166
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-04-24",
+      "accession": "0001628280-24-017503",
+      "tok_offset": 726712,
+      "chars": 102288
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-06-14",
+      "accession": "0001104659-24-071439",
+      "tok_offset": 752306,
+      "chars": 9195
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-07-02",
+      "accession": "0001628280-24-030714",
+      "tok_offset": 754629,
+      "chars": 5019
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-07-23",
+      "accession": "0001628280-24-032603",
+      "tok_offset": 755909,
+      "chars": 37664
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-07-24",
+      "accession": "0001628280-24-032662",
+      "tok_offset": 765351,
+      "chars": 115649
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-10-02",
+      "accession": "0001628280-24-041816",
+      "tok_offset": 794285,
+      "chars": 4943
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-10-23",
+      "accession": "0001628280-24-043432",
+      "tok_offset": 795546,
+      "chars": 37454
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-10-24",
+      "accession": "0001628280-24-043486",
+      "tok_offset": 804936,
+      "chars": 119178
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-01-02",
+      "accession": "0001628280-25-000007",
+      "tok_offset": 834752,
+      "chars": 5270
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-01-29",
+      "accession": "0001628280-25-002993",
+      "tok_offset": 836095,
+      "chars": 46287
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2025-01-30",
+      "accession": "0001628280-25-003063",
+      "tok_offset": 847692,
+      "chars": 392376
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-04-02",
+      "accession": "0001628280-25-016070",
+      "tok_offset": 945808,
+      "chars": 5209
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-04-22",
+      "accession": "0001628280-25-018851",
+      "tok_offset": 947136,
+      "chars": 42432
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-04-23",
+      "accession": "0001628280-25-018911",
+      "tok_offset": 957770,
+      "chars": 111007
+    },
+    {
+      "form": "10-K/A",
+      "filing_date": "2025-04-30",
+      "accession": "0001104659-25-042659",
+      "tok_offset": 985543,
+      "chars": 147271
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-05-16",
+      "accession": "0001104659-25-050072",
+      "tok_offset": 1022383,
+      "chars": 121210
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-05-16",
+      "accession": "0001628280-25-026148",
+      "tok_offset": 1052711,
+      "chars": 5134
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-07-02",
+      "accession": "0001628280-25-033842",
+      "tok_offset": 1054021,
+      "chars": 5021
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-07-10",
+      "accession": "0001628280-25-034692",
+      "tok_offset": 1055302,
+      "chars": 3952
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-07-23",
+      "accession": "0001628280-25-035738",
+      "tok_offset": 1056315,
+      "chars": 42212
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-07-24",
+      "accession": "0001628280-25-035806",
+      "tok_offset": 1066894,
+      "chars": 120056
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-08-04",
+      "accession": "0001104659-25-073263",
+      "tok_offset": 1096929,
+      "chars": 51477
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-09-05",
+      "accession": "0001104659-25-087862",
+      "tok_offset": 1109826,
+      "chars": 34032
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2025-09-17",
+      "accession": "0001104659-25-090866",
+      "tok_offset": 1118360,
+      "chars": 1168575
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-10-02",
+      "accession": "0001628280-25-043530",
+      "tok_offset": 1410526,
+      "chars": 5090
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-10-22",
+      "accession": "0001628280-25-045861",
+      "tok_offset": 1411825,
+      "chars": 42159
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-10-23",
+      "accession": "0001628280-25-045968",
+      "tok_offset": 1422390,
+      "chars": 130490
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-11-07",
+      "accession": "0001104659-25-108507",
+      "tok_offset": 1455035,
+      "chars": 171594
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-01-02",
+      "accession": "0001628280-26-000016",
+      "tok_offset": 1497960,
+      "chars": 5242
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-01-28",
+      "accession": "0001628280-26-003837",
+      "tok_offset": 1499297,
+      "chars": 53459
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2026-01-29",
+      "accession": "0001628280-26-003952",
+      "tok_offset": 1512688,
+      "chars": 401466
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-04-02",
+      "accession": "0001628280-26-022956",
+      "tok_offset": 1613076,
+      "chars": 5030
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-04-22",
+      "accession": "0001628280-26-026551",
+      "tok_offset": 1614359,
+      "chars": 43346
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-04-23",
+      "accession": "0001628280-26-026673",
+      "tok_offset": 1625222,
+      "chars": 125965
+    },
+    {
+      "form": "10-K/A",
+      "filing_date": "2026-04-30",
+      "accession": "0001104659-26-053166",
+      "tok_offset": 1656735,
+      "chars": 145931
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-07-02",
+      "accession": "0001628280-26-046717",
+      "tok_offset": 1693240,
+      "chars": 5027
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-07-22",
+      "accession": "0001628280-26-049213",
+      "tok_offset": 1694523,
+      "chars": 44920
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-07-23",
+      "accession": "0001628280-26-049270",
+      "tok_offset": 1705779,
+      "chars": 129052
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-09-29",
+      "accession": "0001628280-26-063820",
+      "tok_offset": 1738063,
+      "chars": 9848
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-10-02",
+      "accession": "0001628280-26-064366",
+      "tok_offset": 1740554,
+      "chars": 5135
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2026-10-19",
+      "accession": "0001104659-26-116700",
+      "tok_offset": 1741864,
+      "chars": 275226
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-10-21",
+      "accession": "0001628280-26-066738",
+      "tok_offset": 1810693,
+      "chars": 41919
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-10-22",
+      "accession": "0001628280-26-066775",
+      "tok_offset": 1821198,
+      "chars": 140344
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-12-04",
+      "accession": "0001628280-26-077324",
+      "tok_offset": 1856306,
+      "chars": 3547
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-12-07",
+      "accession": "0001628280-26-077532",
+      "tok_offset": 1857218,
+      "chars": 3001
+    }
+  ],
+  "telemetry_cold": {
+    "prompt_tokens": 1649861,
+    "cached_tokens": 0,
+    "uncached_tokens": 1649861,
+    "completion_tokens": 10979,
+    "reasoning_tokens": 8270,
+    "cache_hit_pct": 0.0,
+    "ttft_ms": 109222,
+    "total_ms": 135629,
+    "subq_cost_usd": 0.170476,
+    "dense_frontier_cost_usd": 3.299722
+  },
+  "telemetry_warm": {
+    "prompt_tokens": 1648479,
+    "cached_tokens": 1648384,
+    "uncached_tokens": 95,
+    "completion_tokens": 14182,
+    "reasoning_tokens": 11403,
+    "cache_hit_pct": 99.99,
+    "ttft_ms": 106725,
+    "total_ms": 129110,
+    "subq_cost_usd": 0.023584,
+    "dense_frontier_cost_usd": 3.296958
+  },
+  "snap_probabilities": {
+    "silent_disclosure_deletion": 0.1006,
+    "accounting_policy_or_revenue_shift": 0.9993,
+    "internal_control_or_auditor_distress": 0.2747,
+    "footnote_contradiction": 0.9982,
+    "material_forensic_drift_overall": 0.9996,
+    "fsd_deferred_revenue_recognition_shift": 0.9997,
+    "regulatory_credit_framing_shift": 0.9991,
+    "warranty_or_autonomy_liability_escalation": 0.9983
+  },
+  "verified_drifts": [
+    {
+      "id": "DRIFT-1",
+      "headline": "Product-liability risk framing was rewritten from driver-assist 'accidents' to 'collisions' involving 'Robotaxi vehicles', importing commercial-fleet and autonomous-driving exposure",
+      "drift_type": "risk_escalation",
+      "severity": "critical",
+      "token_distance_bridged": 1505927,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-07)",
+        "section": "Item 1A Risk Factors - We may be required to defend or insure against product liability claims",
+        "tok_offset": 27465,
+        "verbatim_quote": "our vehicles have been involved and we expect in the future will be involved in accidents resulting in death or personal injury, and such accidents where Autopilot or FSD features are engaged are the subject of significant public attention",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-01-29)",
+        "section": "Item 1A Risk Factors - We may be required to defend or insure against product liability claims",
+        "tok_offset": 1533392,
+        "verbatim_quote": "Such collisions, whether involving Robotaxi vehicles or customer vehicles with driver assistance features engaged, are often subject of significant public attention, especially in light of NHTSA’s Standing General Order",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The exposure set expanded from customer-owned vehicles with driver-assist engaged to company-operated Robotaxi fleet vehicles operated without a human driver, a materially different liability and self-insurance profile given that Tesla self-insures most vehicle product-liability exposure. The change is disguised by near-identical sentence scaffolding, so a chunked retrieval over 'product liability claims' will not distinguish which risk population the filing is describing."
+    },
+    {
+      "id": "DRIFT-2",
+      "headline": "Automotive deferred revenue grew ~62% ($2.38B to $3.87B) while near-term recognition actually fell from $962M to $904M, cutting the 12-month release ratio from ~40% to ~23%",
+      "drift_type": "footnote_contradiction",
+      "severity": "critical",
+      "token_distance_bridged": 1504300,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-07)",
+        "section": "Note 2 - Summary of Significant Accounting Policies / Deferred revenue on automotive sales",
+        "tok_offset": 68536,
+        "verbatim_quote": "Of the total deferred revenue on automotive sales with and without resale value guarantees as of December 31, 2021, we expect to recognize $962 million of revenue in the next 12 months.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-01-29)",
+        "section": "Note 2 - Summary of Significant Accounting Policies / Deferred revenue - end of period",
+        "tok_offset": 1572836,
+        "verbatim_quote": "Of the total deferred revenue balance as of December 31, 2025, we expect to recognize $904 million of revenue in the next 12 months.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The absolute 12-month recognition estimate is lower in FY2025 than in FY2021 even though the deferred balance is roughly 1.6x larger, implying a materially longer amortization tail for software and Supercharging obligations. A reader relying on the headline balance would infer faster future revenue, while the footnote implies the opposite. Chunked RAG misses this because the two sentences sit in structurally different tables (resale-value-guarantee era table versus post-ASU 2020-06 presentation) and share no numeric anchor."
+    },
+    {
+      "id": "DRIFT-3",
+      "headline": "Regulatory-credit accounting reversed direction: the $288M one-time regulatory credit revenue recognized in FY2022 is now dwarfed by a $475M revenue reversal for contractual return of previously delivered credits",
+      "drift_type": "footnote_contradiction",
+      "severity": "critical",
+      "token_distance_bridged": 1394168,
+      "earlier_anchor": {
+        "filing": "10-K (2023-01-31)",
+        "section": "Note 2 - Summary of Significant Accounting Policies / Automotive Regulatory Credits",
+        "tok_offset": 433232,
+        "verbatim_quote": "During the year ended December 31, 2022, we had also recognized $288 million in revenue due to changes in regulation which entitled us to additional consideration for credits sold previously.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-Q (2026-10-22)",
+        "section": "Note 1 - Summary of Significant Accounting Policies / Revenue Recognition - Automotive Regulatory Credits",
+        "tok_offset": 1827400,
+        "verbatim_quote": "During the three and nine months ended September 30, 2026, we reversed $475 million of automotive regulatory credits revenue for contractual return of previously delivered credits.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "Credits previously recognized as revenue are now being clawed back under contractual return provisions, meaning some historical regulatory-credit revenue was contingent and has been reversed at roughly 1.6x the size of the earlier one-time gain. This materially affects the durability and quality of reported automotive margin, which falls further once the $475M reversal and tariff-refund counterparties are netted. Chunked RAG misses it because the FY2022 gain is buried in a prior-year 10-K note and the reversal appears only in a quarterly 10-Q three years later."
+    },
+    {
+      "id": "DRIFT-4",
+      "headline": "FSD revenue now split between point-in-time functionality and ongoing maintenance recognized over time, and the recognition horizon was re-based from 'estimated useful life' to 'expected ownership life'",
+      "drift_type": "accounting_policy_shift",
+      "severity": "high",
+      "token_distance_bridged": 1505925,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-07)",
+        "section": "Note 2 - Summary of Significant Accounting Policies / Revenue Recognition - Automotive Sales without Resale Value Guarantee",
+        "tok_offset": 48356,
+        "verbatim_quote": "We recognize revenue related to these other features and services over the performance period, which is generally the estimated useful life of the vehicle. Revenue related to FSD features is recognized when functionality is delivered to the customer.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-01-29)",
+        "section": "Note 2 - Summary of Significant Accounting Policies / Revenue Recognition - Automotive Sales",
+        "tok_offset": 1554281,
+        "verbatim_quote": "which is generally the expected ownership life of the vehicle. Revenue related to FSD (Supervised) features is recognized when functionality is delivered to the customer and their ongoing maintenance is recognized over time.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "In FY2021 FSD was a single performance obligation recognized entirely when functionality was delivered, with the stand-ready element amortized over an 'estimated useful life' that was never quantified. By FY2025 the obligation is bifurcated: feature revenue at delivery plus a separately identified ongoing-maintenance stream recognized over time against an 'expected ownership life' basis. This changes the deferred-revenue release curve and is nearly invisible to chunked RAG because the two sentences share almost identical wording apart from the parenthetical '(Supervised)' and the maintenance clause."
+    },
+    {
+      "id": "DRIFT-5",
+      "headline": "Warranty disclosure quietly added a supplier-indemnification receivable asset, changing the net warranty exposure presentation while reserve grew from $3.5B to $8.6B",
+      "drift_type": "accounting_policy_shift",
+      "severity": "high",
+      "token_distance_bridged": 1505656,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-07)",
+        "section": "Note 2 - Summary of Significant Accounting Policies / Warranties",
+        "tok_offset": 49889,
+        "verbatim_quote": "The portion of the warranty reserve expected to be incurred within the next 12 months is included within Accrued liabilities and other, while the remaining balance is included within Other long-term liabilities on the consolidated balance sheets.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-01-29)",
+        "section": "Note 2 - Summary of Significant Accounting Policies / Warranties",
+        "tok_offset": 1555545,
+        "verbatim_quote": "For liabilities that we are entitled to receive indemnification from our suppliers, we record receivables for the contractually obligated amounts on the consolidated balance sheets as a component of Prepaid expenses and other current assets",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The gross warranty reserve rose from $3.505B (FY2023) to $8.607B (FY2025), with 'net changes in liability for pre-existing warranties' swinging to +$1,127M in FY2025 from +$287M in FY2024, indicating adverse historical-experience true-ups. Introducing supplier indemnification receivables as an offsetting asset changes the net economic exposure a reader would compute from the reserve alone, and the new sentence is appended mid-paragraph, so chunked retrieval returns the unchanged lead sentence without the offset."
+    },
+    {
+      "id": "DRIFT-6",
+      "headline": "Regulatory-credit incentive risk escalated from generic 'may be reduced' language to explicit confirmation that consumer, manufacturing, charging and product-linked credit programs have actually been repealed or restricted",
+      "drift_type": "risk_escalation",
+      "severity": "high",
+      "token_distance_bridged": 1504470,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-07)",
+        "section": "Item 1A Risk Factors - Demand for our products and services may be impacted by the status of government and economic incentives",
+        "tok_offset": 37302,
+        "verbatim_quote": "Government and economic incentives that support the development and adoption of electric vehicles in the U.S. and abroad, including certain tax exemptions, tax credits and rebates, may be reduced, eliminated or exhausted from time to time.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-01-29)",
+        "section": "Item 1A Risk Factors - Demand for our products and services may be impacted by the status of government and economic incentives",
+        "tok_offset": 1541772,
+        "verbatim_quote": "Specifically, recent governmental and regulatory actions have repealed and/or restricted consumer, manufacturing and charging infrastructure tax credits, and certain regulatory credit programs tied to our products.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The risk moved from hypothetical ('may be reduced') to realized ('have repealed and/or restricted'), coinciding with OBBBA and the 28% decline in regulatory-credit revenue in FY2025 and 73% decline in Q3 2026. Because the two paragraphs are separated by years and hundreds of pages, a chunked retrieval system will surface one or the other but not the transition that converts a contingent risk into a recognized revenue impairment."
+    },
+    {
+      "id": "DRIFT-7",
+      "headline": "DOJ information-request scope migrated from a private-take production-rate matter to subpoenas covering Autopilot/FSD Capability, Robotaxi, vehicle incidents, personnel and related parties",
+      "drift_type": "risk_escalation",
+      "severity": "high",
+      "token_distance_bridged": 1499490,
+      "earlier_anchor": {
+        "filing": "10-K (2022-02-07)",
+        "section": "Note 15 - Commitments and Contingencies / Certain Investigations and Other Matters",
+        "tok_offset": 106031,
+        "verbatim_quote": "Separately, the DOJ had also asked us to voluntarily provide it with information about the above matter related to taking Tesla private and Model 3 production rates.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-01-29)",
+        "section": "Note 15 - Commitments and Contingencies / Certain Investigations and Other Matters",
+        "tok_offset": 1605521,
+        "verbatim_quote": "The ongoing requests for information include topics such as operations, technology (e.g., vehicle functionality, vehicle incidents, Autopilot and FSD Capability and Robotaxi), compliance, finance, data privacy, and other matters related to Tesla’s business, its personnel, and related parties.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "The DOJ exposure shifted from a discrete, closed-ended inquiry about take-private statements and Model 3 output to an open-ended, multi-subject investigation that now expressly covers Autopilot, FSD and Robotaxi, plus personnel and related-party matters. This is a legally material escalation of possible enforcement risk, and it is missed by chunked RAG because the earlier disclosure was framed as closed ('We have not received any further requests') and the later one is embedded in generic boilerplate about regulatory cooperation."
+    }
+  ],
+  "warm_interrogation": {
+    "question": "Compare Tesla's exact Full Self-Driving (FSD) deferred revenue balance, 12-month recognition expectation, automotive regulatory credits revenue, and DOJ/NHTSA autonomy investigation disclosures between the 2022-02-07 10-K and the 2026-01-29 10-K / 2026-10-22 10-Q.",
+    "answer": "**Scope note:** All quotations below are copied from the supplied corpus text. Where a filing's number appears only inside a column-formatted table, I quote the exact row label and reproduce the figures under it; I have not paraphrased inside any quote field. Character offsets are those of the filing headers in the corpus.\n\n---\n\n## 1. FSD-related deferred revenue and 12-month recognition expectation\n\n### A. [FILING 10-K | date=2022-02-07 | tok_offset=6844] (FY2021)\n\nDescriptor of the rollforward:\n> \"Deferred revenue activity related to the access to our Supercharger network, internet connectivity, FSD features and over-the-air software updates on automotive sales with and without resale value guarantee consisted of the following (in millions):\"\n\nEnd-of-period row (two columns are 2021 | 2020):\n> \"Deferred revenue on automotive sales with and without resale value guarantee— end of period\"\n\nThe figures printed beneath that row are \"$ 2,382\" and \"$ 1,926\", i.e. **$2,382 million at December 31, 2021**. Same table: additions \"847\", net changes \"(25)\", revenue recognized \"(366)\".\n\n12-month expectation:\n> \"Of the total deferred revenue on automotive sales with and without resale value guarantees as of December 31, 2021, we expect to recognize $962 million of revenue in the next 12 months.\"\n\nRecognition-policy sentence for FSD:\n> \"Revenue related to FSD features is recognized when functionality is delivered to the customer.\"\n\n### B. [FILING 10-K | date=2026-01-29 | tok_offset=1512688] (FY2025)\n\nDescriptor:\n> \"Deferred revenue related to internet connectivity, access to our FSD (Supervised) features and their ongoing maintenance, free Supercharging programs and over-the-air software updates primarily on automotive sales consisted of the following (in millions):\"\n\nRollforward rows:\n> \"Deferred revenue — beginning of period | $ | 3,599 | $ | 3,536\"\n\n> \"Additions | 1,083 | 1,343\"\n\n> \"Revenue recognized | (956) | (1,188)\"\n\n> \"Deferred revenue — end of period | $ | 3,867 | $ | 3,599\"\n\n12-month expectation:\n> \"Of the total deferred revenue balance as of December 31, 2025, we expect to recognize $904 million of revenue in the next 12 months.\"\n\nRecognition-policy sentence:\n> \"Revenue related to FSD (Supervised) features is recognized when functionality is delivered to the customer and their ongoing maintenance is recognized over time.\"\n\n### C. [FILING 10-Q | date=2026-10-22 | tok_offset=1821198] (Q3 2026)\n\nBalance (stated in prose):\n> \"Deferred revenue related to internet connectivity, access to our Full Self-Driving (“FSD”) (Supervised) features and their ongoing maintenance, free Supercharging programs and over-the-air software updates primarily on automotive sales amounted to $4.08 billion and $3.87 billion as of September 30, 2026 and December 31, 2025, respectively.\"\n\n12-month expectation:\n> \"Of the total deferred revenue balance as of September 30, 2026, we expect to recognize $1.00 billion of revenue in the next 12 months.\"\n\n### Numeric comparison\n\n| Metric | 2022-02-07 10-K | 2026-01-29 10-K | 2026-10-22 10-Q |\n|---|---|---|---|\n| FSD-related deferred revenue (end of period) | $2,382M (Dec 31, 2021) | $3,867M (Dec 31, 2025) | $4.08B (Sep 30, 2026) |\n| Expected 12-month recognition | $962M | $904M | $1.00B |\n| 12-month expectation ÷ ending balance | ~40% | ~23% | ~25% |\n| Scope of balance as described | Supercharger access, connectivity, FSD features, OTA updates | Connectivity, FSD (Supervised) features *and ongoing maintenance*, free Supercharging programs, OTA updates | Same as 2026 10-K |\n\n**Drift findings (FSD):**\n1. The 2022 filing describes the balance as covering \"access to our Supercharger network\"; the 2026 filings no longer include Supercharger access in that description, but add \"ongoing maintenance\" and \"free Supercharging programs.\" The balance is therefore **not measured on an identical scope** across years. [INFERENCE from the quoted descriptors]\n2. Despite the balance rising from $2,382M to $3,867M (+62%), the disclosed 12-month expectation fell from $962M to $904M between the 2022 and 2026 10-Ks, implying a longer expected recognition tail; it later rose to $1.00B at Q3 2026. [INFERENCE from the quoted figures]\n\n---\n\n## 2. Automotive regulatory credits revenue\n\n### A. [FILING 10-K | date=2022-02-07 | tok_offset=6844]\n> \"Revenue from the sale of automotive regulatory credits totaled $1.46 billion, $1.58 billion and $594 million for the years ended December 31, 2021, 2020 and 2019, respectively.\"\n\n> \"Automotive regulatory credits revenue decreased $115 million, or 7%, in the year ended December 31, 2021 as compared to the year ended December 31, 2020, primarily due to changes in regulation which entitled us to additional credits in the prior year and changes in pricing in certain regions.\"\n\n### B. [FILING 10-K | date=2026-01-29 | tok_offset=1512688]\n> \"Automotive regulatory credits | 1,993 | 2,763 | 1,790\"\n\n> \"Automotive regulatory credits revenue decreased $770 million, or 28%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024.\"\n\n> \"In 2025, governmental and regulatory actions, such as OBBBA, have restricted certain regulatory credit programs tied to our products.\"\n\n### C. [FILING 10-Q | date=2026-10-22 | tok_offset=1821198]\n> \"Automotive regulatory credits | 113 | 417 | 639 | 1,451\"\n\n> \"Automotive regulatory credits revenue decreased $304 million, or 73%, in the three months ended September 30, 2026 as compared to the three months ended September 30, 2025.\"\n\n> \"During the three and nine months ended September 30, 2026, we reversed $475 million of automotive regulatory credits revenue for contractual return of previously delivered credits.\"\n\n| Metric | 2022-02-07 10-K | 2026-01-29 10-K | 2026-10-22 10-Q |\n|---|---|---|---|\n| Regulatory credits revenue | $1,465M (2021); $1,580M (2020); $594M (2019) | $1,993M (2025); $2,763M (2024); $1,790M (2023) | $113M (Q3 2026) vs $417M (Q3 2025); $639M (9M 2026) vs $1,451M (9M 2025) |\n\n**Drift findings (credits):** The 2022 filing frames a 7% decline as a prior-year regulation/pricing effect. The 2026 filings describe a structurally larger contraction (−28% for FY2025, −73% for Q3 2026) and attribute it to regulatory restriction, including \"OBBBA\". Q3 2026 also includes a $475M reversal; excluding it, the quarter would have been ~$588M. [INFERENCE: $113M + $475M]\n\n---\n\n## 3. DOJ / NHTSA investigation disclosures\n\n### A. [FILING 10-K | date=2022-02-07 | tok_offset=6844]\n> \"We receive requests for information from regulators and governmental authorities, such as the National Highway Traffic Safety Administration, the National Transportation Safety Board, the SEC, the Department of Justice (“DOJ”) and various state, federal, and international agencies. We routinely cooperate with such regulatory and governmental requests, including subpoenas, formal and informal requests and other investigations and inquiries.\"\n\n> \"Separately, the DOJ had also asked us to voluntarily provide it with information about the above matter related to taking Tesla private and Model 3 production rates. We have not received any further requests from DOJ on these matters since we last provided information in May 2019.\"\n\n> \"There have not been any additional developments in these matters that we deem to be material, and to our knowledge no government agency in any ongoing investigation has concluded that any wrongdoing occurred.\"\n\nNHTSA reporting obligation, as described in that filing:\n> \"a Standing General Order requiring reports regarding crashes involving vehicles equipped with advanced driver assistance systems\"\n\n### B. [FILING 10-K | date=2026-01-29 | tok_offset=1512688]\n> \"We regularly receive requests for information, including subpoenas, from regulators and governmental authorities such as the National Highway Traffic Safety Administration, the National Transportation Safety Board, the SEC, the Department of Justice (“DOJ”), and various local, state, federal, and international agencies. The ongoing requests for information include topics such as operations, technology (e.g., vehicle functionality, vehicle incidents, Autopilot and FSD Capability and Robotaxi), compliance, finance, data privacy, and other matters related to Tesla’s business, its personnel, and related parties.\"\n\n> \"To our knowledge no government agency in any ongoing investigation has concluded that any wrongdoing occurred.\"\n\n> \"especially in light of NHTSA’s Standing General Order requiring reports regarding certain crashes involving vehicles with advanced driver assistance or autonomous driving systems.\"\n\n### C. [FILING 10-Q | date=2026-10-22 | tok_offset=1821198]\n> \"We regularly receive requests for information, including subpoenas, from regulators and governmental authorities such as the National Highway Traffic Safety Administration, the National Transportation Safety Board, the SEC, the Department of Justice (“DOJ”), and various local, state, federal, and international agencies. The ongoing requests for information include topics such as operations, technology (e.g., vehicle functionality, vehicle incidents, Advanced Driver-Assistance Systems and Robotaxi), compliance, finance, data privacy, and other matters related to Tesla’s business, its personnel, and related parties.\"\n\n**Drift findings (investigations):**\n1. **Topic list added.** The 2022 10-K's investigations paragraph names the agencies but **no autonomy-related topic**; the 2026 10-K enumerates \"vehicle incidents, Autopilot and FSD Capability and Robotaxi,\" and the 2026 10-Q uses \"Advanced Driver-Assistance Systems and Robotaxi.\"\n2. **The one DOJ request named in 2022 is not repeated in 2026.** In 2022 it was tied to \"taking Tesla private and Model 3 production rates\"; the 2026 paragraph is generic as to DOJ.\n3. **NHTSA Standing General Order language broadened** from \"advanced driver assistance systems\" (2022) to \"advanced driver assistance or autonomous driving systems\" (2026).\n4. **Boilerplate persists.** The no-conclusion-of-wrongdoing statement is retained in all three filings, essentially unchanged (\"to our knowledge no government agency in any ongoing investigation has concluded that any wrongdoing occurred\").\n5. **Adjacent exposure disclosed in the 2026 10-Q:** the Benavides Autopilot product-liability verdict, where the filing states that \"the Company has recorded an immaterial accrual.\"\n\n---\n\n## Headline comparison\n\n| Item | 2022-02-07 10-K | 2026-01-29 10-K | 2026-10-22 10-Q |\n|---|---|---|---|\n| FSD deferred revenue | $2,382M | $3,867M | $4.08B |\n| Expected next-12-month recognition | $962M | $904M | $1.00B |\n| Regulatory credits revenue | $1,465M | $1,993M | $113M (quarter) |\n| Autonomy named as investigation topic | Not in the investigations paragraph | \"Autopilot and FSD Capability and Robotaxi\" | \"Advanced Driver-Assistance Systems and Robotaxi\" |\n\nThe clearest directional change is in regulatory credits (sharp decline, attributed to regulatory restriction and including a reversal) and in the investigations paragraph (from a generic agency list plus a take-private DOJ request to an explicit autonomy/Robotaxi topic list), while FSD deferred revenue grew with a proportionally smaller near-term recognition expectation in the 10-K comparison.",
+    "verified_citations": [
+      {
+        "quote": "Deferred revenue activity related to the access to our Supercharger network, internet connectivity, FSD features and over-the-air software updates on automotive sales with and without resale value guarantee consisted of the following (in millions):",
+        "tok_offset": 68284,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Deferred revenue on automotive sales with and without resale value guarantee— end of period",
+        "tok_offset": 68417,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Of the total deferred revenue on automotive sales with and without resale value guarantees as of December 31, 2021, we expect to recognize $962 million of revenue in the next 12 months.",
+        "tok_offset": 68536,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Revenue related to FSD features is recognized when functionality is delivered to the customer.",
+        "tok_offset": 48395,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Deferred revenue related to internet connectivity, access to our FSD (Supervised) features and their ongoing maintenance, free Supercharging programs and over-the-air software updates primarily on automotive sales consisted of the following (in millions):",
+        "tok_offset": 1572600,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Deferred revenue — beginning of period | $ | 3,599 | $ | 3,536",
+        "tok_offset": 1572673,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Revenue recognized | (956) | (1,188)",
+        "tok_offset": 1572721,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Deferred revenue — end of period | $ | 3,867 | $ | 3,599",
+        "tok_offset": 1572730,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Of the total deferred revenue balance as of December 31, 2025, we expect to recognize $904 million of revenue in the next 12 months.",
+        "tok_offset": 1572836,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Revenue related to FSD (Supervised) features is recognized when functionality is delivered to the customer and their ongoing maintenance is recognized over time.",
+        "tok_offset": 889046,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Deferred revenue related to internet connectivity, access to our Full Self-Driving (“FSD”) (Supervised) features and their ongoing maintenance, free Supercharging programs and over-the-air software updates primarily on automotive sales amounted to $4.08 billion and $3.87 billion as of September 30, 2026 and December 31, 2025, respectively.",
+        "tok_offset": 1826480,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Of the total deferred revenue balance as of September 30, 2026, we expect to recognize $1.00 billion of revenue in the next 12 months.",
+        "tok_offset": 1826665,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Revenue from the sale of automotive regulatory credits totaled $1.46 billion, $1.58 billion and $594 million for the years ended December 31, 2021, 2020 and 2019, respectively.",
+        "tok_offset": 68803,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Automotive regulatory credits revenue decreased $115 million, or 7%, in the year ended December 31, 2021 as compared to the year ended December 31, 2020, primarily due to changes in regulation which entitled us to additional credits in the prior year and changes in pricing in certain regions.",
+        "tok_offset": 52302,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Automotive regulatory credits | 1,993 | 2,763 | 1,790",
+        "tok_offset": 1557715,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Automotive regulatory credits revenue decreased $770 million, or 28%, in the year ended December 31, 2025 as compared to the year ended December 31, 2024.",
+        "tok_offset": 1558326,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "In 2025, governmental and regulatory actions, such as OBBBA, have restricted certain regulatory credit programs tied to our products.",
+        "tok_offset": 1558400,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Automotive regulatory credits | 113 | 417 | 639 | 1,451",
+        "tok_offset": 1823269,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Automotive regulatory credits revenue decreased $304 million, or 73%, in the three months ended September 30, 2026 as compared to the three months ended September 30, 2025.",
+        "tok_offset": 1849102,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "During the three and nine months ended September 30, 2026, we reversed $475 million of automotive regulatory credits revenue for contractual return of previously delivered credits.",
+        "tok_offset": 1827400,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "We receive requests for information from regulators and governmental authorities, such as the National Highway Traffic Safety Administration, the National Transportation Safety Board, the SEC, the Department of Justice (“DOJ”) and various state, federal, and international agencies. We routinely cooperate with such regulatory and governmental requests, including subpoenas, formal and informal requests and other investigations and inquiries.",
+        "tok_offset": 105735,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Separately, the DOJ had also asked us to voluntarily provide it with information about the above matter related to taking Tesla private and Model 3 production rates. We have not received any further requests from DOJ on these matters since we last provided information in May 2019.",
+        "tok_offset": 106031,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "There have not been any additional developments in these matters that we deem to be material, and to our knowledge no government agency in any ongoing investigation has concluded that any wrongdoing occurred.",
+        "tok_offset": 106101,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "a Standing General Order requiring reports regarding crashes involving vehicles equipped with advanced driver assistance systems",
+        "tok_offset": 383040,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "To our knowledge no government agency in any ongoing investigation has concluded that any wrongdoing occurred.",
+        "tok_offset": 466467,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "especially in light of NHTSA’s Standing General Order requiring reports regarding certain crashes involving vehicles with advanced driver assistance or autonomous driving systems.",
+        "tok_offset": 1533434,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "taking Tesla private and Model 3 production rates",
+        "tok_offset": 106059,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "advanced driver assistance or autonomous driving systems",
+        "tok_offset": 1533464,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "to our knowledge no government agency in any ongoing investigation has concluded that any wrongdoing occurred",
+        "tok_offset": 106126,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "the Company has recorded an immaterial accrual.",
+        "tok_offset": 1441695,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Autopilot and FSD Capability and Robotaxi",
+        "tok_offset": 1084042,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Advanced Driver-Assistance Systems and Robotaxi",
+        "tok_offset": 1842363,
+        "verified_in_raw": true
+      }
+    ]
+  }
+}

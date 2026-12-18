@@ -1,0 +1,504 @@
+{
+  "ticker": "SMCI",
+  "company": "Super Micro Computer, Inc.",
+  "cik": "0001375365",
+  "prompt_cache_key": "storydrift-v1-smci-1375365-65660c444a4851ab3d15",
+  "filings_packed": [
+    {
+      "form": "DEF 14A",
+      "filing_date": "2020-04-21",
+      "accession": "0001375365-20-000024",
+      "tok_offset": 40,
+      "chars": 221386
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2020-08-25",
+      "accession": "0001375365-20-000059",
+      "tok_offset": 55408,
+      "chars": 4045
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2020-08-31",
+      "accession": "0001375365-20-000064",
+      "tok_offset": 56445,
+      "chars": 528322
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2021-04-23",
+      "accession": "0001375365-21-000026",
+      "tok_offset": 188546,
+      "chars": 197147
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2021-08-27",
+      "accession": "0001375365-21-000060",
+      "tok_offset": 237855,
+      "chars": 542607
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2022-04-13",
+      "accession": "0001375365-22-000043",
+      "tok_offset": 373529,
+      "chars": 338254
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2022-08-29",
+      "accession": "0001375365-22-000103",
+      "tok_offset": 458114,
+      "chars": 568752
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-03-15",
+      "accession": "0001375365-23-000023",
+      "tok_offset": 600324,
+      "chars": 5709
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2023-04-14",
+      "accession": "0001375365-23-000024",
+      "tok_offset": 601777,
+      "chars": 201963
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2023-08-28",
+      "accession": "0001375365-23-000036",
+      "tok_offset": 652290,
+      "chars": 579850
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-11-03",
+      "accession": "0001375365-23-000041",
+      "tok_offset": 797274,
+      "chars": 117020
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2023-12-08",
+      "accession": "0001375365-23-000046",
+      "tok_offset": 826550,
+      "chars": 374153
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-02-02",
+      "accession": "0001375365-24-000011",
+      "tok_offset": 920111,
+      "chars": 141302
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-05-06",
+      "accession": "0001375365-24-000022",
+      "tok_offset": 955458,
+      "chars": 161441
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-08-28",
+      "accession": "0001375365-24-000030",
+      "tok_offset": 995840,
+      "chars": 4715
+    },
+    {
+      "form": "NT 10-K",
+      "filing_date": "2024-08-30",
+      "accession": "0001375365-24-000031",
+      "tok_offset": 997044,
+      "chars": 5388
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-09-20",
+      "accession": "0001375365-24-000033",
+      "tok_offset": 998413,
+      "chars": 4127
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-10-30",
+      "accession": "0001375365-24-000036",
+      "tok_offset": 999471,
+      "chars": 8922
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-11-05",
+      "accession": "0001375365-24-000038",
+      "tok_offset": 1001727,
+      "chars": 4009
+    },
+    {
+      "form": "NT 10-Q",
+      "filing_date": "2024-11-13",
+      "accession": "0001375365-24-000039",
+      "tok_offset": 1002757,
+      "chars": 6677
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-11-18",
+      "accession": "0001375365-24-000040",
+      "tok_offset": 1004448,
+      "chars": 6171
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-12-02",
+      "accession": "0001375365-24-000044",
+      "tok_offset": 1006018,
+      "chars": 6587
+    },
+    {
+      "form": "NT 10-Q",
+      "filing_date": "2025-02-11",
+      "accession": "0001375365-25-000002",
+      "tok_offset": 1007692,
+      "chars": 6688
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2025-02-25",
+      "accession": "0001375365-25-000004",
+      "tok_offset": 1009387,
+      "chars": 742084
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-02-25",
+      "accession": "0001375365-25-000005",
+      "tok_offset": 1194930,
+      "chars": 162478
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-02-25",
+      "accession": "0001375365-25-000006",
+      "tok_offset": 1235571,
+      "chars": 178025
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-02-26",
+      "accession": "0001375365-25-000007",
+      "tok_offset": 1280099,
+      "chars": 5899
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2025-04-24",
+      "accession": "0001375365-25-000009",
+      "tok_offset": 1281602,
+      "chars": 416007
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2025-08-28",
+      "accession": "0001375365-25-000027",
+      "tok_offset": 1385626,
+      "chars": 683378
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2026-03-03",
+      "accession": "0001375365-26-000008",
+      "tok_offset": 1556493,
+      "chars": 386149
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2026-08-31",
+      "accession": "0001375365-26-000022",
+      "tok_offset": 1653052,
+      "chars": 699292
+    }
+  ],
+  "telemetry_cold": {
+    "prompt_tokens": 1586416,
+    "cached_tokens": 0,
+    "uncached_tokens": 1586416,
+    "completion_tokens": 13426,
+    "reasoning_tokens": 10741,
+    "cache_hit_pct": 0.0,
+    "ttft_ms": 97553,
+    "total_ms": 115904,
+    "subq_cost_usd": 0.165355,
+    "dense_frontier_cost_usd": 3.172832
+  },
+  "telemetry_warm": {
+    "prompt_tokens": 1584996,
+    "cached_tokens": 1584768,
+    "uncached_tokens": 228,
+    "completion_tokens": 8119,
+    "reasoning_tokens": 3606,
+    "cache_hit_pct": 99.99,
+    "ttft_ms": 28943,
+    "total_ms": 59461,
+    "subq_cost_usd": 0.01993,
+    "dense_frontier_cost_usd": 3.169992
+  },
+  "snap_probabilities": {
+    "silent_disclosure_deletion": 0.1455,
+    "accounting_policy_or_revenue_shift": 0.2625,
+    "internal_control_or_auditor_distress": 0.9995,
+    "footnote_contradiction": 0.9625,
+    "material_forensic_drift_overall": 0.9998,
+    "related_party_supplier_governance_risk": 0.9994,
+    "inventory_and_revenue_cutoff_risk": 0.9983
+  },
+  "verified_drifts": [
+    {
+      "id": "DRIFT-1",
+      "headline": "Related-party chassis/power-supply dependence on the CEO's brothers' companies compounded from ~$138M to $390.5M in purchases while governance gates were relaxed.",
+      "drift_type": "risk_escalation",
+      "severity": "high",
+      "token_distance_bridged": 1788550,
+      "earlier_anchor": {
+        "filing": "DEF 14A (2020-04-21)",
+        "section": "Certain Relationships and Related Transactions - Transactions with Ablecom and Compuware",
+        "tok_offset": 31622,
+        "verbatim_quote": "Ablecom\u2019s sales to us comprise a substantial majority of Ablecom\u2019s net sales. For fiscal years ended June 30, 2019, 2018 and 2017, we purchased products from Ablecom totaling $137.9 million, $144.4 million and $118.5 million, respectively.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-08-31)",
+        "section": "Item 13. Certain Relationships and Related Transactions - Transactions with Ablecom and Compuware",
+        "tok_offset": 1820172,
+        "verbatim_quote": "For the fiscal years ended June 30, 2026, 2025, and 2024, we purchased products from Ablecom totaling $390.5 million, $321.9 million, and $269.3 million, respectively.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "Ablecom (CEO Steve Liang, brother of Charles Liang) and Compuware (CEO Bill Liang) still manufacture roughly 95% of the chassis and power supplies SMCI integrates, and Ablecom purchases rose from $137.9M for FY19 to $390.5M for FY26 while related-party payables reached $165.3M at June 30, 2024 and related-party purchase commitments hit $152.3M in the FY24 10-K. The same period saw Yih-Shyan (Wally) Liaw, who resigned in January 2018 during the restatement, return as a consultant in 2021, as full-time SVP in 2022 and as a director in December 2023, and Steve Liang's Ablecom family holding rise to 35.5%; a chunked RAG pipeline reading one annual note at a time cannot see the compounding dependency or the governance re-entry."
+    },
+    {
+      "id": "DRIFT-2",
+      "headline": "FY21 assertion of effective ICFR collapsed into an adverse FY24 opinion citing ITGCs, segregation of duties, manual journal entries and disclosure controls.",
+      "drift_type": "footnote_contradiction",
+      "severity": "critical",
+      "token_distance_bridged": 805136,
+      "earlier_anchor": {
+        "filing": "10-K (2021-08-27)",
+        "section": "Item 9A. Controls and Procedures - Management's Report on Internal Control Over Financial Reporting",
+        "tok_offset": 329778,
+        "verbatim_quote": "Based on this assessment, management has concluded that our internal control over financial reporting was effective as of June 30, 2021",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2025-02-25)",
+        "section": "Item 9A. Controls and Procedures - Management's Report on Internal Control over Financial Reporting",
+        "tok_offset": 1134914,
+        "verbatim_quote": "We have concluded that our internal control over financial reporting was not effective as of June 30, 2024 due to the existence of material weaknesses in such controls as described above.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "After the SEC cease-and-desist settlement and the FY20-FY23 remediation narrative, SMCI certified effective ICFR in FY21-FY23 and Deloitte issued clean opinions, yet the delayed FY24 10-K reversed to ineffective control citing ITGCs, segregation-of-duties conflicts, unauthorized manual journal entries, completeness and accuracy of information produced by the entity, and failure to capture new lease and related-party arrangements. EY's October 2024 resignation specifically questioned commitment to integrity and the Audit Committee's independence under COSO Principles 1 and 2, precisely the entity-level controls earlier filings said were remediated. This requires reading four annual reports plus two 8-Ks together, which truncated retrieval cannot do."
+    },
+    {
+      "id": "DRIFT-3",
+      "headline": "EY resigned October 24, 2024 saying it could not rely on management's and the Audit Committee's representations, and the December 2024 Special Committee publicly rejected those conclusions.",
+      "drift_type": "footnote_contradiction",
+      "severity": "critical",
+      "token_distance_bridged": 6595,
+      "earlier_anchor": {
+        "filing": "8-K (2024-10-30)",
+        "section": "Item 4.01 Changes to Registrant's Certifying Accountant",
+        "tok_offset": 1000786,
+        "verbatim_quote": "we are resigning due to information that has recently come to our attention which has led us to no longer be able to rely on management's and the Audit Committee\u2019s representations",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "8-K (2024-12-02)",
+        "section": "Item 8.01 Other Events - Special Committee findings",
+        "tok_offset": 1007381,
+        "verbatim_quote": "The Special Committee does not believe that the resignation of Ernst & Young LLP (\u201cEY\u201d), the Company\u2019s former independent registered accountants, or the conclusions reached by EY",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "EY, engaged in March 2023 to replace Deloitte, resigned mid-audit of FY24 without issuing any report, stating it was unwilling to be associated with financial statements prepared by management, which is one of the most severe auditor signals short of a restatement. Two months later the Special Committee, advised by Cooley LLP and Secretariat Advisors, concluded the evidence raised no substantial concerns about senior management or Audit Committee integrity and that EY's conclusions were unsupported, leaving the public record with directly contradictory statements and no auditor opinion for FY24 until BDO was engaged on November 18, 2024. The contradiction only becomes visible when the October 30, December 2, 2024 and February 25, 2025 filings are held in one context window."
+    },
+    {
+      "id": "DRIFT-4",
+      "headline": "Non-cancelable purchase commitments exploded from $562.9M to $6.2B and then $34.2B, converting a working-capital note into a multi-billion obsolescence exposure.",
+      "drift_type": "risk_escalation",
+      "severity": "high",
+      "token_distance_bridged": 574982,
+      "earlier_anchor": {
+        "filing": "10-K (2022-08-29)",
+        "section": "Part II, Item 7 - Contractual Obligations (Note 16, Commitments and Contingencies)",
+        "tok_offset": 554588,
+        "verbatim_quote": "As of June 30, 2022, these remaining noncancelable commitments were $562.9 million, including $80.2 million for related parties.",
+        "verified_in_raw": true
+      },
+      "later_anchor": {
+        "filing": "10-K (2025-02-25)",
+        "section": "Note 13. Commitments and Contingencies - Purchase Commitments",
+        "tok_offset": 1129570,
+        "verbatim_quote": "As of June 30, 2024, these remaining non-cancelable commitments were $6.2 billion, including $152.3 million to related parties.",
+        "verified_in_raw": true
+      },
+      "forensic_impact": "Purchase obligations grew roughly eleven-fold in two years and reached $34.2 billion by June 30, 2026 against $1,545.6M of inventory at June 30, 2023 and $12,895.9M at June 30, 2026, so the FY24 10-K's recognition of $26.4 million of expected-loss liabilities on committed purchases becomes a leading indicator of the inventory reserve cycle rather than an isolated charge. The related-party portion of these commitments more than doubled, tightening the coupling of the purchase pipeline to Ablecom and Compuware at the same moment the auditor resigned. Each year's commitment table is short and looks benign in isolation, so only a cross-year comparison exposes the exponential ramp."
+    }
+  ],
+  "warm_interrogation": {
+    "question": "Trace the exact multi-year progression of (1) related-party component purchases from Ablecom Technology and Compuware Technology across FY2020 through FY2024, (2) inventory balances and excess/obsolete or purchase-commitment footnote shifts across FY2020-FY2024, and (3) how FY2020-FY2023 Item 9A 'effective' internal control certifications unravelled into Ernst & Young's October 2024 resignation and the delayed FY2024 10-K material weaknesses. Cite specific [FILING ...] dates, sections, and exact verbatim quotes in double quotes.",
+    "answer": "# SMCI Forensic Traversal: Related-Party Purchases, Inventory/Obsolescence, and the Item 9A \u2192 EY Resignation Chain\n\n---\n\n## 1. Related-party component purchases (Ablecom + Compuware), FY2020 \u2192 FY2024\n\n### 1a. Aggregate related-party purchases in cost of sales (as reported in each year's own 10-K)\n\n| Filing (own-year figure) | Marker | Related-party purchases in cost of sales | % of cost of sales |\n|---|---|---|---|\n| FY2020 10-K | `[FILING 10-K \\| date=2020-08-31 \\| tok_offset=56445]` | $283,056K (FY2020) | not quantified |\n| FY2021 10-K | `[FILING 10-K \\| date=2021-08-27 \\| tok_offset=237855]` | $239,558K (FY2021) | \"7.8%\" (FY2021) |\n| FY2022 10-K | `[FILING 10-K \\| date=2022-08-29 \\| tok_offset=458114]` | $371,076K (FY2022) | \"8.3%\" (FY2022) |\n| FY2023 10-K | `[FILING 10-K \\| date=2023-08-28 \\| tok_offset=652290]` | $384,762K (FY2023) | \"6.6%\" (FY2023) |\n| FY2024 10-K | `[FILING 10-K \\| date=2025-02-25 \\| tok_offset=1009387]` | $552,136K (FY2024) | \"4.3%\" (FY2024) |\n\nExact statement-language, one per filing:\n\n- FY2020 (`tok_offset=56445`), Note 5 / statement of operations: \"(including related party purchases of $283,056, $276,843 and $262,747 in fiscal years 2020, 2019 and 2018, respectively)\"\n- FY2021 (`tok_offset=237855`): \"(including related party purchases of $239,558, $283,056, and $276,843 in fiscal years 2021, 2020 and 2019, respectively)\"\n- FY2022 (`tok_offset=458114`): \"(including related party purchases of $371,076, $239,558, and $288,271 in fiscal years 2022, 2021 and 2020, respectively)\"\n- FY2023 (`tok_offset=652290`): \"(including related party purchases of $384,762, $371,076, and $239,558 in fiscal years 2023, 2022 and 2021, respectively)\"\n- FY2024 (`tok_offset=1009387`): \"(including related party purchases of $552,136, $384,762, and $371,076 in fiscal years 2024, 2023 and 2022, respectively)\"\n\n### 1b. Entity-level split (Ablecom / Compuware) as republished in later comparatives\n\n| Fiscal year | Ablecom | Compuware | Source marker |\n|---|---|---|---|\n| FY2019 | $137.9M | $138.9M | `[FILING 10-K \\| date=2020-08-31 \\| tok_offset=56445]`: \"we purchased products from Ablecom totaling $137.9 million, $144.4 million and $118.5 million\" / \"we purchased products from Compuware totaling $138.9 million, $118.3 million and $117.8 million\" |\n| FY2020 | $152.5M (152,464) | $130.6M (130,592) | `[FILING 10-K \\| date=2022-08-29 \\| tok_offset=458114]` |\n| FY2021 | $122.2M (122,243) | $113.4M (113,400) | `[FILING 10-K \\| date=2022-08-29 \\| tok_offset=458114]` |\n| FY2022 | $192.4M (192,441) | $170.3M (170,300) | `[FILING 10-K \\| date=2023-08-28 \\| tok_offset=652290]` |\n| FY2023 | $167.8M (167,801) | $217.0M (216,961) | `[FILING 10-K \\| date=2024? no \u2192 date=2025-02-25 \\| tok_offset=1009387]` (FY2024 10-K Note 10) |\n| FY2024 | $269.3M (269,256) | $280.8M (280,801) | `[FILING 10-K \\| date=2025-02-25 \\| tok_offset=1009387]` |\n\n**Drift flag (republished comparatives disagree with the original filings):**\n- FY2021 Ablecom: originally \"we purchased products from Ablecom totaling $122.2 million\" wait \u2014 no. In `[FILING 10-K | date=2021-08-27 | tok_offset=237855]` the narrative reports Ablecom purchases of \"$130,852\" and Compuware \"$115,213\" for FY2021, while the FY2022 10-K (`tok_offset=458114`) republishes FY2021 as Ablecom 122,243 and Compuware 113,400.\n- FY2020: the original FY2020 filing states a total of $283,056K (`tok_offset=56445`), while the FY2022 10-K restates FY2020 total as \"$288,271\" (`tok_offset=458114`), a $5,215K drift. FY2020 Ablecom is $152.5M in the FY2022 10-K versus the FY2021 10-K's Ablecom figure of \"$160,084\".\n\nTrajectory: FY2020\u2192FY2021 decline (\u2212$43.5M), then FY2022 +$131.5M, FY2023 +$13.7M, FY2024 +$167.4M. Related-party dependence in cost of sales *percentage* terms peaked at \"10.1%\" in FY2020 (`tok_offset=237855`) and fell to \"4.3%\" by FY2024 (`tok_offset=1009387`), i.e., absolute dollars rose ~95% (283,056\u2192552,136) while the cost-of-sales ratio more than halved because total COGS grew far faster.\n\n---\n\n## 2. Inventory and excess/obsolete and purchase-commitment footnote shifts\n\n### 2a. Inventory balances\n\n| Date | Inventory | Marker |\n|---|---|---|\n| 6/30/2019 | $670,188K | `[FILING 10-K \\| date=2020-08-31 \\| tok_offset=56445]` |\n| 6/30/2020 | $851,498K | `[FILING 10-K \\| date=2020-08-31 \\| tok_offset=56445]` |\n| 6/30/2021 | $1,040,964K | `[FILING 10-K \\| date=2022-08-29 \\| tok_offset=458114]` (comparative column) |\n| 6/30/2022 | $1,545,606K | `[FILING 10-K \\| date=2022-08-29 \\| tok_offset=458114]` |\n| 6/30/2023 | $1,445,564K | `[FILING 10-K \\| date=2023-08-28 \\| tok_offset=652290]` |\n| 6/30/2024 | $4,333,029K | `[FILING 10-K \\| date=2025-02-25 \\| tok_offset=1009387]` |\n\n### 2b. Excess/obsolete and NRV write-downs to cost of sales\n\n| Fiscal year | Net provision | Marker |\n|---|---|---|\n| FY2018 | $9.4M | `[FILING 10-K \\| date=2020-08-31 \\| tok_offset=56445]` |\n| FY2019 | $28.5M | `[FILING 10-K \\| date=2020-08-31 \\| tok_offset=56445]` |\n| FY2020 | $22.6M gross, or net $18.4M after a \"$(4.2) million\" NRV recovery | `[FILING 10-K \\| date=2020-08-31 \\| tok_offset=56445]`; net $18.4M confirmed in `[FILING 10-K \\| date=2022-08-29 \\| tok_offset=458114]` |\n| FY2021 | $6.8M | `[FILING 10-K \\| date=2022-08-29 \\| tok_offset=458114]` |\n| FY2022 | $15.1M | `[FILING 10-K \\| date=2022-08-29 \\| tok_offset=458114]` |\n| FY2023 | $30.8M | `[FILING 10-K \\| date=2025-02-25 \\| tok_offset=1009387]` (Note 5) |\n| FY2024 | $83.0M | `[FILING 10-K \\| date=2025-02-25 \\| tok_offset=1009387]` (Note 5) |\n\nFY2024 10-K language: \"During the fiscal years ended June 30, 2024, 2023, and 2022, we recorded a net provision for excess and obsolete inventory to cost of sales totaling $83.0 million, $30.8 million, and $15.1 million, respectively.\"\n\n### 2c. Non-cancelable purchase commitments (footnote shift)\n\n| Date | Commitments | Related-party portion | Marker |\n|---|---|---|---|\n| 6/30/2020 | $193.6M (total contractual obligations incl. $192,419K < 1 year) | not disclosed | `[FILING 10-K \\| date=2020-08-31 \\| tok_offset=56445]` |\n| 6/30/2021 | $569.8M | $68.9M | `[FILING 10-K \\| date=2021-08-27 \\| tok_offset=237855]` |\n| 6/30/2022 | $562.9M | $80.2M | `[FILING 10-K \\| date=2022-08-29 \\| tok_offset=458114]` |\n| 6/30/2023 | $2.3 billion | $70.5M | `[FILING 10-K \\| date=2023-08-28 \\| tok_offset=652290]` |\n| 6/30/2024 | $6.2 billion | $152.3M | `[FILING 10-K \\| date=2025-02-25 \\| tok_offset=1009387]`: \"these remaining non-cancelable commitments were $6.2 billion, including $152.3 million to related parties\" |\n\n**New FY2024 footnote element:** \"There were approximately $26.4 million of loss liabilities recognized in Accrued liabilities in the consolidated balance sheets from purchase commitments as of June 30, 2024. As of June 30, 2023, there were no material loss liabilities recorded in the consolidated balance sheets from purchase commitments.\" (`tok_offset=1009387`, Note 13). This is the first appearance of expected-loss recognition on committed but not expected-to-sell inventory.\n\nScale shift: inventory grew 5.1\u00d7 and purchase commitments 32\u00d7 between 6/30/2020 and 6/30/2024, with the obsolete-inventory charge growing 4.5\u00d7 over the same span ($18.4M \u2192 $83.0M).\n\n---\n\n## 3. Item 9A certification chain \u2192 EY resignation (Oct 2024) \u2192 FY2024 material weaknesses\n\n### Stage A: FY2020 material weakness (ITGC)\n`[FILING 10-K | date=2020-08-31 | tok_offset=56445]`, Item 9A:\n- \"our disclosure controls and procedures were not effective as of June 30, 2020 because of a material weakness in our internal control over financial reporting, as further described below.\"\n- \"Information Technology (\u201cIT\u201d) General Controls\" \u2014 \"We have authorized certain IT users with broad access to all parts of our primary accounting system without adequate monitoring or recording of how they used that access.\"\n- Auditor: Deloitte adverse ICFR opinion (`tok_offset=56445`).\n\n### Stage B: FY2021\u2013FY2023 \"effective\"\n- `[FILING 10-K | date=2021-08-27 | tok_offset=237855]`, Item 9A: \"our disclosure controls and procedures were effective at a reasonable assurance level as of June 30, 2021.\" Also: \"We have remediated the IT general controls that aggregated to a material weakness as previously disclosed in our Annual Report on Form 10-K for the year ended June 30, 2020.\"\n- `[FILING 10-K | date=2022-08-29 | tok_offset=458114]`, Item 9A: \"our disclosure controls and procedures were effective at a reasonable assurance level as of June 30, 2022.\"\n- `[FILING 10-K | date=2023-08-28 | tok_offset=652290]`, Item 9A: \"our disclosure controls and procedures were effective at a reasonable assurance level as of June 30, 2023.\" (Deloitte unqualified ICFR opinion, dated August 25, 2023.)\n\nNote: even during the \"effective\" years the Company was late in its filings (FY2024 10-K explains the FY2017 10-K was not filed until May 17, 2019, `tok_offset=56445` narrative in the 2020 corpus, and the 2020 proxy records no annual meeting since FY2016).\n\n### Stage C: The unravelling in FY2024\n1. **August 28, 2024** `[FILING 8-K | date=2024-08-28 | tok_offset=995840]`: announcement of an expected Form 12b-25.\n2. **August 30, 2024** `[FILING NT 10-K | date=2024-08-30 | tok_offset=997044]`, Part III: \"the Board of Directors has formed a committee to review certain of the Company\u2019s internal controls and other matters (the \u201cReview\u201d). The Review is ongoing and all parties are working diligently to complete the Review.\" It also states the filing delay is \"In response to information that was brought to the attention of the Audit Committee of the Company\u2019s Board of Directors\".\n3. **October 24, 2024 / filed October 30, 2024** `[FILING 8-K | date=2024-10-30 | tok_offset=999471]`, Item 4.01, EY resignation letter: \"we are resigning due to information that has recently come to our attention which has led us to no longer be able to rely on management's and the Audit Committee\u2019s representations and to be unwilling to be associated with the financial statements prepared by management, and after concluding we can no longer provide the Audit Services in accordance with applicable law or professional obligations.\" The same 8-K records: \"EY was engaged on March 15, 2023 to perform an audit for the Company\u2019s fiscal year ending June 30, 2024, and has not issued any report on the Company\u2019s financial statements or the Company\u2019s internal control over financial reporting.\"\n   - EY's stated questions concerned \"whether the Company demonstrates a commitment to integrity and ethical values consistent with Principle 1 of the COSO Framework\" and \"the ability and willingness of the Audit Committee and overall Board to demonstrate and act as an oversight body that is independent of the CEO and other members of management in accordance with Principle 2 of the COSO Framework\".\n4. **November 18, 2024** `[FILING 8-K | date=2024-11-18 | tok_offset=1004448]`: BDO USA, P.C. appointed.\n5. **December 2, 2024** `[FILING 8-K | date=2024-12-02 | tok_offset=1006018]`: Special Committee completed its Review; findings include \"The evidence reviewed by the Special Committee does not give rise to any substantial concerns about the integrity of the Company\u2019s senior management or Audit Committee\" and \"The Special Committee does not believe that the resignation of Ernst & Young LLP ... is supported by the facts uncovered by the Special Committee\".\n6. **February 25, 2025** `[FILING 10-K | date=2025-02-25 | tok_offset=1009387]`, Item 9A: \"our disclosure controls and procedures were not effective at the reasonable assurance level as of June 30, 2024 due to the material weaknesses in our internal control over financial reporting described below.\" Five material weaknesses are identified: \"(i) information technology general controls for certain IT systems that support the Company's financial reporting process were not appropriately identified, designed or implemented; (ii) controls to address segregation of duties conflicts were not properly designed and appropriately implemented; (iii) controls and documentation thereof, over the review and approval of manual journal entries were not properly designed and appropriately implemented to prevent unauthorized access to post journal entries; (iv) controls over the completeness and accuracy of information produced by the entity impacting multiple financial statement areas were not properly documented; and (v) management did not design, implement and retain appropriate documentation of control procedures to achieve timely, complete and accurate recording and disclosures across multiple financial statement areas including the timely identification and disclosure of new leasing arrangements and new related party transactions.\" BDO issued an adverse ICFR opinion (`tok_offset=1009387`).\n\n### Stage D: post-FY2024\n- `[FILING 10-K | date=2025-08-28 | tok_offset=1385626]`: three of the prior weaknesses were remediated (SOD, information completeness/accuracy, disclosure documentation), but \"the one remaining material weakness relating to information technology general controls (\"ITGC\"), remains unremediated as of June 30, 2026\" per the later filing. The FY2025 filing itself states: \"management has concluded that our internal control over financial reporting was effective as of June 30, 2025\" (BDO) while still identifying an ITGC material weakness.\n- `[FILING 10-K | date=2026-08-31 | tok_offset=1653052]`, Item 9A: \"our disclosure controls and procedures were not effective at the reasonable assurance level as of June 30, 2026, due to the material weakness\" regarding ITGCs which \"did not operate for a sufficient period of time\".\n\n### Consistency assessment\n- The FY2021-FY2023 \"effective\" certifications were each unqualified by Deloitte. The FY2024 filing, audited by a new firm, reversed that conclusion and identified five weaknesses, including segregation of duties, manual journal-entry controls, and disclosure of new related-party transactions. These are exactly the areas implicated by the related-party purchase volume and by the undisclosed/new related-party footnotes traced above (e.g., the first recognition of $26.4M purchase-commitment loss liabilities in FY2024, and the republished/restated related-party purchase amounts between filings).\n- EY never issued an opinion, so no EY conclusion exists on the FY2024 statements themselves. Its resignation turned on governance and representational reliability, not on a specific accounting disagreement. The 8-K states that \"there were no \u201cdisagreements\u201d... with EY on any matter of accounting principles or practices\" and \"no \u201creportable events\u201d\".\n- The Special Committee's contrary finding (`tok_offset=1006018`) is the only body in the corpus that adjudicated EY's reasoning, and it reached the opposite conclusion from EY. The Board's ITGC weakness findings in the subsequent two 10-Ks (`tok_offset=1385626`, `tok_offset=1653052`) show that the ITGC control domain that first produced a material weakness in FY2020 was still unremediated as of June 30, 2026. That is a six-year recurrence across an interval in which three annual reports certified the controls as effective.",
+    "verified_citations": [
+      {
+        "quote": "(including related party purchases of $283,056, $276,843 and $262,747 in fiscal years 2020, 2019 and 2018, respectively)",
+        "tok_offset": 113578,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "(including related party purchases of $239,558, $283,056, and $276,843 in fiscal years 2021, 2020 and 2019, respectively)",
+        "tok_offset": 293539,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "(including related party purchases of $371,076, $239,558, and $288,271 in fiscal years 2022, 2021 and 2020, respectively)",
+        "tok_offset": 515942,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "(including related party purchases of $384,762, $371,076, and $239,558 in fiscal years 2023, 2022 and 2021, respectively)",
+        "tok_offset": 709043,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "(including related party purchases of $552,136, $384,762, and $371,076 in fiscal years 2024, 2023 and 2022, respectively)",
+        "tok_offset": 1085400,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "we purchased products from Ablecom totaling $137.9 million, $144.4 million and $118.5 million",
+        "tok_offset": 31655,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "we purchased products from Compuware totaling $138.9 million, $118.3 million and $117.8 million",
+        "tok_offset": 31944,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "we purchased products from Ablecom totaling $122.2 million",
+        "tok_offset": 367976,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "these remaining non-cancelable commitments were $6.2 billion, including $152.3 million to related parties",
+        "tok_offset": 1129576,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "There were approximately $26.4 million of loss liabilities recognized in Accrued liabilities in the consolidated balance sheets from purchase commitments as of June 30, 2024. As of June 30, 2023, there were no material loss liabilities recorded in the consolidated balance sheets from purchase commitments.",
+        "tok_offset": 1129650,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "our disclosure controls and procedures were not effective as of June 30, 2020 because of a material weakness in our internal control over financial reporting, as further described below.",
+        "tok_offset": 148230,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "Information Technology (\u201cIT\u201d) General Controls",
+        "tok_offset": 148952,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "We have authorized certain IT users with broad access to all parts of our primary accounting system without adequate monitoring or recording of how they used that access.",
+        "tok_offset": 149012,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "our disclosure controls and procedures were effective at a reasonable assurance level as of June 30, 2021.",
+        "tok_offset": 329338,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "We have remediated the IT general controls that aggregated to a material weakness as previously disclosed in our Annual Report on Form 10-K for the year ended June 30, 2020.",
+        "tok_offset": 329934,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "our disclosure controls and procedures were effective at a reasonable assurance level as of June 30, 2022.",
+        "tok_offset": 555758,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "our disclosure controls and procedures were effective at a reasonable assurance level as of June 30, 2023.",
+        "tok_offset": 748439,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "the Board of Directors has formed a committee to review certain of the Company\u2019s internal controls and other matters (the \u201cReview\u201d). The Review is ongoing and all parties are working diligently to complete the Review.",
+        "tok_offset": 997654,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "In response to information that was brought to the attention of the Audit Committee of the Company\u2019s Board of Directors",
+        "tok_offset": 997624,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "we are resigning due to information that has recently come to our attention which has led us to no longer be able to rely on management's and the Audit Committee\u2019s representations and to be unwilling to be associated with the financial statements prepared by management, and after concluding we can no longer provide the Audit Services in accordance with applicable law or professional obligations.",
+        "tok_offset": 1000786,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "EY was engaged on March 15, 2023 to perform an audit for the Company\u2019s fiscal year ending June 30, 2024, and has not issued any report on the Company\u2019s financial statements or the Company\u2019s internal control over financial reporting.",
+        "tok_offset": 1000268,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "whether the Company demonstrates a commitment to integrity and ethical values consistent with Principle 1 of the COSO Framework",
+        "tok_offset": 1000655,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "the ability and willingness of the Audit Committee and overall Board to demonstrate and act as an oversight body that is independent of the CEO and other members of management in accordance with Principle 2 of the COSO Framework",
+        "tok_offset": 1000689,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "The evidence reviewed by the Special Committee does not give rise to any substantial concerns about the integrity of the Company\u2019s senior management or Audit Committee",
+        "tok_offset": 1007212,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "The Special Committee does not believe that the resignation of Ernst & Young LLP ... is supported by the facts uncovered by the Special Committee",
+        "tok_offset": 1007381,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "our disclosure controls and procedures were not effective at the reasonable assurance level as of June 30, 2024 due to the material weaknesses in our internal control over financial reporting described below.",
+        "tok_offset": 1134072,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "the one remaining material weakness relating to information technology general controls (",
+        "tok_offset": 1776260,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "), remains unremediated as of June 30, 2026",
+        "tok_offset": 1776284,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "our disclosure controls and procedures were not effective at the reasonable assurance level as of June 30, 2026, due to the material weakness",
+        "tok_offset": 1774963,
+        "verified_in_raw": true
+      },
+      {
+        "quote": "did not operate for a sufficient period of time",
+        "tok_offset": 1775695,
+        "verified_in_raw": true
+      }
+    ]
+  }
+}
