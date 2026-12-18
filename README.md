@@ -33,6 +33,9 @@ In [`data/rag_vs_savant_benchmark.json`](data/rag_vs_savant_benchmark.json):
 pip install -r requirements.txt
 export SUBQ_API_KEY="your_subq_api_key"
 
+# Verify Top-4 multi-year SEC SHA-256 receipts (SMCI, Boeing, NVIDIA, AMD) + live EDGAR check in 1 command
+python scripts/verify_top3_sec_live.py --fetch-live
+
 # Launch Bloomberg-style 5-Year SEC Redline Terminal on http://127.0.0.1:8820
 python -m storydrift serve --port 8820
 
