@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "storydrift"
+version = "0.2.0"
+description = "5-Year SEC 10-K & footnote redline forensics terminal on SubQ Savant 1.4 (4.19M ctx) + Snap 1.3 (/v1/systemone)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["httpx>=0.27.0"]
+
+[project.scripts]
+storydrift = "storydrift.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["storydrift*"]
+
+[tool.setuptools.package-data]
+storydrift = ["static/*"]

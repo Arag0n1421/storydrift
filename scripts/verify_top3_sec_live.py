@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import sys
 import urllib.request
 from pathlib import Path
@@ -20,7 +21,7 @@ sys.path.insert(0, str(REPO_ROOT))
 from storydrift.edgar import strip_html_ixbrl, verify_quote  # noqa: E402
 
 DATA_DIR = REPO_ROOT / "data"
-EDGAR_CACHE = Path("/Volumes/ExternalSSD/Projects/_edgar_cache")
+EDGAR_CACHE = Path(os.environ["STORYDRIFT_EDGAR_CACHE"]) if os.environ.get("STORYDRIFT_EDGAR_CACHE") else (REPO_ROOT.parent / "_edgar_cache")
 FEATURED_TICKERS = ["SMCI", "BA", "NVDA", "AMD"]
 
 
