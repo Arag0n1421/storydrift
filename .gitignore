@@ -12,6 +12,7 @@ venv/
 env/
 .env
 .env.*
+!.env.example
 
 # Build / packaging
 build/
