@@ -1,0 +1,784 @@
+{
+  "ticker": "AAPL",
+  "company": "Apple Inc.",
+  "cik": "0000320193",
+  "prompt_cache_key": "storydrift-v1-aapl-320193-adc1e009af8a21a2bf80",
+  "focus_lens": "EU DMA / App Store antitrust risk escalations, Greater China & manufacturing concentration shifts, Services/licensing risk factors, tax footnotes across 5+ years",
+  "filings_packed": [
+    {
+      "form": "10-K",
+      "filing_date": "2020-10-30",
+      "accession": "0000320193-20-000096",
+      "tok_offset": 36,
+      "chars": 248033
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-01-05",
+      "accession": "0001193125-21-001982",
+      "tok_offset": 62065,
+      "chars": 4309
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2021-01-05",
+      "accession": "0001193125-21-001987",
+      "tok_offset": 63166,
+      "chars": 190980
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-01-27",
+      "accession": "0000320193-21-000009",
+      "tok_offset": 110933,
+      "chars": 22962
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2021-01-28",
+      "accession": "0000320193-21-000010",
+      "tok_offset": 116700,
+      "chars": 102076
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-02-08",
+      "accession": "0001193125-21-032394",
+      "tok_offset": 142240,
+      "chars": 221452
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-02-24",
+      "accession": "0001193125-21-054710",
+      "tok_offset": 197629,
+      "chars": 4758
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-04-28",
+      "accession": "0000320193-21-000055",
+      "tok_offset": 198843,
+      "chars": 23954
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2021-04-29",
+      "accession": "0000320193-21-000056",
+      "tok_offset": 204857,
+      "chars": 108737
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-07-27",
+      "accession": "0000320193-21-000063",
+      "tok_offset": 232063,
+      "chars": 22973
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2021-07-28",
+      "accession": "0000320193-21-000065",
+      "tok_offset": 237832,
+      "chars": 112288
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-08-05",
+      "accession": "0001193125-21-237787",
+      "tok_offset": 265925,
+      "chars": 178373
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-10-28",
+      "accession": "0000320193-21-000104",
+      "tok_offset": 310544,
+      "chars": 23676
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2021-10-29",
+      "accession": "0000320193-21-000105",
+      "tok_offset": 316489,
+      "chars": 226840
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2021-11-12",
+      "accession": "0001193125-21-328151",
+      "tok_offset": 373221,
+      "chars": 113775
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2022-01-06",
+      "accession": "0001193125-22-003583",
+      "tok_offset": 401691,
+      "chars": 366417
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-01-27",
+      "accession": "0000320193-22-000006",
+      "tok_offset": 493318,
+      "chars": 22568
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-01-28",
+      "accession": "0000320193-22-000007",
+      "tok_offset": 498986,
+      "chars": 60185
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-03-04",
+      "accession": "0001193125-22-066169",
+      "tok_offset": 514053,
+      "chars": 8709
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-04-28",
+      "accession": "0000320193-22-000058",
+      "tok_offset": 516258,
+      "chars": 23534
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-04-29",
+      "accession": "0000320193-22-000059",
+      "tok_offset": 522167,
+      "chars": 65998
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-07-28",
+      "accession": "0000320193-22-000069",
+      "tok_offset": 538688,
+      "chars": 20108
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2022-07-29",
+      "accession": "0000320193-22-000070",
+      "tok_offset": 543741,
+      "chars": 64159
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-08-08",
+      "accession": "0001193125-22-214914",
+      "tok_offset": 559802,
+      "chars": 179673
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-08-19",
+      "accession": "0001193125-22-225365",
+      "tok_offset": 604746,
+      "chars": 8318
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-10-27",
+      "accession": "0000320193-22-000107",
+      "tok_offset": 606852,
+      "chars": 20699
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2022-10-28",
+      "accession": "0000320193-22-000108",
+      "tok_offset": 612053,
+      "chars": 219254
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2022-11-07",
+      "accession": "0001193125-22-278435",
+      "tok_offset": 666888,
+      "chars": 12543
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2023-01-12",
+      "accession": "0001308179-23-000019",
+      "tok_offset": 670049,
+      "chars": 300543
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-02-02",
+      "accession": "0000320193-23-000005",
+      "tok_offset": 745207,
+      "chars": 19146
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-02-03",
+      "accession": "0000320193-23-000006",
+      "tok_offset": 750020,
+      "chars": 59408
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-03-10",
+      "accession": "0001140361-23-011192",
+      "tok_offset": 764893,
+      "chars": 5795
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-05-04",
+      "accession": "0000320193-23-000063",
+      "tok_offset": 766366,
+      "chars": 19996
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-05-05",
+      "accession": "0000320193-23-000064",
+      "tok_offset": 771391,
+      "chars": 62734
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-05-10",
+      "accession": "0001140361-23-023909",
+      "tok_offset": 787096,
+      "chars": 201172
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-08-03",
+      "accession": "0000320193-23-000075",
+      "tok_offset": 837415,
+      "chars": 19766
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2023-08-04",
+      "accession": "0000320193-23-000077",
+      "tok_offset": 842382,
+      "chars": 63133
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2023-11-02",
+      "accession": "0000320193-23-000104",
+      "tok_offset": 858187,
+      "chars": 19912
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2023-11-03",
+      "accession": "0000320193-23-000106",
+      "tok_offset": 863191,
+      "chars": 204624
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2024-01-11",
+      "accession": "0001308179-24-000010",
+      "tok_offset": 914368,
+      "chars": 303001
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-02-01",
+      "accession": "0000320193-24-000005",
+      "tok_offset": 990141,
+      "chars": 19308
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-02-02",
+      "accession": "0000320193-24-000006",
+      "tok_offset": 994993,
+      "chars": 58342
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-02-28",
+      "accession": "0001140361-24-010155",
+      "tok_offset": 1009600,
+      "chars": 5240
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-05-02",
+      "accession": "0000320193-24-000067",
+      "tok_offset": 1010935,
+      "chars": 20094
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-05-03",
+      "accession": "0000320193-24-000069",
+      "tok_offset": 1015985,
+      "chars": 61455
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-05-03",
+      "accession": "0001140361-24-024352",
+      "tok_offset": 1031370,
+      "chars": 205850
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-08-01",
+      "accession": "0000320193-24-000080",
+      "tok_offset": 1082859,
+      "chars": 19974
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2024-08-02",
+      "accession": "0000320193-24-000081",
+      "tok_offset": 1087878,
+      "chars": 60482
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-08-23",
+      "accession": "0001140361-24-038403",
+      "tok_offset": 1103020,
+      "chars": 155142
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-08-26",
+      "accession": "0001140361-24-038601",
+      "tok_offset": 1141832,
+      "chars": 3468
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-09-10",
+      "accession": "0001140361-24-040659",
+      "tok_offset": 1142724,
+      "chars": 11361
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2024-10-31",
+      "accession": "0000320193-24-000120",
+      "tok_offset": 1145589,
+      "chars": 23114
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2024-11-01",
+      "accession": "0000320193-24-000123",
+      "tok_offset": 1151393,
+      "chars": 208238
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-01-03",
+      "accession": "0001140361-25-000228",
+      "tok_offset": 1203474,
+      "chars": 5102
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2025-01-10",
+      "accession": "0001308179-25-000008",
+      "tok_offset": 1204775,
+      "chars": 283015
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-01-30",
+      "accession": "0000320193-25-000007",
+      "tok_offset": 1275551,
+      "chars": 19166
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-01-31",
+      "accession": "0000320193-25-000008",
+      "tok_offset": 1280368,
+      "chars": 64431
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-02-25",
+      "accession": "0001140361-25-005876",
+      "tok_offset": 1296498,
+      "chars": 5111
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-05-01",
+      "accession": "0000320193-25-000055",
+      "tok_offset": 1297800,
+      "chars": 19952
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-05-02",
+      "accession": "0000320193-25-000057",
+      "tok_offset": 1302814,
+      "chars": 74256
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-05-12",
+      "accession": "0001140361-25-018400",
+      "tok_offset": 1321400,
+      "chars": 181265
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-07-09",
+      "accession": "0001140361-25-025275",
+      "tok_offset": 1366742,
+      "chars": 3408
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-07-25",
+      "accession": "0001140361-25-027340",
+      "tok_offset": 1367619,
+      "chars": 3784
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-07-31",
+      "accession": "0000320193-25-000071",
+      "tok_offset": 1368590,
+      "chars": 19592
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2025-08-01",
+      "accession": "0000320193-25-000073",
+      "tok_offset": 1373514,
+      "chars": 62507
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-10-30",
+      "accession": "0000320193-25-000077",
+      "tok_offset": 1389162,
+      "chars": 23014
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2025-10-31",
+      "accession": "0000320193-25-000079",
+      "tok_offset": 1394942,
+      "chars": 210646
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2025-12-05",
+      "accession": "0001140361-25-044561",
+      "tok_offset": 1447625,
+      "chars": 3355
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-01-02",
+      "accession": "0001140361-26-000199",
+      "tok_offset": 1448489,
+      "chars": 3647
+    },
+    {
+      "form": "DEF 14A",
+      "filing_date": "2026-01-08",
+      "accession": "0001308179-26-000008",
+      "tok_offset": 1449425,
+      "chars": 290873
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-01-29",
+      "accession": "0000320193-26-000005",
+      "tok_offset": 1522166,
+      "chars": 19028
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-01-30",
+      "accession": "0000320193-26-000006",
+      "tok_offset": 1526949,
+      "chars": 58982
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-02-24",
+      "accession": "0001140361-26-006577",
+      "tok_offset": 1541716,
+      "chars": 66787
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-04-20",
+      "accession": "0001140361-26-015711",
+      "tok_offset": 1558439,
+      "chars": 4416
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-04-30",
+      "accession": "0000320193-26-000011",
+      "tok_offset": 1559568,
+      "chars": 20077
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-05-01",
+      "accession": "0000320193-26-000013",
+      "tok_offset": 1564613,
+      "chars": 87593
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-07-30",
+      "accession": "0000320193-26-000018",
+      "tok_offset": 1586533,
+      "chars": 19747
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-07-31",
+      "accession": "0000320193-26-000020",
+      "tok_offset": 1591496,
+      "chars": 85705
+    },
+    {
+      "form": "8-K/A",
+      "filing_date": "2026-09-01",
+      "accession": "0001140361-26-035325",
+      "tok_offset": 1612944,
+      "chars": 5241
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-11-02",
+      "accession": "0000320193-26-000024",
+      "tok_offset": 1614279,
+      "chars": 20372
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2026-11-03",
+      "accession": "0000320193-26-000026",
+      "tok_offset": 1619398,
+      "chars": 237272
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-11-09",
+      "accession": "0001140361-26-042798",
+      "tok_offset": 1678738,
+      "chars": 272483
+    }
+  ],
+  "telemetry_cold": {
+    "prompt_tokens": 1610638,
+    "cached_tokens": 0,
+    "uncached_tokens": 1610638,
+    "completion_tokens": 16384,
+    "reasoning_tokens": 16384,
+    "cache_hit_pct": 0.0,
+    "ttft_ms": 212583,
+    "total_ms": 212586,
+    "subq_cost_usd": 0.169256,
+    "dense_frontier_cost_usd": 3.221276
+  },
+  "telemetry_warm": {
+    "prompt_tokens": 1608393,
+    "cached_tokens": 1608064,
+    "uncached_tokens": 329,
+    "completion_tokens": 3710,
+    "reasoning_tokens": 2873,
+    "cache_hit_pct": 99.98,
+    "ttft_ms": 38424,
+    "total_ms": 46540,
+    "subq_cost_usd": 0.017969,
+    "dense_frontier_cost_usd": 3.216786
+  },
+  "snap_probabilities": {
+    "silent_disclosure_deletion": 0.9999,
+    "accounting_policy_or_revenue_shift": 0.8559,
+    "internal_control_or_auditor_distress": 0.1774,
+    "footnote_contradiction": 0.7997,
+    "material_forensic_drift_overall": 0.9999,
+    "eu_dma_app_store_antitrust_escalation": 0.9987,
+    "china_manufacturing_concentration_shift": 0.9978,
+    "services_licensing_concentration_risk": 0.9987,
+    "tax_footnote_and_eu_state_aid_drift": 0.9995
+  },
+  "verified_drifts": [
+    {
+      "id": "DRIFT-1",
+      "headline": "App Store commission risk escalates into DMA interoperability and privacy exposure",
+      "drift_type": "risk_escalation",
+      "severity": "high",
+      "token_distance_bridged": 1597259,
+      "earlier_anchor": {
+        "filing": "10-K (2020-10-30)",
+        "section": "Item 1A Risk Factors",
+        "tok_offset": 12218,
+        "verbatim_quote": "If the rate of the commission that the Company retains on such sales is reduced, or if it is otherwise narrowed in scope or eliminated, the Company\u2019s financial condition and operating results could be materially adversely affected.",
+        "verified_in_raw": true,
+        "raw_file": "2020-10-30_10-K_0000320193-20-000096.htm",
+        "raw_sha256": "edc107d0187d804bdba7e17aa29f20274dac8436bd2b8226e5d22ceec67ee5c1"
+      },
+      "later_anchor": {
+        "filing": "10-Q (2026-07-31)",
+        "section": "Part II, Item 1A. Risk Factors",
+        "tok_offset": 1609477,
+        "verbatim_quote": "Interoperability and other requirements have in the past, and may in the future, cause the Company to not launch or maintain products, services and features, such as Siri AI, in certain jurisdictions.",
+        "verified_in_raw": true,
+        "raw_file": "2026-07-31_10-Q_0000320193-26-000020.htm",
+        "raw_sha256": "ccc73a96331000aef0aa2d3408d0aa47c51dc58067644f201876de78254bce27"
+      },
+      "forensic_impact": "The earlier filing frames App Store commission loss as a financial-condition risk; the later filing adds a regulatory-mandated interoperability burden with security, privacy and engineering consequences. This is a qualitative escalation, not a mere wording change. Chunked RAG misses it because the two disclosures sit in different filings and different risk paragraphs, and only full-corpus alignment shows the same commercial exposure morphing into a regulatory-compliance exposure."
+    },
+    {
+      "id": "DRIFT-2",
+      "headline": "U.S./Ireland Mac assembly clause disappears from the manufacturing footprint disclosure",
+      "drift_type": "silent_deletion",
+      "severity": "high",
+      "token_distance_bridged": 1615178,
+      "earlier_anchor": {
+        "filing": "10-K (2020-10-30)",
+        "section": "Item 1 Business / Supply of Components",
+        "tok_offset": 4220,
+        "verbatim_quote": "Substantially all of the Company\u2019s hardware products are manufactured by outsourcing partners that are located primarily in Asia, with some Mac computers manufactured in the U.S. and Ireland.",
+        "verified_in_raw": true,
+        "raw_file": "2020-10-30_10-K_0000320193-20-000096.htm",
+        "raw_sha256": "edc107d0187d804bdba7e17aa29f20274dac8436bd2b8226e5d22ceec67ee5c1"
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-11-03)",
+        "section": "Item 1 Business / Supply of Components and Computing Resources",
+        "tok_offset": 1619398,
+        "verbatim_quote": "CONFIRMED_OMITTED",
+        "verified_in_raw": true,
+        "raw_file": "2026-11-03_10-K_0000320193-26-000026.htm",
+        "raw_sha256": "d1eaf5ce2b158f5ca282ec0c3e15eca307da9dc410921bc53f19de8ad7fb8903"
+      },
+      "forensic_impact": "The earlier 10-K explicitly preserved a U.S. and Ireland manufacturing exception for some Mac computers; the later 10-K\u2019s equivalent supply-chain disclosure no longer contains that clause. The deletion is material because it removes a stated geographic hedge against Asia concentration while the later filing simultaneously emphasizes supply constraints and single-source component risk. Chunked RAG misses it because each annual report reads plausibly in isolation; only cross-year clause matching exposes the vanished exception."
+    },
+    {
+      "id": "DRIFT-3",
+      "headline": "Third-party content licensing risk expands into direct-to-consumer commission disintermediation",
+      "drift_type": "risk_escalation",
+      "severity": "high",
+      "token_distance_bridged": 1623939,
+      "earlier_anchor": {
+        "filing": "10-K (2020-10-30)",
+        "section": "Item 1A Risk Factors / third-party digital content",
+        "tok_offset": 11083,
+        "verbatim_quote": "The licensing or other distribution arrangements with these third parties are for relatively short terms and do not guarantee the continuation or renewal of these arrangements on commercially reasonable terms, if at all.",
+        "verified_in_raw": true,
+        "raw_file": "2020-10-30_10-K_0000320193-20-000096.htm",
+        "raw_sha256": "edc107d0187d804bdba7e17aa29f20274dac8436bd2b8226e5d22ceec67ee5c1"
+      },
+      "later_anchor": {
+        "filing": "10-K (2026-11-03)",
+        "section": "Item 1A Risk Factors / third-party software developers",
+        "tok_offset": 1635022,
+        "verbatim_quote": "If third-party developers use alternative methods of distribution and payment for their applications and digital content, including direct-to-consumer distribution models, the Company may earn a lower commission on such sales, or may not earn a commission at all.",
+        "verified_in_raw": true,
+        "raw_file": "2026-11-03_10-K_0000320193-26-000026.htm",
+        "raw_sha256": "d1eaf5ce2b158f5ca282ec0c3e15eca307da9dc410921bc53f19de8ad7fb8903"
+      },
+      "forensic_impact": "The 2020 disclosure treats third-party content as a licensing-renewal risk; the 2026 disclosure treats third-party distribution as a direct threat to Apple\u2019s commission model. That shift moves the risk from content availability to revenue disintermediation. Chunked RAG misses it because the later language is embedded in a developer-ecosystem paragraph, not the older digital-content paragraph, so only a full-corpus semantic trace links the two."
+    },
+    {
+      "id": "DRIFT-4",
+      "headline": "State Aid footnote reversal becomes a recorded multibillion-dollar tax charge",
+      "drift_type": "footnote_contradiction",
+      "severity": "critical",
+      "token_distance_bridged": 1097563,
+      "earlier_anchor": {
+        "filing": "10-K (2020-10-30)",
+        "section": "Note 5 Income Taxes / European Commission State Aid Decision",
+        "tok_offset": 46092,
+        "verbatim_quote": "The Company and Ireland appealed the State Aid Decision to the General Court of the Court of Justice of the European Union (the \u201cGeneral Court\u201d). On July 15, 2020, the General Court annulled the State Aid Decision.",
+        "verified_in_raw": true,
+        "raw_file": "2020-10-30_10-K_0000320193-20-000096.htm",
+        "raw_sha256": "edc107d0187d804bdba7e17aa29f20274dac8436bd2b8226e5d22ceec67ee5c1"
+      },
+      "later_anchor": {
+        "filing": "8-K (2024-09-10)",
+        "section": "Item 7.01 Regulation FD Disclosure",
+        "tok_offset": 1143655,
+        "verbatim_quote": "As a result, the Company expects to record a one-time income tax charge in its fourth fiscal quarter ending September 28, 2024, of up to approximately $10 billion, which will increase the Company\u2019s effective tax rate for the quarter.",
+        "verified_in_raw": true,
+        "raw_file": "2024-09-10_8-K_0001140361-24-040659.htm",
+        "raw_sha256": "224a8715e08584af7b4c4eabf34d08ec5685ea26631c72d3d116320515faacce"
+      },
+      "forensic_impact": "The 2020 footnote presents the State Aid matter as judicially annulled; the 2024 8-K discloses an imminent one-time tax charge of up to about $10 billion after the ECJ set aside that annulment. This is a high-severity accounting narrative reversal with direct earnings and effective-tax-rate impact. Chunked RAG misses it because the earlier conclusion is in a 10-K footnote and the reversal is in a later 8-K, requiring temporal reconciliation rather than local retrieval."
+    },
+    {
+      "id": "DRIFT-5",
+      "headline": "Escrowed State Aid exposure converts from restricted-use disclosure into a net $10.2 billion charge",
+      "drift_type": "accounting_policy_shift",
+      "severity": "critical",
+      "token_distance_bridged": 1076017,
+      "earlier_anchor": {
+        "filing": "10-K (2021-10-29)",
+        "section": "Note 5 Income Taxes / European Commission State Aid Decision",
+        "tok_offset": 358384,
+        "verbatim_quote": "The adjusted recovery amount plus interest is funded into escrow, where it will remain restricted from general use pending the conclusion of all legal proceedings.",
+        "verified_in_raw": true,
+        "raw_file": "2021-10-29_10-K_0000320193-21-000105.htm",
+        "raw_sha256": "f8406e0ef53ad57eb2ae018bf8ede28da119684a1fe0aad82b524d572f23a1ab"
+      },
+      "later_anchor": {
+        "filing": "10-K (2025-10-31)",
+        "section": "Note 7 – Income Taxes / European Commission State Aid Decision",
+        "tok_offset": 1434401,
+        "verbatim_quote": "As a result, during the fourth quarter of 2024 the Company recorded a one-time income tax charge of $10.2 billion, net, which represented $15.8 billion payable to Ireland via release of amounts held in escrow, partially offset by a U.S. foreign tax credit of $4.8 billion and a decrease in unrecognized tax benefits of $823 million.",
+        "verified_in_raw": true,
+        "raw_file": "2025-10-31_10-K_0000320193-25-000079.htm",
+        "raw_sha256": "63fdaeb37288616536fe465bbae00d2e0cb54c9ae6db4308b4b68dc58160d54a"
+      },
+      "forensic_impact": "The earlier filing describes the State Aid amount as escrowed and restricted pending litigation; the later filing converts that same restricted balance into a net income tax charge after release of escrow and foreign tax credit offsets. The shift matters because investors reading only the earlier liquidity footnote could treat the amount as contingent, while the later 10-K recognizes it in earnings. Chunked RAG misses it because the escrow disclosure and the charge recognition are separated by multiple annual filings and sit in different footnote constructions."
+    }
+  ],
+  "warm_interrogation": {
+    "question": "In 4 concise bullet points (under 450 words total), summarize AAPL's multi-year forensic shifts across: (1) EU Digital Markets Act (DMA) / App Store antitrust & DOJ risk escalations (FY2020-FY2026 10-Ks), (2) Greater China & manufacturing concentration risk evolution, (3) Services / third-party licensing (search/distribution) concentration risks, and (4) Income tax footnotes & the September 10, 2024 8-K / FY2024-FY2026 EU State Aid tax ruling impact. Cite exact [FILING ...] dates and include 1 exact contiguous double-quoted verbatim sentence per bullet.",
+    "answer": "- **DMA / App Store antitrust and DOJ escalation.** Across FY2020\u2013FY2026 the antitrust disclosure shifted from generic regulatory-risk language to named proceedings: the March 21, 2024 DOJ civil antitrust suit is described in [FILING 10-K | date=2024-11-01 | tok_offset=1151393] Item 3; the \u20ac500 million DMA fine, appeal and Article 6(4) investigation appear in [FILING 10-Q | date=2025-08-01 | tok_offset=1373514] Part II, Item 1; and the Epic injunction, Ninth Circuit remand and contempt referral appear in [FILING 10-K | date=2026-11-03 | tok_offset=1619398] Item 3. The FY2026 Board framing is: \"Globally, several jurisdictions have adopted, or may in the future adopt, competition-related laws and regulations imposing wide-ranging obligations on technology companies and significant limitations on businesses, including the Company, and these laws and regulations may result in the Company being subject to litigation.\" ([FILING 10-K | date=2026-11-03 | tok_offset=1619398], Item 1A).\n\n- **Greater China and manufacturing concentration.** The [FILING 10-K | date=2020-10-30 | tok_offset=36] supply section said most hardware was made by Asian outsourcing partners but noted some Macs were made in the U.S. and Ireland. By FY2026 the geographic concentration is stated more starkly: \"Substantially all of the Company\u2019s hardware products are manufactured by outsourcing partners that are located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam.\" ([FILING 10-K | date=2026-11-03 | tok_offset=1619398], Note 13). The FY2026 10-K also flags component/compute constraints and reports Greater China net sales of $82,378 million, up 28% from $64,377 million in FY2025 ([FILING 10-K | date=2026-11-03 | tok_offset=1619398], MD&A segment table).\n\n- **Services and third-party licensing concentration.** Services rose from $53,768 million in FY2020 to $123,301 million in FY2026, with another 13% increase in FY2026 ([FILING 10-K | date=2026-11-03 | tok_offset=1619398], Statements of Operations). The FY2026 risk section expressly ties that growth to licensing dependence: \"Further, the Company generates a significant portion of its net sales from a single product category and certain of the Company\u2019s services, including third-party licensing arrangements, contribute significantly to the Company\u2019s results of operations.\" ([FILING 10-K | date=2026-11-03 | tok_offset=1619398], Item 1A). The same 10-K notes Google search-distribution remedies that could affect Apple\u2019s licensing revenue.\n\n- **Income tax footnotes and EU State Aid.** The [FILING 8-K | date=2024-09-10 | tok_offset=1142724] Item 7.01 disclosed the European Court of Justice ruling confirming the 2016 State Aid decision: \"As a result, the Company expects to record a one-time income tax charge in its fourth fiscal quarter ending September 28, 2024, of up to approximately $10 billion, which will increase the Company\u2019s effective tax rate for the quarter.\" The FY2024 10-K recorded a $10.2 billion net charge (Note 7), driving its 24.1% effective tax rate versus 15.6% in FY2025 ([FILING 10-K | date=2025-10-31 | tok_offset=1394942]) and 17.0% in FY2026 ([FILING 10-K | date=2026-11-03 | tok_offset=1619398]).",
+    "verified_citations": [
+      {
+        "quote": "Globally, several jurisdictions have adopted, or may in the future adopt, competition-related laws and regulations imposing wide-ranging obligations on technology companies and significant limitations on businesses, including the Company, and these laws and regulations may result in the Company being subject to litigation.",
+        "tok_offset": 1643348,
+        "verified_in_raw": true,
+        "raw_file": "2026-11-03_10-K_0000320193-26-000026.htm",
+        "raw_sha256": "d1eaf5ce2b158f5ca282ec0c3e15eca307da9dc410921bc53f19de8ad7fb8903"
+      },
+      {
+        "quote": "Substantially all of the Company\u2019s hardware products are manufactured by outsourcing partners that are located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam.",
+        "tok_offset": 905570,
+        "verified_in_raw": true,
+        "raw_file": "2023-11-03_10-K_0000320193-23-000106.htm",
+        "raw_sha256": "1cf4849ac6e0fa9bb4e7eecb39ac889bd50cdc1a13d0ccbdb9ca1ef399c5d987"
+      },
+      {
+        "quote": "Further, the Company generates a significant portion of its net sales from a single product category and certain of the Company\u2019s services, including third-party licensing arrangements, contribute significantly to the Company\u2019s results of operations.",
+        "tok_offset": 1646384,
+        "verified_in_raw": true,
+        "raw_file": "2026-11-03_10-K_0000320193-26-000026.htm",
+        "raw_sha256": "d1eaf5ce2b158f5ca282ec0c3e15eca307da9dc410921bc53f19de8ad7fb8903"
+      },
+      {
+        "quote": "As a result, the Company expects to record a one-time income tax charge in its fourth fiscal quarter ending September 28, 2024, of up to approximately $10 billion, which will increase the Company\u2019s effective tax rate for the quarter.",
+        "tok_offset": 1143655,
+        "verified_in_raw": true,
+        "raw_file": "2024-09-10_8-K_0001140361-24-040659.htm",
+        "raw_sha256": "224a8715e08584af7b4c4eabf34d08ec5685ea26631c72d3d116320515faacce"
+      }
+    ]
+  }
+}
