@@ -7,7 +7,7 @@ Measures on every verified drift in data/verified_showcase.json:
   (b) % silent deletions / implicit mutations where top-10 500-char BM25 chunk
       retrieval fails to retrieve BOTH the earlier anchor and later anchor together.
 
-Outputs: /Volumes/ExternalSSD/Projects/storydrift/data/rag_vs_savant_benchmark.json
+Outputs: ./storydrift/data/rag_vs_savant_benchmark.json
 """
 
 from __future__ import annotations
